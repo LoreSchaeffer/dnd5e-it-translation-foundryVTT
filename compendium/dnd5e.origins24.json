@@ -23,6 +23,19 @@
         "name": "name",
         "description": "description"
       }
+    },
+    "requirements": "system.requirements",
+    "advancement": {
+      "path": "system.advancement",
+      "converter": "structured",
+      "cardinality": "many",
+      "container": "keyed",
+      "key": "_id",
+      "mapping": {
+        "name": "name",
+        "title": "title",
+        "hint": "hint"
+      }
     }
   },
   "folders": {
@@ -42,119 +55,295 @@
   "entries": {
     "phbbgAcolyte0000": {
       "name": "Accolito",
-      "description": "<p><strong>Punteggi di caratteristica:</strong> Intelligenza, Saggezza, Carisma</p><p><strong>Talento:</strong> @UUID[Compendium.dnd5e.feats24.Item.phbftMagicInitia]{Iniziato alla Magia} (Chierico)</p><p><strong>Competenze nelle abilità:</strong> Intuizione e Religione</p><p><strong>Competenza negli strumenti:</strong> Strumenti da calligrafo</p><p><strong>Equipaggiamento:</strong> <em>Scegli A o B:</em> (A) @UUID[Compendium.dnd5e.equipment24.Item.phbtulCalligraph]{Strumenti da calligrafo}, @UUID[Compendium.dnd5e.equipment24.Item.phbagBook0000000]{Libro} (preghiere), @UUID[Compendium.dnd5e.equipment24.Item.phbagHolySymbolV]{Simbolo Sacro}, @UUID[Compendium.dnd5e.equipment24.Item.phbagParchment00]{Pergamena} (10 fogli), @UUID[Compendium.dnd5e.equipment24.Item.phbagRobe0000000]{Tonaca}, 8 MO; oppure (B) 50 MO</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixBackg.JournalEntryPage.phbbgAcolyte0000 inline classes=\"free-rules-embed\"]</p>"
+      "description": "<p><strong>Punteggi di caratteristica:</strong> Intelligenza, Saggezza, Carisma</p><p><strong>Talento:</strong> @UUID[Compendium.dnd5e.feats24.Item.phbftMagicInitia]{Iniziato alla Magia} (Chierico)</p><p><strong>Competenze nelle abilità:</strong> Intuizione e Religione</p><p><strong>Competenza negli strumenti:</strong> Strumenti da calligrafo</p><p><strong>Equipaggiamento:</strong> <em>Scegli A o B:</em> (A) @UUID[Compendium.dnd5e.equipment24.Item.phbtulCalligraph]{Strumenti da calligrafo}, @UUID[Compendium.dnd5e.equipment24.Item.phbagBook0000000]{Libro} (preghiere), @UUID[Compendium.dnd5e.equipment24.Item.phbagHolySymbolV]{Simbolo Sacro}, @UUID[Compendium.dnd5e.equipment24.Item.phbagParchment00]{Pergamena} (10 fogli), @UUID[Compendium.dnd5e.equipment24.Item.phbagRobe0000000]{Tonaca}, 8 MO; oppure (B) 50 MO</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixBackg.JournalEntryPage.phbbgAcolyte0000 inline classes=\"free-rules-embed\"]</p>",
+      "advancement": {
+        "kDI6zoUamHzFTvHG": {
+          "title": "Aumento dei Punteggi di Caratteristica del Background",
+          "hint": "Il tuo background ti permette di aumentare i punteggi di Intelligenza, Saggezza e Carisma; aumenta uno di questi punteggi di 2 e un altro diverso di 1, oppure aumenta tutti e tre di 1. Nessuno di questi aumenti può portare un punteggio oltre 20."
+        },
+        "Lk1ScjOCqRDtX2Tg": {
+          "title": "Competenze del Background",
+          "hint": "Il tuo background ti conferisce competenza in Intuizione e Religione. Ti conferisce inoltre competenza negli Strumenti da calligrafo."
+        },
+        "ygyW1bVUTnCnjxY2": {
+          "title": "Talento del Background",
+          "hint": "Il tuo background ti conferisce il talento Iniziato alla Magia (Chierico)."
+        },
+        "McRHkSL3WnG2Po7g": {
+          "title": "Scegli i Linguaggi",
+          "hint": "Il tuo personaggio conosce almeno tre linguaggi: il Comune più due linguaggi che tiri o scegli dalla tabella dei Linguaggi Standard."
+        }
+      }
     },
     "phbbgCriminal000": {
       "name": "Criminale",
-      "description": "<p><strong>Punteggi di caratteristica:</strong> Destrezza, Costituzione, Intelligenza</p><p><strong>Talento:</strong> @UUID[Compendium.dnd5e.feats24.Item.phbftAlert000000]{Allerta}</p><p><strong>Competenze nelle abilità:</strong> Rapidità di Mano e Furtività</p><p><strong>Competenza negli strumenti:</strong> Strumenti da scasso</p><p><strong>Equipaggiamento:</strong> <em>Scegli A o B:</em> (A) 2 @UUID[Compendium.dnd5e.equipment24.Item.phbwepDagger0000]{Pugnali}, @UUID[Compendium.dnd5e.equipment24.Item.phbtulThievesToo]{Strumenti da scasso}, @UUID[Compendium.dnd5e.equipment24.Item.phbagCrowbar0000]{Piede di porco}, 2 @UUID[Compendium.dnd5e.equipment24.Item.phbagPouch000000]{Sacchetti}, @UUID[Compendium.dnd5e.items.Item.SsAmWV6YBqeOFihT]{Abiti da viaggiatore}, 16 MO; oppure (B) 50 MO</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixBackg.JournalEntryPage.phbbgCriminal000 inline classes=\"free-rules-embed\"]</p>"
+      "description": "<p><strong>Punteggi di caratteristica:</strong> Destrezza, Costituzione, Intelligenza</p><p><strong>Talento:</strong> @UUID[Compendium.dnd5e.feats24.Item.phbftAlert000000]{Allerta}</p><p><strong>Competenze nelle abilità:</strong> Rapidità di Mano e Furtività</p><p><strong>Competenza negli strumenti:</strong> Strumenti da scasso</p><p><strong>Equipaggiamento:</strong> <em>Scegli A o B:</em> (A) 2 @UUID[Compendium.dnd5e.equipment24.Item.phbwepDagger0000]{Pugnali}, @UUID[Compendium.dnd5e.equipment24.Item.phbtulThievesToo]{Strumenti da scasso}, @UUID[Compendium.dnd5e.equipment24.Item.phbagCrowbar0000]{Piede di porco}, 2 @UUID[Compendium.dnd5e.equipment24.Item.phbagPouch000000]{Sacchetti}, @UUID[Compendium.dnd5e.items.Item.SsAmWV6YBqeOFihT]{Abiti da viaggiatore}, 16 MO; oppure (B) 50 MO</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixBackg.JournalEntryPage.phbbgCriminal000 inline classes=\"free-rules-embed\"]</p>",
+      "advancement": {
+        "8gFHAigaFboVUSgH": {
+          "title": "Aumento dei Punteggi di Caratteristica del Background",
+          "hint": "Il tuo background ti permette di aumentare i punteggi di Destrezza, Costituzione e Carisma; aumenta uno di questi punteggi di 2 e un altro diverso di 1, oppure aumenta tutti e tre di 1. Nessuno di questi aumenti può portare un punteggio oltre 20."
+        },
+        "WJA48TLxfqlc3ygz": {
+          "title": "Talento del Background",
+          "hint": "Il tuo background ti conferisce il talento Allerta."
+        },
+        "CdiCt0Cr9bP9FQNO": {
+          "title": "Competenze del Background",
+          "hint": "Il tuo background ti conferisce competenza in Rapidità di Mano e Furtività. Ti conferisce inoltre competenza negli Strumenti da scasso."
+        },
+        "pLGiyOjTP7nwuwTl": {
+          "title": "Scegli i Linguaggi",
+          "hint": "Il tuo personaggio conosce almeno tre linguaggi: il Comune più due linguaggi che tiri o scegli dalla tabella dei Linguaggi Standard."
+        }
+      }
     },
     "phbbgSage0000000": {
       "name": "Saggio",
-      "description": "<p><strong>Punteggi di caratteristica:</strong> Costituzione, Intelligenza, Saggezza</p><p><strong>Talento:</strong> @UUID[Compendium.dnd5e.feats24.Item.phbftMagicInitia]{Iniziato alla Magia} (Mago)</p><p><strong>Competenze nelle abilità:</strong> Arcano e Storia</p><p><strong>Competenza negli strumenti:</strong> Strumenti da calligrafo</p><p><strong>Equipaggiamento:</strong> <em>Scegli A o B:</em> (A) @UUID[Compendium.dnd5e.equipment24.Item.phbwepQuartersta]{Bastone}, @UUID[Compendium.dnd5e.equipment24.Item.phbtulCalligraph]{Strumenti da calligrafo}, @UUID[Compendium.dnd5e.equipment24.Item.phbagBook0000000]{Libro} (storia), @UUID[Compendium.dnd5e.equipment24.Item.phbagParchment00]{Pergamena} (8 fogli), @UUID[Compendium.dnd5e.equipment24.Item.phbagRobe0000000]{Tonaca}, 8 MO; oppure (B) 50 MO</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixBackg.JournalEntryPage.phbbgSage0000000 inline classes=\"free-rules-embed\"]</p>"
+      "description": "<p><strong>Punteggi di caratteristica:</strong> Costituzione, Intelligenza, Saggezza</p><p><strong>Talento:</strong> @UUID[Compendium.dnd5e.feats24.Item.phbftMagicInitia]{Iniziato alla Magia} (Mago)</p><p><strong>Competenze nelle abilità:</strong> Arcano e Storia</p><p><strong>Competenza negli strumenti:</strong> Strumenti da calligrafo</p><p><strong>Equipaggiamento:</strong> <em>Scegli A o B:</em> (A) @UUID[Compendium.dnd5e.equipment24.Item.phbwepQuartersta]{Bastone}, @UUID[Compendium.dnd5e.equipment24.Item.phbtulCalligraph]{Strumenti da calligrafo}, @UUID[Compendium.dnd5e.equipment24.Item.phbagBook0000000]{Libro} (storia), @UUID[Compendium.dnd5e.equipment24.Item.phbagParchment00]{Pergamena} (8 fogli), @UUID[Compendium.dnd5e.equipment24.Item.phbagRobe0000000]{Tonaca}, 8 MO; oppure (B) 50 MO</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixBackg.JournalEntryPage.phbbgSage0000000 inline classes=\"free-rules-embed\"]</p>",
+      "advancement": {
+        "3O61L5uTy5jRCqJb": {
+          "title": "Aumento dei Punteggi di Caratteristica del Background",
+          "hint": "Il tuo background ti permette di aumentare i punteggi di Costituzione, Intelligenza e Saggezza; aumenta uno di questi punteggi di 2 e un altro diverso di 1, oppure aumenta tutti e tre di 1. Nessuno di questi aumenti può portare un punteggio oltre 20."
+        },
+        "DMd8rikwPlZdpP1l": {
+          "title": "Competenze del Background",
+          "hint": "Il tuo background ti conferisce competenza in Arcano e Storia. Ti conferisce inoltre competenza negli Strumenti da calligrafo."
+        },
+        "kKt7VMmZUuRr35dP": {
+          "title": "Talento del Background",
+          "hint": "Il tuo background ti conferisce il talento Iniziato alla Magia (Mago)."
+        },
+        "pLGiyOjTP7nwuwTl": {
+          "title": "Scegli i Linguaggi",
+          "hint": "Il tuo personaggio conosce almeno tre linguaggi: il Comune più due linguaggi che tiri o scegli dalla tabella dei Linguaggi Standard."
+        }
+      }
     },
     "phbbgSoldier0000": {
       "name": "Soldato",
-      "description": "<p><strong>Punteggi di caratteristica:</strong> Forza, Destrezza, Costituzione</p><p><strong>Talento:</strong> @UUID[Compendium.dnd5e.feats24.Item.phbftSavageAttac]{Attaccante Selvaggio}</p><p><strong>Competenze nelle abilità:</strong> Atletica e Intimidazione</p><p><strong>Competenza negli strumenti:</strong> <em>Scegli un tipo di</em> <em>Set da gioco</em> (vedi @UUID[Compendium.dnd5e.content24.JournalEntry.phbEquipment0000.JournalEntryPage.GCvg8n7Q7ltSPRxe#gaming-set-(varies)]{capitolo 6})</p><p><strong>Equipaggiamento:</strong> <em>Scegli A o B:</em> (A) @UUID[Compendium.dnd5e.equipment24.Item.phbwepSpear00000]{Lancia}, @UUID[Compendium.dnd5e.equipment24.Item.phbwepShortbow00]{Arco corto}, 20 @UUID[Compendium.dnd5e.equipment24.Item.phbamoArrows0000]{Frecce}, Set da gioco (lo stesso scelto sopra), @UUID[Compendium.dnd5e.equipment24.Item.phbagHealersKit0]{Kit del guaritore}, @UUID[Compendium.dnd5e.equipment24.Item.phbagQuiver00000]{Faretra}, @UUID[Compendium.dnd5e.items.Item.SsAmWV6YBqeOFihT]{Abiti da viaggiatore}, 14 MO; oppure (B) 50 MO</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixBackg.JournalEntryPage.phbbgSoldier0000 inline classes=\"free-rules-embed\"]</p>"
-    },
-    "phbspAbyssalTief": {
-      "name": "Tiefling, Abissale",
-      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspTiefling000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"abyssal\">Abissale</h3><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspAbyssalTief inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"tiefling-traits\">Tratti del Tiefling</h3><p><strong>Tipo di creatura:</strong> Umanoide</p><p><strong>Taglia:</strong> Media (altezza di circa 120–210 centimetri) oppure Piccola (altezza di circa 90–120 centimetri), a tua scelta quando selezioni questa specie</p><p><strong>Velocità:</strong> 9 metri</p><p>In quanto tiefling, il personaggio possiede i seguenti tratti speciali.</p><p><strong>Scurovisione.</strong> Ha scurovisione fino a un raggio di 18 metri.</p><p><strong>Retaggio immondo.</strong> Grazie alla sua discendenza è dotato di abilità soprannaturali. Scegli un retaggio dalla tabella dei Retaggi immondi. Il personaggio ottiene il beneficio di 1º livello del retaggio selezionato.</p><p>Quando raggiunge i livelli 3 e 5, apprende un incantesimo di livello superiore, come mostrato nella tabella. Tale incantesimo è sempre considerato come preparato. Può lanciarlo una volta senza consumare uno slot incantesimo e ne recupera l’utilizzo in questo modo dopo aver completato un riposo lungo. Può anche lanciarlo usando gli slot incantesimo a sua disposizione del livello appropriato. La caratteristica da incantatore del personaggio può essere Intelligenza, Saggezza o Carisma per gli incantesimi lanciati con questo tratto (decidi l’abilità quando scegli il retaggio).</p><p><strong>Presenza ultraterrena.</strong> Conosce il trucchetto @UUID[Compendium.dnd5e.spells24.Item.phbsplThaumaturg]{Taumaturgia}. Quando lo lancia sfruttando questo tratto, l’incantesimo utilizza la stessa caratteristica da incantatore del tratto Retaggio immondo.</p><table><caption>Retaggio Abissale</caption><thead><tr><td>Livello 1</td><td>Livello 3</td><td>Livello 5</td></tr></thead><tbody><tr><td>Possiede resistenza ai danni da veleno. Inoltre, conosce il trucchetto @UUID[Compendium.dnd5e.spells24.Item.phbsplPoisonSpra]{Spruzzo velenoso}.</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplRayofSickn]{Raggio di infermità}</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplHoldPerson]{Blocca persone}</td></tr></tbody></table>"
-    },
-    "phbspChthonicTie": {
-      "name": "Tiefling, Ctonio",
-      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspTiefling000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"chthonic\">Ctonio</h3><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspChthonicTie inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"tiefling-traits\">Tratti del Tiefling</h3><p><strong>Tipo di creatura:</strong> Umanoide</p><p><strong>Taglia:</strong> Media (altezza di circa 120–210 centimetri) oppure Piccola (altezza di circa 90–120 centimetri), a tua scelta quando selezioni questa specie</p><p><strong>Velocità:</strong> 9 metri</p><p>In quanto tiefling, il personaggio possiede i seguenti tratti speciali.</p><p><strong>Scurovisione.</strong> Ha scurovisione fino a un raggio di 18 metri.</p><p><strong>Retaggio immondo.</strong> Grazie alla sua discendenza è dotato di abilità soprannaturali. Scegli un retaggio dalla tabella dei Retaggi immondi. Il personaggio ottiene il beneficio di 1º livello del retaggio selezionato.</p><p>Quando raggiunge i livelli 3 e 5, apprende un incantesimo di livello superiore, come mostrato nella tabella. Tale incantesimo è sempre considerato come preparato. Può lanciarlo una volta senza consumare uno slot incantesimo e ne recupera l’utilizzo in questo modo dopo aver completato un riposo lungo. Può anche lanciarlo usando gli slot incantesimo a sua disposizione del livello appropriato. La caratteristica da incantatore del personaggio può essere Intelligenza, Saggezza o Carisma per gli incantesimi lanciati con questo tratto (decidi l’abilità quando scegli il retaggio).</p><p><strong>Presenza ultraterrena.</strong> Conosce il trucchetto @UUID[Compendium.dnd5e.spells24.Item.phbsplThaumaturg]{Taumaturgia}. Quando lo lancia sfruttando questo tratto, l’incantesimo utilizza la stessa caratteristica da incantatore del tratto Retaggio immondo.</p><table><caption>Retaggio Ctonio</caption><thead><tr><td>Livello 1</td><td>Livello 3</td><td>Livello 5</td></tr></thead><tbody><tr><td>Possiede resistenza ai danni necrotici. Inoltre, conosce il trucchetto @UUID[Compendium.dnd5e.spells24.Item.phbsplChillTouch]{Tocco gelido}.</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplFalseLife0]{Vita falsata}</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplRayofEnfee]{Raggio di affaticamento}</td></tr></tbody></table>"
+      "description": "<p><strong>Punteggi di caratteristica:</strong> Forza, Destrezza, Costituzione</p><p><strong>Talento:</strong> @UUID[Compendium.dnd5e.feats24.Item.phbftSavageAttac]{Attaccante Selvaggio}</p><p><strong>Competenze nelle abilità:</strong> Atletica e Intimidazione</p><p><strong>Competenza negli strumenti:</strong> <em>Scegli un tipo di</em> <em>Set da gioco</em> (vedi @UUID[Compendium.dnd5e.content24.JournalEntry.phbEquipment0000.JournalEntryPage.GCvg8n7Q7ltSPRxe#gaming-set-(varies)]{capitolo 6})</p><p><strong>Equipaggiamento:</strong> <em>Scegli A o B:</em> (A) @UUID[Compendium.dnd5e.equipment24.Item.phbwepSpear00000]{Lancia}, @UUID[Compendium.dnd5e.equipment24.Item.phbwepShortbow00]{Arco corto}, 20 @UUID[Compendium.dnd5e.equipment24.Item.phbamoArrows0000]{Frecce}, Set da gioco (lo stesso scelto sopra), @UUID[Compendium.dnd5e.equipment24.Item.phbagHealersKit0]{Kit del guaritore}, @UUID[Compendium.dnd5e.equipment24.Item.phbagQuiver00000]{Faretra}, @UUID[Compendium.dnd5e.items.Item.SsAmWV6YBqeOFihT]{Abiti da viaggiatore}, 14 MO; oppure (B) 50 MO</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixBackg.JournalEntryPage.phbbgSoldier0000 inline classes=\"free-rules-embed\"]</p>",
+      "advancement": {
+        "5hLHlmqxzoAta0uf": {
+          "title": "Aumento dei Punteggi di Caratteristica del Background",
+          "hint": "Il tuo background ti permette di aumentare i punteggi di Forza, Destrezza e Costituzione; aumenta uno di questi punteggi di 2 e un altro diverso di 1, oppure aumenta tutti e tre di 1. Nessuno di questi aumenti può portare un punteggio oltre 20."
+        },
+        "y4FZ4I6wU0F8DEjO": {
+          "title": "Competenze del Background",
+          "hint": "Il tuo background ti conferisce competenza in Atletica e Intimidire. Ti conferisce inoltre competenza in un qualsiasi Set da gioco."
+        },
+        "tk8CFgIW7fXL0mlu": {
+          "title": "Talento del Background",
+          "hint": "Il tuo background ti conferisce il talento Attaccante Selvaggio."
+        },
+        "pLGiyOjTP7nwuwTl": {
+          "title": "Scegli i Linguaggi",
+          "hint": "Il tuo personaggio conosce almeno tre linguaggi: il Comune più due linguaggi che tiri o scegli dalla tabella dei Linguaggi Standard."
+        }
+      }
     },
     "phbspDragonborn0": {
       "name": "Dragonide",
-      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspDragonborn0 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"dragonborn-traits\">Tratti del Dragonide</h3><p><strong>Tipo di Creatura: </strong>Umanoide</p><p><strong>Taglia: </strong>Media (circa 150–210 cm di altezza)</p><p><strong>Velocità:</strong> 9 metri</p><p>Come Draconato, possiedi questi tratti speciali.</p><p><strong>Discendenza Draconica.</strong> La tua discendenza proviene da un progenitore draconico. Scegli il tipo di drago dalla tabella degli Antenati Draconici. La tua scelta influenza i tratti Arma a Soffio e Resistenza ai Danni, oltre al tuo aspetto.</p><table><caption>Antenati Draconici</caption><thead><tr><td>Drago</td><td>Tipo di Danno</td><td>Drago</td><td>Tipo di Danno</td></tr></thead><tbody><tr><td>Nero</td><td>Acido</td><td>Dorato</td><td>Fuoco</td></tr><tr><td>Blu</td><td>Fulmine</td><td>Verde</td><td>Veleno</td></tr><tr><td>Ottone</td><td>Fuoco</td><td>Rosso</td><td>Fuoco</td></tr><tr><td>Bronzo</td><td>Fulmine</td><td>Argento</td><td>Freddo</td></tr><tr><td>Rame</td><td>Acido</td><td>Bianco</td><td>Freddo</td></tr></tbody></table><p><strong>Soffio.</strong> Quando compi l'azione di Attacco nel tuo turno, puoi sostituire uno dei tuoi attacchi con un'esalazione di energia magica in un Cono di 4,5 metri oppure in una Linea di 9 metri di lunghezza e 1,5 metri di larghezza (scegli la forma ogni volta). Ogni creatura in quell'area deve effettuare un tiro salvezza su Destrezza (CD 8 + il tuo modificatore di Costituzione + il tuo Bonus di Competenza). Se fallisce il tiro salvezza, la creatura subisce 1d10 danni del tipo determinato dal tuo tratto Ascendenza Draconica. Se lo supera, subisce metà dei danni. Questo danno aumenta di 1d10 quando raggiungi il 5° livello (2d10), l'11° livello (3d10) e il 17° livello (4d10). Puoi usare quest'Arma a Soffio un numero di volte pari al tuo Bonus di Competenza e recuperi tutti gli usi spesi al termine di un Riposo Lungo.</p><p><strong>Resistenza ai Danni. </strong>Hai Resistenza al tipo di danno determinato dal tuo tratto Ascendenza Draconica.</p><p><strong>Scurovisione. </strong>Possiedi Scurovisione con una portata di 18 metri.</p><p><strong>Volo Draconico.</strong> Quando raggiungi il 5° livello, puoi incanalare la magia draconica per ottenere un volo temporaneo. Come Azione Bonus, fai spuntare ali spettrali sulla tua schiena che durano per 10 minuti o finché non le ritrai (non richiede azione) o finché non sei Afflitto dalla condizione Incapacitato. Durante quel tempo, possiedi una Velocità di Volo pari alla tua Velocità. Le tue ali sembrano costituite della stessa energia della del Soffio. Una volta usato questo tratto, non puoi riutilizzarlo finché non completi un Riposo Lungo.</p>"
-    },
-    "phbspDrow0000000": {
-      "name": "Elfo, Drow",
-      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspElf00000000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"drow\">Drow</h3><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspDrow0000000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"elf-traits\">Tratti dell’Elfo</h3><p><strong>Tipo di creatura:</strong> Umanoide</p><p><strong>Taglia:</strong> Media (altezza di circa 150–180 centimetri)</p><p><strong>Velocità:</strong> 9 metri</p><p>In quanto elfo, il personaggio possiede i seguenti tratti speciali.</p><p><strong>Scurovisione.</strong> Il personaggio ha scurovisione fino a un raggio di 18 metri.</p><p><strong>Lignaggio elfico.</strong> Come parte di un lignaggio, è dotato di abilità soprannaturali. Scegli un lignaggio dalla tabella dei Lignaggi elfici. Il personaggio ottiene il beneficio di 1º livello del lignaggio selezionato.</p><p>Quando raggiunge i livelli 3 e 5, apprende un incantesimo di livello superiore, come mostrato nella tabella. Tale incantesimo è sempre considerato come preparato. Può lanciarlo una volta senza consumare uno slot incantesimo e ne recupera l’utilizzo in questo modo dopo aver completato un riposo lungo. Può anche lanciarlo usando gli slot incantesimo a sua disposizione del livello appropriato. La caratteristica da incantatore del personaggio può essere Intelligenza, Saggezza o Carisma per gli incantesimi lanciati con questo tratto (decidi l’abilità quando scegli il lignaggio).</p><table><caption>Lignaggio Drow</caption><thead><tr><td>Livello 1</td><td>Livello 3</td><td>Livello 5</td></tr></thead><tbody><tr><td>La portata della scurovisione aumenta fino a 36 metri. Inoltre, il personaggio conosce il trucchetto @UUID[Compendium.dnd5e.spells24.Item.phbsplDancingLig]{Luci danzanti}.</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplFaerieFire]{Luminescenza}</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplDarkness00]{Oscurità}</td></tr></tbody></table><p><strong>Retaggio fatato.</strong> Dispone di vantaggio ai tiri salvezza eseguiti per evitare o terminare la condizione Affascinato.</p><p><strong>Sensi acuti.</strong> Ha competenza in una delle seguenti abilità: Intuizione, Percezione o Sopravvivenza.</p><p><strong>Trance.</strong> Non ha bisogno di dormire e la magia non può farlo addormentare. Può completare un riposo lungo in 4 ore rimanendo in uno stato di trance meditativa, durante il quale resta cosciente.</p>"
+      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspDragonborn0 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"dragonborn-traits\">Tratti del Dragonide</h3><p><strong>Tipo di creatura: </strong>Umanoide<br><strong>Taglia: </strong>Media (circa 1,5–2,1 metri di altezza)<br><strong>Velocità:</strong> 9 metri</p><p>Come Dragonide, possiedi questi tratti speciali.</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptDraconiAnc caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptBreathWeap caption=false cite=false nameStyle=inline]</p><p><em><strong>Resistenza ai Danni.</strong></em><strong> </strong>Hai &amp;Reference[Resistance] al tipo di danno determinato dal tuo tratto Discendenza Draconica.</p><p><em><strong>Scurovisione.</strong></em> Possiedi &amp;Reference[Darkvision] con un raggio di 18 metri.</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptDraconicFl caption=false cite=false nameStyle=inline]</p>",
+      "advancement": {
+        "65BqBxGcj6z4S803": {
+          "hint": "Media (circa 1,5–2,1 metri di altezza)"
+        },
+        "jOGAWKkPIAbshOpo": {
+          "name": "Tratti del Dragonide"
+        },
+        "zD6p5SeE58pa4tGi": {
+          "name": "Tratti del Dragonide"
+        }
+      }
     },
     "phbspDwarf000000": {
       "name": "Nano",
-      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspDwarf000000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"dwarf-traits\">Tratti del Nano</h3><p><strong>Tipo di creatura:</strong> Umanoide</p><p><strong>Taglia:</strong> Media (altezza di circa 120–150 centimetri)</p><p><strong>Velocità:</strong> 9 metri</p><p>In quanto nano, il personaggio possiede i seguenti tratti speciali.</p><p><strong>Scurovisione.</strong> Ha scurovisione fino a un raggio di 36 metri.</p><p><strong>Resilienza nanica.</strong> Ha resistenza ai danni da veleno e dispone di vantaggio sui tiri salvezza eseguiti per evitare o terminare la condizione Avvelenato su se stesso.</p><p><strong>Robustezza nanica.</strong> I punti ferita massimi del personaggio aumentano di 1 e aumentano di nuovo di 1 ogni volta che acquisisce un livello.</p><p><strong>Esperto minatore.</strong> Come azione bonus, il personaggio ottiene percezione tellurica con un raggio di 18 metri per 10 minuti. Per poterla utilizzare deve trovarsi su una superficie di pietra o toccarla; la pietra può essere naturale o lavorata. Il personaggio può utilizzare questa azione bonus un numero di volte pari al valore del suo bonus di competenza, recuperando tutti gli utilizzi spesi quando completa un riposo lungo.</p>"
-    },
-    "phbspForestGnome": {
-      "name": "Gnomo, delle Foreste",
-      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspGnome000000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"gnome-traits\">Tratti dello Gnomo</h3><p><strong>Tipo di creatura:</strong> Umanoide</p><p><strong>Taglia:</strong> Piccola (altezza di circa 90–120 centimetri)</p><p><strong>Velocità:</strong> 9 metri</p><p>In quanto gnomo, il personaggio possiede i seguenti tratti speciali.</p><p><strong>Scurovisione.</strong> Il personaggio ha scurovisione fino a un raggio di 18 metri.</p><p><strong>Astuzia gnomesca.</strong> Dispone di vantaggio ai tiri salvezza su Intelligenza, Saggezza e Carisma.</p><p><strong>Lignaggio gnomesco.</strong> Come parte di un lignaggio, è dotato di abilità soprannaturali. Scegli una delle opzioni seguenti. A prescindere da quella selezionata, la caratteristica da incantatore del personaggio può essere Intelligenza, Saggezza o Carisma per gli incantesimi lanciati con questo tratto (decidi l’abilità quando scegli il lignaggio).</p><p><strong>Gnomo delle foreste.</strong> Il personaggio conosce il trucchetto @UUID[Compendium.dnd5e.spells24.Item.phbsplMinorIllus]{Illusione minore}. Inoltre, l’incantesimo @UUID[Compendium.dnd5e.spells24.Item.phbsplSpeakwithA]{Parlare con gli animali} è sempre considerato come preparato. Può lanciarlo senza consumare uno slot incantesimo un numero di volte pari al suo bonus di competenza e riacquista tutti gli usi spesi al termine di un riposo lungo. Può anche lanciare l’incantesimo usando uno qualsiasi degli slot incantesimo a sua disposizione.</p>"
+      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspDwarf000000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"dwarf-traits\">Tratti del Nano</h3><p><strong>Tipo di creatura: </strong>Umanoide<br><strong>Taglia: </strong>Media (circa 1,2–1,5 metri di altezza)<br><strong>Velocità:</strong> 9 metri</p><p>Come Nano, possiedi questi tratti speciali.</p><div class=\"hide-secrets\"><p><em><strong>Scurovisione.</strong></em><strong> </strong>Possiedi &amp;Reference[Darkvision] con un raggio di 36 metri.</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptDwarvenRes caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptDwarvenTou caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptStonecunni caption=false cite=false nameStyle=inline]</p></div>",
+      "advancement": {
+        "6HdONjMD4UozXSfC": {
+          "hint": "Media (circa 1,2–1,5 metri di altezza)"
+        },
+        "PphNMhWLl5mEgAZf": {
+          "name": "Tratti del Nano"
+        }
+      }
     },
     "phbspGoliath0000": {
       "name": "Goliath",
-      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspGoliath0000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"goliath-traits\">Tratti del Goliath</h3><p><strong>Tipo di creatura:</strong> Umanoide</p><p><strong>Taglia:</strong> Media (altezza di circa 210–240 centimetri)</p><p><strong>Velocità:</strong> 10,5 metri</p><p>In quanto goliath, il personaggio possiede i seguenti tratti speciali.</p><p><strong>Discendenza gigantica.</strong> Il personaggio discende dai giganti. Sceglie uno dei seguenti doni soprannaturali derivati dal suo retaggio; può utilizzare il beneficio un numero di volte pari al valore del suo bonus di competenza e recupera tutti gli utilizzi spesi quando completa un riposo lungo.</p><p><strong>Salta-nuvole (gigante delle nuvole).</strong> Come azione bonus, il personaggio può teletrasportarsi magicamente di un massimo di 9 metri fino a uno spazio libero che è in grado di vedere.</p><p><strong>Fuoco bruciante (gigante del fuoco).</strong> Quando colpisce un bersaglio con un tiro per colpire e gli infligge dei danni, può anche infliggergli 1d10 danni da fuoco.</p><p><strong>Brivido gelante (gigante del gelo).</strong> Quando colpisce un bersaglio con un tiro per colpire e gli infligge dei danni, può anche infliggergli 1d6 danni da freddo e ridurne la velocità di 3 metri fino all’inizio del proprio turno successivo.</p><p><strong>Forza della collina (gigante delle colline).</strong> Quando colpisce una creatura di taglia Grande o inferiore con un tiro per colpire e le infligge dei danni, quest’ultima può cadere prona.</p><p><strong>Resistenza della pietra (gigante delle pietre).</strong> Quando subisce danni, può usare una reazione per tirare 1d12, aggiungere il proprio modificatore di Costituzione al risultato e sottrarre il totale ai danni subiti.</p><p><strong>Tuono tempestoso (gigante delle tempeste).</strong> Quando subisce danni da una creatura entro 18 metri da sé, può usare una reazione per infliggerle 1d8 danni da tuono.</p><p><strong>Forma Grande.</strong> A partire dal 5º livello, come azione bonus il personaggio può diventare di taglia Grande se si trova in uno spazio sufficientemente ampio. La trasformazione dura 10 minuti o finché non la interrompe (nessuna azione richiesta). Per tutta la durata, ottiene vantaggio alle prove di Forza e la sua velocità aumenta di 3 metri. Dopo aver usato questo tratto, non può riutilizzarlo prima di aver completato un riposo lungo.</p><p><strong>Costituzione robusta.</strong> Il personaggio dispone di vantaggio a qualsiasi prova di caratteristica effettuata per non essere afferrato. Inoltre, la sua capacità di trasporto è quella di una taglia superiore.</p>"
+      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspGoliath0000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"goliath-traits\">Tratti del Goliath</h3><p><strong>Tipo di creatura: </strong>Umanoide<br><strong>Taglia: </strong>Media (circa 2,1–2,4 metri di altezza)<br><strong>Velocità:</strong> 10,5 metri</p><p>Come Goliath, possiedi questi tratti speciali.</p><div class=\"hide-secrets\"><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptGiantAnces caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptLargeForm0 caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptPowerfulBu caption=false cite=false nameStyle=inline]</p></div>",
+      "advancement": {
+        "LETPMtBLvmzWUUb0": {
+          "hint": "Media (circa 2,1–2,4 metri di altezza)"
+        },
+        "PZxMcT5tVtvvf62P": {
+          "name": "Tratti del Goliath"
+        },
+        "9cKoMls1KVDsdD4A": {
+          "name": "Tratti del Goliath"
+        }
+      }
     },
     "phbspHalfling000": {
       "name": "Halfling",
-      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspHalfling000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"halfling-traits\">Tratti dell’Halfling</h3><p><strong>Tipo di creatura:</strong> Umanoide</p><p><strong>Taglia:</strong> Piccola (altezza di circa 60–90 centimetri)</p><p><strong>Velocità:</strong> 9 metri</p><p>In quanto halfling, il personaggio possiede i seguenti tratti speciali.</p><p><strong>Coraggioso.</strong> Dispone di vantaggio ai tiri salvezza effettuati per evitare o terminare la condizione Spaventato su se stesso.</p><p><strong>Agilità halfling.</strong> Può attraversare lo spazio occupato da qualsiasi creatura più grande di lui, ma non può soffermarsi nello stesso spazio.</p><p><strong>Fortuna.</strong> Quando effettua una prova con d20 e ottiene 1, può ritirare il dado e deve utilizzare il nuovo risultato.</p><p><strong>Furtività innata.</strong> Può effettuare l’azione di Nascondersi anche se è oscurato solo da una singola creatura, purché questa sia più grande di lui di almeno una taglia.</p>"
-    },
-    "phbspHighElf0000": {
-      "name": "Elfo, Alto",
-      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspElf00000000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"high-elves\">Elfi Alti</h3><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspHighElf0000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"elf-traits\">Tratti dell’Elfo</h3><p><strong>Tipo di creatura:</strong> Umanoide</p><p><strong>Taglia:</strong> Media (altezza di circa 150–180 centimetri)</p><p><strong>Velocità:</strong> 9 metri</p><p>In quanto elfo, il personaggio possiede i seguenti tratti speciali.</p><p><strong>Scurovisione.</strong> Il personaggio ha scurovisione fino a un raggio di 18 metri.</p><p><strong>Lignaggio elfico.</strong> Come parte di un lignaggio, è dotato di abilità soprannaturali. Scegli un lignaggio dalla tabella dei Lignaggi elfici. Il personaggio ottiene il beneficio di 1º livello del lignaggio selezionato.</p><p>Quando raggiunge i livelli 3 e 5, apprende un incantesimo di livello superiore, come mostrato nella tabella. Tale incantesimo è sempre considerato come preparato. Può lanciarlo una volta senza consumare uno slot incantesimo e ne recupera l’utilizzo in questo modo dopo aver completato un riposo lungo. Può anche lanciarlo usando gli slot incantesimo a sua disposizione del livello appropriato. La caratteristica da incantatore del personaggio può essere Intelligenza, Saggezza o Carisma per gli incantesimi lanciati con questo tratto (decidi l’abilità quando scegli il lignaggio).</p><table><caption>Lignaggio Elfo Alto</caption><thead><tr><td>Livello 1</td><td>Livello 3</td><td>Livello 5</td></tr></thead><tbody><tr><td>Il personaggio conosce il trucchetto @UUID[Compendium.dnd5e.spells24.Item.phbsplPrestidigi]{Prestidigitazione}. Ogni volta che completa un riposo lungo, può sostituirlo con un altro trucchetto dalla @UUID[Compendium.dnd5e.content24.JournalEntry.phbSpells0000000.JournalEntryPage.6AnqLUowgdsqMFvz]{lista degli incantesimi del mago}.</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplDetectMagi]{Individuazione del magico}</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplMistyStep0]{Passo velato}</td></tr></tbody></table><p><strong>Retaggio fatato.</strong> Dispone di vantaggio ai tiri salvezza eseguiti per evitare o terminare la condizione Affascinato.</p><p><strong>Sensi acuti.</strong> Ha competenza in una delle seguenti abilità: Intuizione, Percezione o Sopravvivenza.</p><p><strong>Trance.</strong> Non ha bisogno di dormire e la magia non può farlo addormentare. Può completare un riposo lungo in 4 ore rimanendo in uno stato di trance meditativa, durante il quale resta cosciente.</p>"
+      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspHalfling000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"halfling-traits\">Tratti dell'Halfling</h3><p><strong>Tipo di creatura: </strong>Umanoide<br><strong>Taglia: </strong>Piccola (circa 0,6–0,9 metri di altezza)<br><strong>Velocità:</strong> 9 metri</p><p>Come Halfling, possiedi questi tratti speciali.</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptBrave00000 caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptHalflingNi caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptLuck000000 caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptNaturallyS caption=false cite=false nameStyle=inline]</p>",
+      "advancement": {
+        "GYp1vi82hSEoe3mO": {
+          "hint": "Piccola (circa 0,6–0,9 metri di altezza)"
+        },
+        "GFHErdA52SfUBvB5": {
+          "name": "Tratti dell'Halfling"
+        }
+      }
     },
     "phbspHuman000000": {
       "name": "Umano",
-      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspHuman000000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"human-traits\">Tratti dell’Umano</h3><p><strong>Tipo di creatura:</strong> Umanoide</p><p><strong>Taglia:</strong> Media (altezza di circa 120–210 centimetri) o Piccola (altezza di circa 60–120 centimetri), a scelta quando si seleziona questa specie</p><p><strong>Velocità:</strong> 9 metri</p><p>In quanto umano, il personaggio possiede i seguenti tratti speciali.</p><p><strong>Intraprendente.</strong> Ottiene Ispirazione eroica ogni volta che completa un riposo lungo.</p><p><strong>Pluriabilità.</strong> Acquisisce competenza in un’abilità a sua scelta.</p><p><strong>Versatile.</strong> Ottiene un talento Origini a sua scelta (vedi capitolo 5). È consigliato il talento Abile.</p>"
-    },
-    "phbspInfernalTie": {
-      "name": "Tiefling, Infernale",
-      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspTiefling000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"infernal\">Infernale</h3><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspInfernalTie inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"tiefling-traits\">Tratti del Tiefling</h3><p><strong>Tipo di creatura:</strong> Umanoide</p><p><strong>Taglia:</strong> Media (altezza di circa 120–210 centimetri) oppure Piccola (altezza di circa 90–120 centimetri), a tua scelta quando selezioni questa specie</p><p><strong>Velocità:</strong> 9 metri</p><p>In quanto tiefling, il personaggio possiede i seguenti tratti speciali.</p><p><strong>Scurovisione.</strong> Ha scurovisione fino a un raggio di 18 metri.</p><p><strong>Retaggio immondo.</strong> Grazie alla sua discendenza è dotato di abilità soprannaturali. Scegli un retaggio dalla tabella dei Retaggi immondi. Il personaggio ottiene il beneficio di 1º livello del retaggio selezionato.</p><p>Quando raggiunge i livelli 3 e 5, apprende un incantesimo di livello superiore, come mostrato nella tabella. Tale incantesimo è sempre considerato come preparato. Può lanciarlo una volta senza consumare uno slot incantesimo e ne recupera l’utilizzo in questo modo dopo aver completato un riposo lungo. Può anche lanciarlo usando gli slot incantesimo a sua disposizione del livello appropriato. La caratteristica da incantatore del personaggio può essere Intelligenza, Saggezza o Carisma per gli incantesimi lanciati con questo tratto (decidi l’abilità quando scegli il retaggio).</p><p><strong>Presenza ultraterrena.</strong> Conosce il trucchetto @UUID[Compendium.dnd5e.spells24.Item.phbsplThaumaturg]{Taumaturgia}. Quando lo lancia sfruttando questo tratto, l’incantesimo utilizza la stessa caratteristica da incantatore del tratto Retaggio immondo.</p><table><caption>Retaggio Infernale</caption><thead><tr><td>Livello 1</td><td>Livello 3</td><td>Livello 5</td></tr></thead><tbody><tr><td>Possiede resistenza ai danni da fuoco. Inoltre, conosce il trucchetto @UUID[Compendium.dnd5e.spells24.Item.phbsplFireBolt00]{Dardo di fuoco}.</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplHellishReb]{Intimorire infernale}</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplDarkness00]{Oscurità}</td></tr></tbody></table>"
+      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspHuman000000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"human-traits\">Tratti dell'Umano</h3><p><strong>Tipo di creatura: </strong>Umanoide<br><strong>Taglia: </strong>Media (circa 1,2–2,1 metri di altezza) o Piccola (circa 0,6–1,2 metri di altezza), a tua scelta quando selezioni questa specie<br><strong>Velocità: </strong>9 metri</p><p>Come Umano, possiedi questi tratti speciali.</p><div class=\"hide-secrets\"><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptResourcefu caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptSkillful00 caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptVersatile0 caption=false cite=false nameStyle=inline]</p></div>",
+      "advancement": {
+        "dLxv96vt2B2KOEe2": {
+          "hint": "<p>Media (circa 1,2–2,1 metri di altezza) o Piccola (circa 0,6–1,2 metri di altezza), a tua scelta quando selezioni questa specie</p>"
+        },
+        "2H3yQa0PfjBgXw2W": {
+          "name": "Tratti dell'Umano"
+        }
+      }
     },
     "phbspOrc00000000": {
       "name": "Orco",
-      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspOrc00000000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"orc-traits\">Tratti dell’Orco</h3><p><strong>Tipo di creatura:</strong> Umanoide</p><p><strong>Taglia:</strong> Media (altezza di circa 180–210 centimetri)</p><p><strong>Velocità:</strong> 9 metri</p><p>In quanto orco, il personaggio possiede i seguenti tratti speciali.</p><p><strong>Scarica di adrenalina.</strong> Il personaggio può utilizzare l’azione di Scatto come azione bonus. Ogni volta che lo fa, ottiene un numero di punti ferita temporanei pari al suo bonus di competenza. Può usare questo tratto un numero di volte pari al valore del suo bonus di competenza e recupera tutti gli utilizzi spesi quando completa un riposo breve o lungo.</p><p><strong>Scurovisione.</strong> Il personaggio dispone di scurovisione fino a un raggio di 36 metri.</p><p><strong>Resistenza implacabile.</strong> Quando scende a 0 punti ferita ma non viene ucciso sul colpo, può decidere di rimanere a 1 punto ferita. Dopo aver utilizzato questo tratto, non può riutilizzarlo prima di aver completato un riposo lungo.</p>"
-    },
-    "phbspRockGnome00": {
-      "name": "Gnomo, delle Rocce",
-      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspGnome000000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"gnome-traits\">Tratti dello Gnomo</h3><p><strong>Tipo di creatura:</strong> Umanoide</p><p><strong>Taglia:</strong> Piccola (altezza di circa 90–120 centimetri)</p><p><strong>Velocità:</strong> 9 metri</p><p>In quanto gnomo, il personaggio possiede i seguenti tratti speciali.</p><p><strong>Scurovisione.</strong> Il personaggio ha scurovisione fino a un raggio di 18 metri.</p><p><strong>Astuzia gnomesca.</strong> Dispone di vantaggio ai tiri salvezza su Intelligenza, Saggezza e Carisma.</p><p><strong>Lignaggio gnomesco.</strong> Come parte di un lignaggio, è dotato di abilità soprannaturali. A prescindere dall’opzione selezionata, la caratteristica da incantatore del personaggio può essere Intelligenza, Saggezza o Carisma per gli incantesimi lanciati con questo tratto (decidi l’abilità quando scegli il lignaggio).</p><p><strong>Gnomo delle rocce.</strong> Il personaggio conosce i trucchetti @UUID[Compendium.dnd5e.spells24.Item.phbsplMending000]{Riparare} e @UUID[Compendium.dnd5e.spells24.Item.phbsplPrestidigi]{Prestidigitazione}. Inoltre, può impiegare 10 minuti di lancio di <em>Prestidigitazione</em> per creare un minuscolo congegno meccanico (CA 5, 1 PF), come un giocattolo, un accendifuoco o un carillon. Quando crea il dispositivo, ne determina la funzione scegliendo uno degli effetti di <em>Prestidigitazione</em>; il congegno produce tale effetto ogni volta che il personaggio o un’altra creatura utilizza un’azione bonus per attivarlo a contatto. Se l’effetto selezionato presenta ulteriori opzioni, il personaggio ne sceglie una al momento della creazione del congegno. Per esempio, se seleziona l’effetto di accensione-spegnimento, decide se il dispositivo accende o spegne il fuoco; il congegno non può eseguire entrambe le funzioni. Il personaggio può avere contemporaneamente fino a tre dispositivi di questo tipo. Ciascuno si smantella 8 ore dopo la sua creazione o quando il personaggio lo smantella con un’azione di Contatto o Utilizzo.</p>"
-    },
-    "phbspWoodElf0000": {
-      "name": "Elfo, dei Boschi",
-      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspElf00000000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"wood-elves\">Elfi dei Boschi</h3><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspWoodElf0000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"elf-traits\">Tratti dell’Elfo</h3><p><strong>Tipo di creatura:</strong> Umanoide</p><p><strong>Taglia:</strong> Media (altezza di circa 150–180 centimetri)</p><p><strong>Velocità:</strong> 9 metri</p><p>In quanto elfo, il personaggio possiede i seguenti tratti speciali.</p><p><strong>Scurovisione.</strong> Il personaggio ha scurovisione fino a un raggio di 18 metri.</p><p><strong>Lignaggio elfico.</strong> Come parte di un lignaggio, è dotato di abilità soprannaturali. Scegli un lignaggio dalla tabella dei Lignaggi elfici. Il personaggio ottiene il beneficio di 1º livello del lignaggio selezionato.</p><p>Quando raggiunge i livelli 3 e 5, apprende un incantesimo di livello superiore, come mostrato nella tabella. Tale incantesimo è sempre considerato come preparato. Può lanciarlo una volta senza consumare uno slot incantesimo e ne recupera l’utilizzo in questo modo dopo aver completato un riposo lungo. Può anche lanciarlo usando gli slot incantesimo a sua disposizione del livello appropriato. La caratteristica da incantatore del personaggio può essere Intelligenza, Saggezza o Carisma per gli incantesimi lanciati con questo tratto (decidi l’abilità quando scegli il lignaggio).</p><table><caption>Lignaggio Elfo dei Boschi</caption><thead><tr><td>Livello 1</td><td>Livello 3</td><td>Livello 5</td></tr></thead><tbody><tr><td>La velocità del personaggio aumenta a 10,5 metri. Inoltre, conosce il trucchetto @UUID[Compendium.dnd5e.spells24.Item.phbsplDruidcraft]{Artificio druidico}.</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplLongstride]{Passo veloce}</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplPasswithou]{Passare senza tracce}</td></tr></tbody></table><p><strong>Retaggio fatato.</strong> Dispone di vantaggio ai tiri salvezza eseguiti per evitare o terminare la condizione Affascinato.</p><p><strong>Sensi acuti.</strong> Ha competenza in una delle seguenti abilità: Intuizione, Percezione o Sopravvivenza.</p><p><strong>Trance.</strong> Non ha bisogno di dormire e la magia non può farlo addormentare. Può completare un riposo lungo in 4 ore rimanendo in uno stato di trance meditativa, durante il quale resta cosciente.</p>"
+      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspOrc00000000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"orc-traits\">Tratti dell'Orco</h3><p><strong>Tipo di creatura:</strong> Umanoide<br><strong>Taglia: </strong>Media (circa 1,8–2,1 metri di altezza)<br><strong>Velocità:</strong> 9 metri</p><p>Come Orco, possiedi questi tratti speciali.</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptAdrenaline caption=false cite=false nameStyle=inline]</p><p><em><strong>Scurovisione.</strong></em> Possiedi &amp;Reference[Darkvision] con un raggio di 36 metri.</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptRelentless caption=false cite=false nameStyle=inline]</p>",
+      "advancement": {
+        "B2sUOuY0KhoULqlX": {
+          "hint": "<p>Media (circa 1,8–2,1 metri di altezza)</p>"
+        },
+        "C2ehwp5W2SMJ88Wy": {
+          "name": "Tratti dell'Orco"
+        }
+      }
     },
     "phbsptAbyssalLeg": {
       "name": "Retaggio immondo, Abissale",
-      "description": "<p>Il personaggio è il destinatario di un retaggio che gli conferisce abilità soprannaturali.</p><p>Quando raggiunge i livelli 3 e 5, apprende un incantesimo di livello superiore, come mostrato nella tabella. Tale incantesimo è sempre considerato come preparato. Può lanciarlo una volta senza consumare uno slot incantesimo e ne recupera l’utilizzo in questo modo dopo aver completato un riposo lungo. Può anche lanciarlo usando gli slot incantesimo a sua disposizione del livello appropriato. La caratteristica da incantatore del personaggio può essere Intelligenza, Saggezza o Carisma per gli incantesimi lanciati con questo tratto (decidi l’abilità quando scegli il retaggio).</p><h3 data-anchor=\"abyssal\">Abissale</h3><p>L’entropia dell’Abisso, il caos del Pandemonium e la disperazione di Carceri richiamano i tiefling che possiedono il retaggio abissale. Corna, pelliccia, zanne e odori peculiari sono tratti fisici comuni tra questi tiefling, molti dei quali hanno il sangue dei demoni che scorre nelle loro vene.</p><table><caption>Retaggio Abissale</caption><thead><tr><td>Livello 1</td><td>Livello 3</td><td>Livello 5</td></tr></thead><tbody><tr><td>Il personaggio possiede resistenza ai danni da veleno. Inoltre, conosce il trucchetto @UUID[Compendium.dnd5e.spells24.Item.phbsplPoisonSpra]{Spruzzo velenoso}.</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplRayofSickn]{Raggio di infermità}</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplHoldPerson]{Blocca persone}</td></tr></tbody></table><section class=\"secret\" id=\"secret-AZFLMUN7pgAxMG7Q\"><p><strong>Nota per Foundry</strong></p><p>La resistenza e gli incantesimi vengono assegnati automaticamente e ti verrà richiesto di scegliere la caratteristica da incantatore durante l’avanzamento.</p></section>"
+      "description": "<table><caption><p>Tratti del Retaggio Abissale</p></caption><thead><tr><td><p>Livello 1</p></td><td><p>Livello 3</p></td><td><p>Livello 5</p></td></tr></thead><tbody><tr><td><p>Il personaggio ha &amp;Reference[Resistance] ai danni da veleno. Inoltre, conosce il trucchetto <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplPoisonSpra]{Spruzzo velenoso}</em>.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplRayofSickn]{Raggio di infermità}</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplHoldPerson]{Blocca persone}</em></p></td></tr></tbody></table>",
+      "requirements": "Tiefling",
+      "advancement": {
+        "V8h8fLg4XG1QGewy": {
+          "hint": "<p>Il personaggio ha resistenza ai danni da veleno.</p>"
+        },
+        "VhCiGFOLtG8H93jy": {
+          "name": "Tratti Abissali"
+        },
+        "KwcwntR3Ai0R5iPN": {
+          "name": "Tratti Abissali"
+        },
+        "9iZufhdzY3XN7Em3": {
+          "name": "Tratti Abissali"
+        }
+      }
     },
     "phbsptAdrenaline": {
       "name": "Scarica di adrenalina",
       "description": "<p>Il personaggio può utilizzare l’azione di Scatto come azione bonus. Ogni volta che lo fa, ottiene un numero di punti ferita temporanei pari al suo bonus di competenza. Può usare questo tratto un numero di volte pari al valore del suo bonus di competenza e recupera tutti gli utilizzi spesi quando completa un riposo breve o lungo.</p>",
-      "requirements": "Orco"
+      "requirements": "Orco",
+      "activities": {
+        "jN5Zo6mDXll3c4Cz": {
+          "name": "Scarica di adrenalina: Scatto"
+        }
+      }
     },
     "phbsptBrave00000": {
       "name": "Coraggioso",
-      "description": "<p>Il personaggio dispone di vantaggio ai tiri salvezza effettuati per evitare o terminare la condizione &Reference[Frightened].</p>"
+      "description": "<p>Il personaggio dispone di vantaggio ai tiri salvezza effettuati per evitare o terminare la condizione &Reference[Frightened].</p>",
+      "requirements": "Halfling"
     },
     "phbsptBreathWeap": {
       "name": "Soffio",
-      "description": "<p>Quando compi l'azione di Attacco nel tuo turno, puoi sostituire uno dei tuoi attacchi con un'esalazione di energia magica in un Cono di 4,5 metri oppure in una Linea di 9 metri di lunghezza e 1,5 metri di larghezza (scegli la forma ogni volta). Ogni creatura in quell'area deve effettuare un tiro salvezza su Destrezza (CD 8 + il tuo modificatore di Costituzione + il tuo Bonus di Competenza). Se fallisce il tiro salvezza, la creatura subisce 1d10 danni del tipo determinato dal tuo tratto Discendenza Draconica. Se lo supera, subisce metà dei danni. Questo danno aumenta di 1d10 quando raggiungi il 5° livello (2d10), l'11° livello (3d10) e il 17° livello (4d10). Puoi usare quest'Arma a Soffio un numero di volte pari al tuo Bonus di Competenza e recuperi tutti gli usi spesi al termine di un Riposo Lungo.</p><section class=\"secret\" id=\"secret-iuhfGfxgl8GeYWBf\"><p><strong>Nota Foundry</strong></p><p>Le attività <strong>Arma a Soffio (Cono)</strong> e <strong>Arma a Soffio (Linea)</strong> sono entrambe configurate per il loro tipo di sagoma e includono ciascun tipo di danno. Il danno scala anche con l'aumentare del livello.</p><p>Puoi selezionare il tipo di danno nella finestra di dialogo del tiro di danno. La scelta del danno verrà ricordata in seguito. Puoi modificare le attività per rimuovere gli altri tipi di danno e saltare questa selezione.</p></section>",
-      "requirements": "Dragonide"
+      "description": "<p>Quando effettui l'azione di Attacco nel tuo turno, puoi sostituire uno dei tuoi attacchi con un'esalazione di energia magica in un Cono di 4,5 metri oppure in una Linea lunga 9 metri e larga 1,5 metri (scegli la forma ogni volta).</p><p>Ogni creatura in quell'area deve effettuare un tiro salvezza su Destrezza (CD 8 più il tuo modificatore di Costituzione e il tuo Bonus di Competenza). Se fallisce il tiro salvezza, una creatura subisce 1d10 danni del tipo determinato dal tuo tratto Discendenza Draconica. Se lo supera, una creatura subisce metà dei danni.</p><p>Questo danno aumenta di 1d10 quando raggiungi il 5º livello del personaggio (2d10), l'11º livello (3d10) e il 17º livello (4d10). Puoi usare questo Soffio un numero di volte pari al tuo Bonus di Competenza e recuperi tutti gli usi spesi quando completi un Riposo Lungo.</p>",
+      "requirements": "Dragonide",
+      "activities": {
+        "4sH1AHKZndhRFTkD": {
+          "name": "Esalazione a Cono"
+        },
+        "aZ8ttfiUNwht6Xtz": {
+          "name": "Esalazione in Linea"
+        }
+      }
     },
     "phbsptChthonicLe": {
       "name": "Retaggio immondo, Ctonio",
-      "description": "<p>Il personaggio è il destinatario di un retaggio che gli conferisce abilità soprannaturali.</p><p>Quando raggiunge i livelli 3 e 5, apprende un incantesimo di livello superiore, come mostrato nella tabella. Tale incantesimo è sempre considerato come preparato. Può lanciarlo una volta senza consumare uno slot incantesimo e ne recupera l’utilizzo in questo modo dopo aver completato un riposo lungo. Può anche lanciarlo usando gli slot incantesimo a sua disposizione del livello appropriato. La caratteristica da incantatore del personaggio può essere Intelligenza, Saggezza o Carisma per gli incantesimi lanciati con questo tratto (decidi l’abilità quando scegli il retaggio).</p><h3 data-anchor=\"chthonic\">Ctonio</h3><p>I tiefling che possiedono il retaggio ctonio avvertono non solo il richiamo di Carceri, ma anche l’avidità di Gehenna e la cupezza di Ade. Alcuni di questi tiefling hanno un aspetto cadaverico. Altri possiedono la bellezza ultraterrena di una succuba, oppure presentano tratti fisici in comune con una strega notturna, uno yugoloth o qualche altro antenato immondo di allineamento Neutrale Malvagio.</p><table><caption>Retaggio Ctonio</caption><thead><tr><td>Livello 1</td><td>Livello 3</td><td>Livello 5</td></tr></thead><tbody><tr><td>Il personaggio possiede resistenza ai danni necrotici. Inoltre, conosce il trucchetto @UUID[Compendium.dnd5e.spells24.Item.phbsplChillTouch]{Tocco gelido}.</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplFalseLife0]{Vita falsata}</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplRayofEnfee]{Raggio di affaticamento}</td></tr></tbody></table><section class=\"secret\" id=\"secret-GmBAOZVbkBYItbCL\"><p><strong>Nota per Foundry</strong></p><p>La resistenza e gli incantesimi vengono assegnati automaticamente e ti verrà richiesto di scegliere la caratteristica da incantatore durante l’avanzamento.</p></section>"
+      "description": "<table><caption><p>Tratti del Retaggio Ctonio</p></caption><thead><tr><td><p>Livello 1</p></td><td><p>Livello 3</p></td><td><p>Livello 5</p></td></tr></thead><tbody><tr><td><p>Il personaggio ha &amp;Reference[Resistance] ai danni necrotici. Inoltre, conosce il trucchetto <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplChillTouch]{Tocco gelido}</em>.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplFalseLife0]{Vita falsata}</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplRayofEnfee]{Raggio di affaticamento}</em></p></td></tr></tbody></table>",
+      "requirements": "Tiefling",
+      "advancement": {
+        "O6M9VGAwHx9Kkfhj": {
+          "hint": "<p>Il personaggio ha resistenza ai danni necrotici.</p>"
+        },
+        "pIi692Cevlw7qZRe": {
+          "name": "Tratti Ctoni"
+        },
+        "DU7Y6D1IJSSgObJK": {
+          "name": "Tratti Ctoni"
+        },
+        "R0k1RmQximNOQw1R": {
+          "name": "Tratti Ctoni"
+        }
+      }
     },
     "phbsptCloudsJaun": {
       "name": "Salta-nuvole",
-      "description": "<p>Come azione bonus, il personaggio può teletrasportarsi magicamente di un massimo di 9 metri fino a uno spazio libero che è in grado di vedere.</p>"
+      "description": "<p>Come azione bonus, il personaggio può teletrasportarsi magicamente di un massimo di 9 metri fino a uno spazio libero che è in grado di vedere.</p>",
+      "activities": {
+        "t4npBWLqABsnPZwL": {
+          "name": "Salta-nuvole"
+        }
+      },
+      "requirements": "Goliath"
     },
     "phbsptDraconicFl": {
       "name": "Volo draconico",
-      "description": "<p>Quando il personaggio raggiunge il 5º livello, può incanalare dell’energia draconica per ottenere un volo temporaneo. Come azione bonus, può far spuntare dalla schiena delle ali spettrali che durano per 10 minuti, fino a quando decide di farle scomparire (nessuna azione richiesta) o finché non è affetto dalla condizione &Reference[Incapacitated]. Durante tale periodo, dispone di una velocità di volo pari alla sua velocità. L’aspetto delle ali riflette il tipo di energia del suo Soffio. Dopo aver usato questo tratto, non può riutilizzarlo prima di aver completato un riposo lungo.</p><section id=\"secret-pP4PH5jVYBp1OEa3\" class=\"secret\"><p><strong>Nota per Foundry</strong></p><p>Questa caratteristica include un Effetto Attivo per la tracciatura, ma non concede automaticamente la velocità di volo.</p></section>"
+      "description": "<p>Quando raggiungi il 5º livello del personaggio, puoi incanalare la magia draconica per ottenere un volo temporaneo. Come Azione Bonus, fai spuntare ali spettrali sulla schiena che durano per 10 minuti o finché non le ritrai (nessuna azione richiesta) o finché non hai la condizione Incapacitato. Durante quel periodo, hai una Velocità di Volo pari alla tua Velocità. Le tue ali sembrano fatte della stessa energia del tuo Soffio. Una volta usato questo tratto, non puoi usarlo di nuovo finché non completi un Riposo Lungo.</p>",
+      "activities": {
+        "FrsJbUcch66Cr7OZ": {
+          "name": "Volo Draconico"
+        }
+      },
+      "effects": {
+        "waI4oHqhpbKUem0M": {
+          "name": "Volo Draconico"
+        }
+      }
     },
     "phbsptDrowElfLin": {
       "name": "Lignaggio elfico, Drow",
-      "description": "<p>Come parte di un lignaggio, il personaggio è dotato di abilità soprannaturali.</p><p>Quando raggiunge i livelli 3 e 5, apprende un incantesimo di livello superiore, come mostrato nella tabella. Tale incantesimo è sempre considerato come preparato. Può lanciarlo una volta senza consumare uno slot incantesimo e ne recupera l’utilizzo in questo modo dopo aver completato un riposo lungo. Può anche lanciarlo usando gli slot incantesimo a sua disposizione del livello appropriato. La caratteristica da incantatore del personaggio può essere Intelligenza, Saggezza o Carisma per gli incantesimi lanciati con questo tratto (decidi l’abilità quando scegli il lignaggio).</p><h3>Lignaggio Drow</h3><table><thead><tr><td><p>Livello 1</p></td><td><p>Livello 3</p></td><td><p>Livello 5</p></td></tr></thead><tbody><tr><td><p>La portata della scurovisione aumenta fino a 36 metri. Inoltre, il personaggio conosce il trucchetto @UUID[Compendium.dnd5e.spells24.Item.phbsplDancingLig]{Luci danzanti}.</p></td><td><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplFaerieFire]{Luminescenza}</p></td><td><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplDarkness00]{Oscurità}</p></td></tr></tbody></table><section class=\"secret\" id=\"secret-9CEnkbCgcLTJ03JL\"><p><strong>Nota per Foundry</strong></p><p>Le caratteristiche e gli incantesimi pertinenti verranno assegnati automaticamente quando selezioni la specie e man mano che il personaggio sale di livello.</p></section>",
-      "requirements": "Elfo"
+      "description": "<table><caption><p>Privilegi del Lignaggio Drow</p></caption><thead><tr><td><p>Livello 1</p></td><td><p>Livello 3</p></td><td><p>Livello 5</p></td></tr></thead><tbody><tr><td><p>Il raggio della tua &amp;Reference[Darkvision] aumenta a 36 metri. Conosci inoltre il trucchetto <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplDancingLig]{Luci Danzanti}</em>.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplFaerieFire]{Luminescenza}</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplDarkness00]{Oscurità}</em></p></td></tr></tbody></table>",
+      "requirements": "Elfo",
+      "advancement": {
+        "LWGXpgeZc3PwUgTg": {
+          "name": "Tratti del Drow"
+        },
+        "hIn6cR8fRweVWhTp": {
+          "name": "Tratti del Drow"
+        },
+        "18x2qczDE0MerZfa": {
+          "name": "Tratti del Drow"
+        }
+      },
+      "effects": {
+        "QVBCW93YJcBqKBVW": {
+          "name": "Lignaggio Drow",
+          "description": "<p>Il raggio della tua &amp;Reference[Darkvision] aumenta a 36 metri.</p>"
+        }
+      }
     },
     "phbsptDwarvenRes": {
       "name": "Resilienza nanica",
       "description": "<p>Il personaggio possiede resistenza ai danni da veleno. Inoltre, dispone di vantaggio sui tiri salvezza eseguiti per evitare o terminare la condizione Avvelenato su se stesso.</p><section id=\"secret-EDaMIgklKLK2il2D\" class=\"secret\"><p><strong>Nota per Foundry</strong></p><p>La resistenza ai danni da veleno viene assegnata automaticamente, mentre il vantaggio ai tiri salvezza contro la condizione Avvelenato non viene applicato automaticamente.</p></section>",
-      "requirements": "Nano"
+      "requirements": "Nano",
+      "advancement": {
+        "S3kro3b0bq0Ks6Y8": {
+          "hint": "<p>Hai Resistenza ai danni da Veleno.</p>"
+        }
+      }
     },
     "phbsptDwarvenTou": {
       "name": "Robustezza nanica",
-      "description": "<p>I punti ferita massimi del personaggio aumentano di 1 e aumentano di nuovo di 1 ogni volta che acquisisce un livello.</p><section class=\"secret\" id=\"secret-FK9DFLudP5EzEss9\"><p><strong>Nota per Foundry</strong></p><p>L’aumento dei punti ferita massimi viene gestito automaticamente a ogni livello.</p></section>",
+      "description": "<p>Il tuo massimo di Punti Ferita aumenta di 1 e aumenta di nuovo di 1 ogni volta che sali di livello.</p>",
       "requirements": "Nano",
       "effects": {
         "Na7W3p67eT9YqW87": {
@@ -169,11 +358,17 @@
     },
     "phbsptFiresBurn0": {
       "name": "Fuoco bruciante",
-      "description": "<p>Quando il personaggio colpisce un bersaglio con un tiro per colpire e gli infligge dei danni, può anche infliggergli 1d10 danni da fuoco.</p>"
+      "description": "<p>Quando il personaggio colpisce un bersaglio con un tiro per colpire e gli infligge dei danni, può anche infliggergli 1d10 danni da fuoco.</p>",
+      "activities": {
+        "002cv19dj8WGzSl2": {
+          "name": "Bruciatura"
+        }
+      },
+      "requirements": "Goliath"
     },
     "phbsptForestGnom": {
       "name": "Lignaggio gnomesco, Foreste",
-      "description": "<p>Il personaggio conosce il trucchetto @UUID[Compendium.dnd5e.spells24.Item.phbsplMinorIllus]{Illusione minore}. Inoltre, l’incantesimo @UUID[Compendium.dnd5e.spells24.Item.phbsplSpeakwithA]{Parlare con gli animali} è sempre considerato come preparato. Può lanciarlo senza consumare uno slot incantesimo un numero di volte pari al suo bonus di competenza e riacquista tutti gli usi spesi al termine di un riposo lungo. Può anche lanciare l’incantesimo usando uno qualsiasi degli slot incantesimo a sua disposizione.</p><section id=\"secret-CwVBuqSGI27gl6R9\" class=\"secret\"><p><strong>Nota per Foundry</strong></p><p>Gli utilizzi gratuiti dell’incantesimo sono già inclusi nella voce dell’incantesimo.</p></section>",
+      "description": "<p>Il personaggio conosce il trucchetto <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplMinorIllus]{Illusione minore}</em>. Inoltre, ha sempre preparato l'incantesimo <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplSpeakwithA]{Parlare con gli animali}</em>. Può lanciarlo senza consumare uno slot incantesimo un numero di volte pari al proprio bonus di competenza e recupera tutti gli utilizzi spesi quando completa un riposo lungo. Può anche usare qualsiasi slot incantesimo a sua disposizione per lanciare l'incantesimo.</p>",
       "requirements": "Gnomo",
       "advancement": {
         "5ENIyYfAxcpuh426": {
@@ -186,50 +381,119 @@
     },
     "phbsptFrostsChil": {
       "name": "Brivido gelante",
-      "description": "<p>Quando il personaggio colpisce un bersaglio con un tiro per colpire e gli infligge dei danni, può anche infliggergli 1d6 danni da freddo e ridurne la velocità di 3 metri fino all’inizio del proprio turno successivo.</p><section id=\"secret-jxuUuY0r33aiP0zL\" class=\"secret\"><p><strong>Nota per Foundry</strong></p><p>Questa caratteristica include un Active Effect che può essere utilizzato per il tracciamento e riduce la velocità del bersaglio di 3 metri.</p></section>",
+      "description": "<p>Quando il personaggio colpisce un bersaglio con un tiro per colpire e gli infligge danni, può anche infliggergli 1d6 danni da freddo e ridurne la velocità di 3 metri fino all'inizio del proprio turno successivo.</p>",
       "effects": {
         "YHKgdj2KIbQRBZWW": {
           "name": "Raffreddato"
         }
-      }
+      },
+      "activities": {
+        "6goWQaWLexUqgig8": {
+          "name": "Brivido"
+        }
+      },
+      "requirements": "Goliath"
     },
     "phbsptGiantAnces": {
       "name": "Discendenza gigantica",
-      "description": "<p>Il personaggio discende dai giganti. Sceglie uno dei seguenti benefici, un dono soprannaturale derivato dal suo retaggio; può utilizzare il beneficio un numero di volte pari al valore del suo bonus di competenza e recupera tutti gli utilizzi spesi quando completa un riposo lungo.</p><p><strong>Salta-nuvole (gigante delle nuvole).</strong> Come azione bonus, il personaggio può teletrasportarsi magicamente di un massimo di 9 metri fino a uno spazio libero che è in grado di vedere.</p><p><strong>Fuoco bruciante (gigante del fuoco).</strong> Quando colpisce un bersaglio con un tiro per colpire e gli infligge dei danni, può anche infliggergli 1d10 danni da fuoco.</p><p><strong>Brivido gelante (gigante del gelo).</strong> Quando colpisce un bersaglio con un tiro per colpire e gli infligge dei danni, può anche infliggergli 1d6 danni da freddo e ridurne la velocità di 3 metri fino all’inizio del proprio turno successivo.</p><p><strong>Forza della collina (gigante delle colline).</strong> Quando colpisce una creatura di taglia Grande o inferiore con un tiro per colpire e le infligge dei danni, quest’ultima può cadere prona.</p><p><strong>Resistenza della pietra (gigante delle pietre).</strong> Quando subisce danni, può usare una reazione per tirare 1d12, aggiungere il proprio modificatore di Costituzione al risultato e sottrarre il totale ai danni subiti.</p><p><strong>Tuono tempestoso (gigante delle tempeste).</strong> Quando subisce danni da una creatura entro 18 metri da sé, può usare una reazione per infliggerle 1d8 danni da tuono.</p>"
+      "description": "<p>Il personaggio discende dai giganti. Sceglie uno dei seguenti benefici, un dono soprannaturale derivato dalla sua discendenza; può usare il beneficio scelto un numero di volte pari al proprio bonus di competenza e recupera tutti gli utilizzi spesi quando completa un riposo lungo:</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptCloudsJaun caption=false cite=false classes=\"subfeature\" nameStyle=inline]{Salta-nuvole (Gigante delle Nuvole)}</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptFiresBurn0 caption=false cite=false classes=\"subfeature\" nameStyle=inline]{Fuoco bruciante (Gigante del Fuoco)}</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptFrostsChil caption=false cite=false classes=\"subfeature\" nameStyle=inline]{Brivido gelante (Gigante del Gelo)}</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptHillsTumbl caption=false cite=false classes=\"subfeature\" nameStyle=inline]{Forza della collina (Gigante delle Colline)}</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptStonesEndu caption=false cite=false classes=\"subfeature\" nameStyle=inline]{Resistenza della pietra (Gigante delle Pietre)}</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptStormsThun caption=false cite=false classes=\"subfeature\" nameStyle=inline]{Tuono tempestoso (Gigante delle Tempeste)}</p>",
+      "requirements": "Goliath",
+      "advancement": {
+        "LrdYfRLrRlgsZrNn": {
+          "hint": "<p>Il personaggio discende dai giganti. Sceglie uno dei seguenti benefici, un dono soprannaturale derivato dalla sua discendenza.</p>",
+          "name": "Discendenza gigantica"
+        }
+      }
     },
     "phbsptGnomishCun": {
       "name": "Astuzia gnomesca",
       "description": "<p>Il personaggio dispone di vantaggio ai tiri salvezza su Intelligenza, Saggezza e Carisma.</p>",
-      "requirements": "Gnomo"
+      "requirements": "Gnomo",
+      "effects": {
+        "KNWLGPsZSHtINp6L": {
+          "name": "Astuzia Gnomesca",
+          "description": "<p>Il personaggio dispone di vantaggio ai tiri salvezza su Intelligenza, Saggezza e Carisma.</p>"
+        }
+      }
     },
     "phbsptHalflingNi": {
       "name": "Agilità halfling",
-      "description": "<p>Il personaggio può attraversare lo spazio occupato da qualsiasi creatura più grande di lui, ma non può soffermarsi nello stesso spazio.</p>"
+      "description": "<p>Il personaggio può attraversare lo spazio occupato da qualsiasi creatura più grande di lui, ma non può soffermarsi nello stesso spazio.</p>",
+      "requirements": "Halfling",
+      "effects": {
+        "GQdaDsAEio14WFfG": {
+          "name": "Agilità halfling"
+        }
+      }
     },
     "phbsptHighElfLin": {
       "name": "Lignaggio elfico, Elfo Alto",
-      "description": "<p>Come parte di un lignaggio, il personaggio è dotato di abilità soprannaturali.</p><p>Quando raggiunge i livelli 3 e 5, apprende un incantesimo di livello superiore, come mostrato nella tabella. Tale incantesimo è sempre considerato come preparato. Può lanciarlo una volta senza consumare uno slot incantesimo e ne recupera l’utilizzo in questo modo dopo aver completato un riposo lungo. Può anche lanciarlo usando gli slot incantesimo a sua disposizione del livello appropriato. La caratteristica da incantatore del personaggio può essere Intelligenza, Saggezza o Carisma per gli incantesimi lanciati con questo tratto (decidi l’abilità quando scegli il lignaggio).</p><table><caption>Lignaggio Elfo Alto</caption><thead><tr><td>Livello 1</td><td>Livello 3</td><td>Livello 5</td></tr></thead><tbody><tr><td>Il personaggio conosce il trucchetto @UUID[Compendium.dnd5e.spells24.Item.phbsplPrestidigi]{Prestidigitazione}. Ogni volta che completa un riposo lungo, può sostituirlo con un altro trucchetto dalla lista degli incantesimi del mago.</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplDetectMagi]{Individuazione del magico}</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplMistyStep0]{Passo velato}</td></tr></tbody></table><section class=\"secret\" id=\"secret-9CEnkbCgcLTJ03JL\"><p><strong>Nota per Foundry</strong></p><p>Le caratteristiche e gli incantesimi pertinenti verranno assegnati automaticamente quando selezioni la specie e man mano che il personaggio sale di livello.</p></section>",
-      "requirements": "Elfo"
+      "description": "<table><caption><p>Tratti del Lignaggio Elfo Alto</p></caption><thead><tr><td><p>Livello 1</p></td><td><p>Livello 3</p></td><td><p>Livello 5</p></td></tr></thead><tbody><tr><td><p>Il personaggio conosce il trucchetto <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplPrestidigi]{Prestidigitazione}</em>. Ogni volta che completa un riposo lungo, può sostituire quel trucchetto con un altro trucchetto dalla lista degli incantesimi del mago.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplDetectMagi]{Individuazione del magico}</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplMistyStep0]{Passo velato}</em></p></td></tr></tbody></table>",
+      "requirements": "Elfo",
+      "advancement": {
+        "hraql8YRB41ssDA6": {
+          "name": "Tratti dell'Elfo Alto"
+        },
+        "iztB4GPENKXiA72M": {
+          "name": "Tratti dell'Elfo Alto"
+        },
+        "1LZlC6uInez1oV7n": {
+          "name": "Tratti dell'Elfo Alto"
+        }
+      }
     },
     "phbsptHillsTumbl": {
       "name": "Forza della collina",
-      "description": "<p>Quando il personaggio colpisce una creatura di taglia Grande o inferiore con un tiro per colpire e le infligge dei danni, può conferirle la condizione &Reference[Prone].</p>"
+      "description": "<p>Quando il personaggio colpisce una creatura di taglia Grande o inferiore con un tiro per colpire e le infligge dei danni, può conferirle la condizione &Reference[Prone].</p>",
+      "activities": {
+        "I2wKOUDxhIb5hHb7": {
+          "name": "Forza della collina"
+        }
+      },
+      "requirements": "Goliath"
     },
     "phbsptInfernalLe": {
       "name": "Retaggio immondo, Infernale",
-      "description": "<p>Il personaggio è il destinatario di un retaggio che gli conferisce abilità soprannaturali.</p><p>Quando raggiunge i livelli 3 e 5, apprende un incantesimo di livello superiore, come mostrato nella tabella. Tale incantesimo è sempre considerato come preparato. Può lanciarlo una volta senza consumare uno slot incantesimo e ne recupera l’utilizzo in questo modo dopo aver completato un riposo lungo. Può anche lanciarlo usando gli slot incantesimo a sua disposizione del livello appropriato. La caratteristica da incantatore del personaggio può essere Intelligenza, Saggezza o Carisma per gli incantesimi lanciati con questo tratto (decidi l’abilità quando scegli il retaggio).</p><h3 data-anchor=\"infernal\">Infernale</h3><p>Il retaggio infernale collega i tiefling non solo a Gehenna, ma anche ai Nove Inferi e ai campi di battaglia furiosi di Acheron. Corna, spine, code, occhi dorati e un lieve odore di zolfo o fumo sono tratti fisici comuni tra questi tiefling, molti dei quali fanno risalire la propria discendenza ai diavoli.</p><table><caption>Retaggio Infernale</caption><thead><tr><td>Livello 1</td><td>Livello 3</td><td>Livello 5</td></tr></thead><tbody><tr><td>Il personaggio possiede resistenza ai danni da fuoco. Inoltre, conosce il trucchetto @UUID[Compendium.dnd5e.spells24.Item.phbsplFireBolt00]{Dardo di fuoco}.</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplHellishReb]{Intimorire infernale}</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplDarkness00]{Oscurità}</td></tr></tbody></table><section class=\"secret\" id=\"secret-UpLnecebx3jeydEG\"><p><strong>Nota per Foundry</strong></p><p>La resistenza e gli incantesimi vengono assegnati automaticamente e ti verrà richiesto di scegliere la caratteristica da incantatore durante l’avanzamento.</p></section>"
+      "description": "<table><caption><p>Tratti del Retaggio Infernale</p></caption><thead><tr><td><p>Livello 1</p></td><td><p>Livello 3</p></td><td><p>Livello 5</p></td></tr></thead><tbody><tr><td><p>Il personaggio ha &amp;Reference[Resistance] ai danni da fuoco. Inoltre, conosce il trucchetto <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplFireBolt00]{Dardo di fuoco}</em>.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplHellishReb]{Intimorire infernale}</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplDarkness00]{Oscurità}</em></p></td></tr></tbody></table>",
+      "requirements": "Tiefling",
+      "advancement": {
+        "9V9xGP0Fsqh3NDsB": {
+          "hint": "<p>Il personaggio ha resistenza ai danni da fuoco.</p>"
+        },
+        "gMovXMwHeD9cCL99": {
+          "name": "Tratti Infernali"
+        },
+        "ol3SWLw2FTNEiXrb": {
+          "name": "Tratti Infernali"
+        },
+        "cj8h25IH0Zvdy3Bm": {
+          "name": "Tratti Infernali"
+        }
+      }
     },
     "phbsptKeenSenses": {
       "name": "Sensi acuti",
-      "description": "<p>Il personaggio ha competenza nelle abilità Intuizione, Percezione o Sopravvivenza.</p><section id=\"secret-Tecxufp7EFDVqTEY\" class=\"secret\"><p><strong>Nota per Foundry</strong></p><p>La scelta dell’abilità verrà richiesta dopo aver selezionato questa specie.</p></section>",
-      "requirements": "Elfo"
+      "description": "<p>Il personaggio ha competenza nell'abilità Intuizione, Percezione o Sopravvivenza.</p>",
+      "requirements": "Elfo",
+      "advancement": {
+        "nccRK77cXNtEHCHX": {
+          "hint": "<p>Il personaggio ha competenza nell'abilità Intuizione, Percezione o Sopravvivenza.</p>"
+        }
+      }
     },
     "phbsptLargeForm0": {
       "name": "Forma Grande",
-      "description": "<p>A partire dal 5º livello, il personaggio può cambiare la propria taglia in Grande come azione bonus, purché si trovi in uno spazio sufficientemente ampio. La trasformazione dura 10 minuti o finché non la interrompe (nessuna azione richiesta). Per tutta la durata, dispone di vantaggio alle prove di Forza e la sua velocità aumenta di 3 metri. Dopo aver utilizzato questo tratto, non può riutilizzarlo prima di aver completato un riposo lungo.</p><section class=\"secret\" id=\"secret-MnS2QCGjgh6nXxEa\"><p><strong>Nota per Foundry</strong></p><p>Questa caratteristica include un Active Effect che automatizza l’aumento della velocità e il vantaggio alle prove di Forza.</p></section>",
+      "description": "<p>A partire dal 5° livello di personaggio, il personaggio può cambiare la propria taglia in Grande come azione bonus, se si trova in uno spazio sufficientemente ampio. Questa trasformazione dura 10 minuti o finché non la termina (nessuna azione richiesta). Per tutta la durata, dispone di vantaggio alle prove di Forza e la sua &amp;Reference[Speed] aumenta di 3 metri. Una volta utilizzato questo tratto, non può riutilizzarlo finché non completa un riposo lungo.</p>",
       "activities": {
         "5jJ0wfYo2b4k26Em": {
           "name": "Ingrandire"
+        }
+      },
+      "requirements": "Goliath",
+      "effects": {
+        "QI7POclNlvX9a8VD": {
+          "name": "Forma Grande",
+          "description": "<p>Per tutta la durata, il personaggio dispone di vantaggio alle prove di Forza e la sua velocità aumenta di 3 metri. Una volta utilizzato questo tratto, non può riutilizzarlo finché non completa un riposo lungo.</p>"
         }
       }
     },
@@ -240,11 +504,13 @@
         "k1FDpZEBCHzRsFSA": {
           "name": "Fortuna"
         }
-      }
+      },
+      "requirements": "Halfling"
     },
     "phbsptNaturallyS": {
       "name": "Furtività innata",
-      "description": "<p>Il personaggio può effettuare l’azione &Reference[Hide] anche quando è oscurato solo da una creatura che sia più grande di lui di almeno una taglia.</p>"
+      "description": "<p>Il personaggio può effettuare l’azione &Reference[Hide] anche quando è oscurato solo da una creatura che sia più grande di lui di almeno una taglia.</p>",
+      "requirements": "Halfling"
     },
     "phbsptOtherworld": {
       "name": "Presenza ultraterrena",
@@ -253,40 +519,65 @@
         "YENpPevreTnGrRVK": {
           "name": "Trucchetto"
         }
-      }
+      },
+      "requirements": "Tiefling"
     },
     "phbsptPowerfulBu": {
       "name": "Costituzione robusta",
-      "description": "<p>Il personaggio ha vantaggio a qualsiasi prova di caratteristica effettuata per terminare la condizione &Reference[Grappled apply=false]. Inoltre, la capacità di trasporto del personaggio è quella di una taglia superiore.</p><section class=\"secret\" id=\"secret-7qaTRjmRe4PD41G3\"><p><strong>Nota per Foundry</strong></p><p>Questa caratteristica include un Effetto Attivo che aggiorna automaticamente la taglia del personaggio ai fini della capacità di carico.</p></section>"
+      "description": "<p>Il personaggio dispone di vantaggio a qualsiasi prova di caratteristica effettuata per terminare la condizione &amp;Reference[Grappled apply=false]. Inoltre, conta come di una taglia superiore quando si determina la sua capacità di trasporto.</p>",
+      "requirements": "Goliath",
+      "effects": {
+        "ge1u3EIFvsoj3jZu": {
+          "name": "Costituzione robusta"
+        }
+      }
     },
     "phbsptRelentless": {
       "name": "Resistenza implacabile",
       "description": "<p>Quando il personaggio viene ridotto a 0 punti ferita ma non ucciso sul colpo, può scegliere di scendere a 1 punto ferita invece. Dopo aver utilizzato questo tratto, non può riutilizzarlo prima di aver completato un riposo lungo.</p>",
-      "requirements": "Orco"
+      "requirements": "Orco",
+      "activities": {
+        "DULUqgjDy0u99UKM": {
+          "name": "Resistere implacabilmente"
+        }
+      }
     },
     "phbsptResourcefu": {
       "name": "Intraprendente",
-      "description": "<p>Il personaggio ottiene Ispirazione eroica ogni volta che completa un riposo lungo.</p>",
+      "description": "<p>Il personaggio ottiene @UUID[Compendium.dnd5e.content24.JournalEntry.phbAppendixCRule.JournalEntryPage.AQ1oTG7jHy5kZuN9]{Ispirazione eroica} ogni volta che completa un riposo lungo.</p><section id=\"secret-76Fxj5ArEsAJk2ZO\" class=\"secret\"><p><strong>Nota Foundry</strong></p><p>L'utilizzo dell'attività di questo tratto non conferisce automaticamente Ispirazione eroica.</p></section>",
       "requirements": "Umano"
     },
     "phbsptRockGnomeL": {
       "name": "Lignaggio gnomesco, Rocce",
-      "description": "<p>Il personaggio conosce i trucchetti @UUID[Compendium.dnd5e.spells24.Item.phbsplMending000]{Riparare} e @UUID[Compendium.dnd5e.spells24.Item.phbsplPrestidigi]{Prestidigitazione}. Inoltre, può impiegare 10 minuti di lancio di <em>Prestidigitazione</em> per creare un minuscolo congegno meccanico (CA 5, 1 PF), come un giocattolo, un accendifuoco o un carillon. Quando crea il dispositivo, ne determina la funzione scegliendo uno degli effetti di <em>Prestidigitazione</em>; il congegno produce tale effetto ogni volta che il personaggio o un’altra creatura utilizza un’azione bonus per attivarlo a contatto. Se l’effetto selezionato presenta ulteriori opzioni, il personaggio ne sceglie una al momento della creazione del congegno. Per esempio, se seleziona l’effetto di accensione-spegnimento, decide se il dispositivo accende o spegne il fuoco; il congegno non può eseguire entrambe le funzioni. Il personaggio può avere contemporaneamente fino a tre dispositivi di questo tipo. Ciascuno si smantella 8 ore dopo la sua creazione o quando il personaggio lo smantella con un’azione di Contatto o Utilizzo.</p>",
+      "description": "<p>Il personaggio conosce i trucchetti <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplMending000]{Riparare}</em> e <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplPrestidigi]{Prestidigitazione}</em>. Inoltre, può impiegare 10 minuti lanciando <em>Prestidigitazione</em> per creare un congegno a orologeria di taglia Minuscola (CA 5, 1 PF), come un giocattolo, un accendifuoco o un carillon. Quando crea il congegno, ne determina la funzione scegliendo un effetto di <em>Prestidigitazione</em>; il congegno produce quell'effetto ogni volta che il personaggio o un'altra creatura usa un'azione bonus per attivarlo con un contatto. Se l'effetto scelto presenta ulteriori opzioni, il personaggio ne sceglie una per il congegno al momento della creazione. Per esempio, se sceglie l'effetto di accensione-spegnimento dell'incantesimo, determina se il congegno accende o spegne il fuoco; il congegno non fa entrambe le cose. Il personaggio può avere fino a tre congegni di questo tipo attivi contemporaneamente, e ciascuno si disfa 8 ore dopo la sua creazione o quando il personaggio lo smantella con un contatto come azione &amp;Reference[Utilize].</p>",
       "requirements": "Gnomo",
       "advancement": {
         "RNvJhB97kaJrZTfU": {
           "name": "Trucchetti"
         }
+      },
+      "activities": {
+        "lw35fEVbZZCAR086": {
+          "description": {
+            "value": "<p>Il personaggio può impiegare 10 minuti lanciando <em>Prestidigitazione</em> per creare un congegno a orologeria di taglia Minuscola (CA 5, 1 PF), come un giocattolo, un accendifuoco o un carillon. Quando crea il congegno, ne determina la funzione scegliendo un effetto di <em>Prestidigitazione</em>; il congegno produce quell'effetto ogni volta che il personaggio o un'altra creatura usa un'azione bonus per attivarlo con un contatto. Se l'effetto scelto presenta ulteriori opzioni, il personaggio ne sceglie una per il congegno al momento della creazione. Per esempio, se sceglie l'effetto di accensione-spegnimento dell'incantesimo, determina se il congegno accende o spegne il fuoco; il congegno non fa entrambe le cose. Il personaggio può avere fino a tre congegni di questo tipo attivi contemporaneamente, e ciascuno si disfa 8 ore dopo la sua creazione o quando il personaggio lo smantella con un contatto come azione &amp;Reference[Utilize].</p>"
+          }
+        }
       }
     },
     "phbsptSkillful00": {
       "name": "Pluriabilità",
-      "description": "<p>Il personaggio acquisisce competenza in un’abilità a sua scelta.</p><section id=\"secret-lvP62g2xTxkz2VN3\" class=\"secret\"><p><strong>Nota per Foundry</strong></p><p>La scelta dell’abilità verrà richiesta quando si seleziona questa specie.</p></section>",
-      "requirements": "Umano"
+      "description": "<p>Il personaggio acquisisce competenza in un'abilità a sua scelta.</p>",
+      "requirements": "Umano",
+      "advancement": {
+        "xIdIaWtTj1cBERln": {
+          "hint": "<p>Il personaggio acquisisce competenza in un'abilità a sua scelta.</p>",
+          "name": "Pluriabilità"
+        }
+      }
     },
     "phbsptStonecunni": {
       "name": "Esperto minatore",
-      "description": "<p>Come azione bonus, il personaggio ottiene percezione tellurica con un raggio di 18 metri per 10 minuti. Per poterla utilizzare deve trovarsi su una superficie di pietra o toccarla; la pietra può essere naturale o lavorata. Il personaggio può utilizzare questa azione bonus un numero di volte pari al valore del suo bonus di competenza, recuperando tutti gli utilizzi spesi quando completa un riposo lungo.</p><section class=\"secret\" id=\"secret-7BtT80083mC3Eavg\"><p><strong>Nota per Foundry</strong></p><p>Questa caratteristica include gli utilizzi limitati e un Active Effect che conferisce percezione tellurica con un raggio di 18 metri. Non aggiorna automaticamente le impostazioni di visione del Token.</p></section>",
+      "description": "<p>Come Azione Bonus, ottieni &amp;Reference[Tremorsense] con un raggio di 18 metri per 10 minuti. Devi trovarti su una superficie di pietra o toccare una superficie di pietra per usare questa Percezione Tellurica. La pietra può essere naturale o lavorata. Puoi usare questa Azione Bonus un numero di volte pari al tuo Bonus di Competenza e recuperi tutti gli usi spesi quando completi un Riposo Lungo.</p>",
       "requirements": "Nano",
       "activities": {
         "NTjnXm1AYqdOUJOB": {
@@ -301,11 +592,18 @@
     },
     "phbsptStonesEndu": {
       "name": "Resistenza della pietra",
-      "description": "<p>Quando il personaggio subisce danni, può usare una reazione per tirare 1d12. Aggiunge il proprio modificatore di Costituzione al risultato e riduce i danni subiti di un ammontare pari al totale.</p>"
+      "description": "<p>Quando il personaggio subisce danni, può usare una reazione per tirare 1d12. Aggiunge il proprio modificatore di Costituzione al risultato e riduce i danni subiti di un ammontare pari al totale.</p>",
+      "requirements": "Goliath"
     },
     "phbsptStormsThun": {
       "name": "Tuono tempestoso",
-      "description": "<p>Quando il personaggio subisce danni da una creatura entro 18 metri da sé, può usare una reazione per infliggerle 1d8 danni da tuono.</p>"
+      "description": "<p>Quando il personaggio subisce danni da una creatura entro 18 metri da sé, può usare una reazione per infliggerle 1d8 danni da tuono.</p>",
+      "activities": {
+        "3eWfDnXfYJVJqT1z": {
+          "name": "Tuono tempestoso"
+        }
+      },
+      "requirements": "Goliath"
     },
     "phbsptTrance0000": {
       "name": "Trance",
@@ -314,73 +612,174 @@
     },
     "phbsptVersatile0": {
       "name": "Versatile",
-      "description": "<p>Il personaggio ottiene un @UUID[Compendium.dnd5e.content24.JournalEntry.phbFeats00000000.JournalEntryPage.otAeQs0TLHYIBNuj]{talento Origini} a sua scelta. @UUID[Compendium.dnd5e.feats24.Item.phbftSkilled0000]{Abile} è consigliato.</p><section id=\"secret-9E1yve6WHohyBage\" class=\"secret\"><p><strong>Nota per Foundry</strong></p><p>La scelta del talento verrà richiesta quando si seleziona questa specie.</p></section>",
-      "requirements": "Umano"
+      "description": "<p>Il personaggio ottiene un @UUID[Compendium.dnd5e.content24.JournalEntry.phbFeats00000000.JournalEntryPage.otAeQs0TLHYIBNuj]{talento Origini} a sua scelta. @UUID[Compendium.dnd-players-handbook.feats.Item.phbftSkilled0000]{Abile} è consigliato.</p>",
+      "requirements": "Umano",
+      "advancement": {
+        "KB8IQLwyuL6SOFnv": {
+          "hint": "<p>Il personaggio ottiene un talento Origini a sua scelta. Abile è consigliato.</p>",
+          "name": "Versatile"
+        }
+      }
     },
     "phbsptWoodElfLin": {
       "name": "Lignaggio elfico, Elfo dei Boschi",
-      "description": "<p>Come parte di un lignaggio, il personaggio è dotato di abilità soprannaturali.</p><p>Quando raggiunge i livelli 3 e 5, apprende un incantesimo di livello superiore, come mostrato nella tabella. Tale incantesimo è sempre considerato come preparato. Può lanciarlo una volta senza consumare uno slot incantesimo e ne recupera l’utilizzo in questo modo dopo aver completato un riposo lungo. Può anche lanciarlo usando gli slot incantesimo a sua disposizione del livello appropriato. La caratteristica da incantatore del personaggio può essere Intelligenza, Saggezza o Carisma per gli incantesimi lanciati con questo tratto (decidi l’abilità quando scegli il lignaggio).</p><table><caption>Lignaggio Elfo dei Boschi</caption><thead><tr><td>Livello 1</td><td>Livello 3</td><td>Livello 5</td></tr></thead><tbody><tr><td>La velocità del personaggio aumenta a 10,5 metri. Inoltre, conosce il trucchetto @UUID[Compendium.dnd5e.spells24.Item.phbsplDruidcraft]{Artificio druidico}.</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplLongstride]{Passo veloce}</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplPasswithou]{Passare senza tracce}</td></tr></tbody></table><section class=\"secret\" id=\"secret-9CEnkbCgcLTJ03JL\"><p><strong>Nota per Foundry</strong></p><p>Le caratteristiche e gli incantesimi pertinenti verranno assegnati automaticamente quando selezioni la specie e man mano che il personaggio sale di livello.</p></section>",
-      "requirements": "Elfo"
+      "description": "<table><caption><p>Tratti del Lignaggio Elfo dei Boschi</p></caption><thead><tr><td><p>Livello 1</p></td><td><p>Livello 3</p></td><td><p>Livello 5</p></td></tr></thead><tbody><tr><td><p>La velocità del personaggio aumenta a 10,5 metri. Inoltre, conosce il trucchetto <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplDruidcraft]{Artificio druidico}</em>.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplLongstride]{Passo veloce}</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplPasswithou]{Passare senza tracce}</em></p></td></tr></tbody></table>",
+      "requirements": "Elfo",
+      "advancement": {
+        "YFS9oEa9Iw1molNm": {
+          "name": "Tratti dell'Elfo dei Boschi"
+        },
+        "FRJszO7cYchbaGzt": {
+          "hint": "È possibile scegliere Intelligenza, Saggezza o Carisma come caratteristica da incantatore.",
+          "name": "Tratti dell'Elfo dei Boschi"
+        },
+        "zFsEPXauTgmYxqiJ": {
+          "hint": "È possibile scegliere Intelligenza, Saggezza o Carisma come caratteristica da incantatore.",
+          "name": "Tratti dell'Elfo dei Boschi"
+        }
+      },
+      "effects": {
+        "mvlJfduBL4fdWtAj": {
+          "name": "Lignaggio Elfo dei Boschi",
+          "description": "<p>La velocità del personaggio aumenta a 10,5 metri.</p>"
+        }
+      }
     },
     "phbspElf00000000": {
       "_id": "phbspElf00000000",
-      "name": "Elfo"
+      "name": "Elfo",
+      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspElf00000000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"drow\">Drow</h3><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspDrow0000000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"high-elves\">Elfi Alti</h3><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspHighElf0000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"wood-elves\">Elfi dei Boschi</h3><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspWoodElf0000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"elf-traits\">Tratti dell'Elfo</h3><p><strong>Tipo di creatura:</strong> Umanoide<br><strong>Taglia: </strong>Media (circa 1,5–1,8 metri di altezza)<br><strong>Velocità:</strong> 9 metri</p><p>Come Elfo, possiedi questi tratti speciali.</p><p><em><strong>Scurovisione.</strong></em><strong> </strong>Possiedi &amp;Reference[Darkvision] con un raggio di 18 metri.</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptElvenLinea caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptFeyAncestr caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptKeenSenses caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptTrance0000 caption=false cite=false nameStyle=inline]</p>",
+      "advancement": {
+        "5w2FaHXRKiN7v1rE": {
+          "hint": "<p>Media (circa 1,5–1,8 metri di altezza)</p>"
+        },
+        "boHzoT53gYPvJ9o2": {
+          "name": "Tratti dell'Elfo"
+        }
+      }
     },
     "phbspGnome000000": {
       "_id": "phbspGnome000000",
-      "name": "Gnomo"
+      "name": "Gnomo",
+      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspGnome000000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"gnome-traits\">Tratti dello Gnomo</h3><p><strong>Tipo di creatura: </strong>Umanoide<br><strong>Taglia: </strong>Piccola (circa 0,9–1,2 metri di altezza)<br><strong>Velocità:</strong> 9 metri</p><p>Come Gnomo, possiedi questi tratti speciali.</p><p><em><strong>Scurovisione.</strong></em><strong> </strong>Possiedi Scurovisione con un raggio di 18 metri.</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptGnomishCun caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptGnomishLin caption=false cite=false nameStyle=inline]</p>",
+      "advancement": {
+        "O7gYRGMSW3atQ2Yc": {
+          "hint": "<p>Piccola (circa 0,9–1,2 metri di altezza)</p>"
+        },
+        "LcGnqnqKYFw0PcE9": {
+          "name": "Tratti dello Gnomo"
+        }
+      }
     },
     "phbsptDrgAncBlac": {
       "_id": "phbsptDrgAncBlac",
-      "requirements": "Dragonide"
+      "requirements": "Dragonide",
+      "name": "Antenato Drago Nero"
     },
     "phbsptDrgAncBlue": {
       "_id": "phbsptDrgAncBlue",
-      "requirements": "Dragonide"
+      "requirements": "Dragonide",
+      "name": "Antenato Drago Blu"
     },
     "phbsptDrgAncBras": {
       "_id": "phbsptDrgAncBras",
-      "requirements": "Dragonide"
+      "requirements": "Dragonide",
+      "name": "Antenato Drago d'Ottone"
     },
     "phbsptDrgAncBron": {
       "_id": "phbsptDrgAncBron",
-      "requirements": "Dragonide"
+      "requirements": "Dragonide",
+      "name": "Antenato Drago di Bronzo"
     },
     "phbsptDrgAncCopp": {
       "_id": "phbsptDrgAncCopp",
-      "requirements": "Dragonide"
+      "requirements": "Dragonide",
+      "name": "Antenato Drago di Rame"
     },
     "phbsptDraconiAnc": {
       "_id": "phbsptDraconiAnc",
-      "name": "Discendenza Draconica"
+      "name": "Discendenza Draconica",
+      "advancement": {
+        "XFXxfGcc0Z3nB070": {
+          "name": "Scegli la Discendenza",
+          "hint": "<p>Il tuo lignaggio deriva da un progenitore draconico. Scegli il tipo di drago dalla tabella degli Antenati Draconici. La tua scelta influenza i tratti Soffio e Resistenza ai Danni, oltre al tuo aspetto.</p>"
+        }
+      },
+      "description": "<p>Il tuo lignaggio deriva da un progenitore draconico. Scegli il tipo di drago dalla tabella degli Antenati Draconici. La tua scelta influenza i tratti Soffio e Resistenza ai Danni, oltre al tuo aspetto.</p><table><caption><p>Antenati Draconici</p></caption><thead><tr><th><p>Drago</p></th><th><p>Tipo di Danno</p></th><th><p>Drago</p></th><th><p>Tipo di Danno</p></th></tr></thead><tbody><tr><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptDrgAncBlac]{Nero}</p></td><td><p>Acido</p></td><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptDrgAncGold]{Oro}</p></td><td><p>Fuoco</p></td></tr><tr><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptDrgAncBlue]{Blu}</p></td><td><p>Fulmine</p></td><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptDrgAncGree]{Verde}</p></td><td><p>Veleno</p></td></tr><tr><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptDrgAncBras]{Ottone}</p></td><td><p>Fuoco</p></td><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptDrgAncRed0]{Rosso}</p></td><td><p>Fuoco</p></td></tr><tr><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptDrgAncBron]{Bronzo}</p></td><td><p>Fulmine</p></td><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptDrgAncSilv]{Argento}</p></td><td><p>Freddo</p></td></tr><tr><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptDrgAncCopp]{Rame}</p></td><td><p>Acido</p></td><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptDrgAncWhit]{Bianco}</p></td><td><p>Freddo</p></td></tr></tbody></table>"
     },
     "phbsptDrgAncGold": {
       "_id": "phbsptDrgAncGold",
-      "requirements": "Dragonide"
+      "requirements": "Dragonide",
+      "name": "Antenato Drago d'Oro"
     },
     "phbsptDrgAncGree": {
       "_id": "phbsptDrgAncGree",
-      "requirements": "Dragonide"
+      "requirements": "Dragonide",
+      "name": "Antenato Drago Verde"
     },
     "phbsptDrgAncRed0": {
       "_id": "phbsptDrgAncRed0",
-      "requirements": "Dragonide"
+      "requirements": "Dragonide",
+      "name": "Antenato Drago Rosso"
     },
     "phbsptDrgAncSilv": {
       "_id": "phbsptDrgAncSilv",
-      "requirements": "Dragonide"
+      "requirements": "Dragonide",
+      "name": "Antenato Drago d'Argento"
     },
     "phbsptDrgAncWhit": {
       "_id": "phbsptDrgAncWhit",
-      "requirements": "Dragonide"
+      "requirements": "Dragonide",
+      "name": "Antenato Drago Bianco"
     },
     "phbsptElvenLinea": {
       "_id": "phbsptElvenLinea",
-      "requirements": "Elfo"
+      "requirements": "Elfo",
+      "name": "Lignaggio Elfico",
+      "description": "<p>Fai parte di un lignaggio che ti conferisce capacità soprannaturali. Scegli un lignaggio dalla tabella dei Lignaggi Elfici. Ottieni il beneficio di 1º livello di quel lignaggio.</p><p>Quando raggiungi il 3º e il 5º livello del personaggio, impari un incantesimo di livello superiore, come mostrato nella tabella. Hai sempre quell'incantesimo preparato. Puoi lanciarlo una volta senza spendere uno slot incantesimo e recuperi la capacità di lanciarlo in questo modo quando completi un Riposo Lungo. Puoi anche lanciare l'incantesimo usando qualsiasi slot incantesimo di livello appropriato a tua disposizione. Intelligenza, Saggezza o Carisma è la tua caratteristica da incantatore per gli incantesimi che lanci con questo tratto (scegli la caratteristica quando selezioni il lignaggio).</p><table><caption><p>Lignaggi Elfici</p></caption><thead><tr><td><p>Lignaggio</p></td><td><p>Livello 1</p></td><td><p>Livello 3</p></td><td><p>Livello 5</p></td></tr></thead><tbody><tr><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptDrowElfLin]{Drow}</p></td><td><p>Il raggio della tua Scurovisione aumenta a 36 metri. Conosci inoltre il trucchetto <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplDancingLig]{Luci Danzanti}</em>.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplFaerieFire]{Luminescenza}</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplDarkness00]{Oscurità}</em></p></td></tr><tr><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptHighElfLin]{Elfo Alto}</p></td><td><p>Conosci il trucchetto <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplPrestidigi]{Prestidigitazione}</em>. Ogni volta che completi un Riposo Lungo, puoi sostituire quel trucchetto con un trucchetto diverso dalla lista degli incantesimi del Mago.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplDetectMagi]{Individuazione del Magico}</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplMistyStep0]{Passo Velato}</em></p></td></tr><tr><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptWoodElfLin]{Elfo dei Boschi}</p></td><td><p>La tua Velocità aumenta a 10,5 metri. Conosci inoltre il trucchetto <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplDruidcraft]{Artificio Druidico}</em>.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplLongstride]{Passo Veloce}</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplPasswithou]{Passare senza Tracce}</em></p></td></tr></tbody></table>",
+      "advancement": {
+        "UXq1v36a9kxrZFZC": {
+          "name": "Scegli il Lignaggio",
+          "hint": "<p>Fai parte di un lignaggio che ti conferisce capacità soprannaturali. Scegli un lignaggio dalla tabella dei Lignaggi Elfici.</p>"
+        }
+      }
     },
     "phbsptGnomishLin": {
       "_id": "phbsptGnomishLin",
-      "requirements": "Gnomo"
+      "requirements": "Gnomo",
+      "name": "Lignaggio gnomesco",
+      "description": "<p>Il personaggio fa parte di un lignaggio che gli conferisce abilità soprannaturali. Qualunque opzione scelga, Intelligenza, Saggezza o Carisma è la sua caratteristica da incantatore per gli incantesimi lanciati con questo tratto (la caratteristica va scelta quando si seleziona il lignaggio).</p><div class=\"hide-secrets\"><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptForestGnom caption=false cite=false classes=\"subfeature\" nameStyle=inline]</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptRockGnomeL caption=false cite=false classes=\"subfeature\" nameStyle=inline]</p></div>",
+      "advancement": {
+        "wC1sjM4Uf7Bc9Gg3": {
+          "name": "Scegli Lignaggio",
+          "hint": "<p>Il personaggio fa parte di un lignaggio che gli conferisce abilità soprannaturali.</p>"
+        }
+      }
+    },
+    "phbspTiefling000": {
+      "_id": "phbspTiefling000",
+      "name": "Tiefling",
+      "description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspTiefling000 inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"abyssal\">Abissale</h3><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspAbyssalTief inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"chthonic\">Ctonio</h3><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspChthonicTie inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"infernal\">Infernale</h3><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixSpeci.JournalEntryPage.phbspInfernalTie inline classes=\"free-rules-embed\"]</p><h3 data-anchor=\"tiefling-traits\">Tratti del Tiefling</h3><p><strong>Tipo di creatura</strong>: Umanoide<br><strong>Taglia: </strong>Media (circa 1,2–2,1 metri di altezza) o Piccola (circa 0,9–1,2 metri di altezza), a tua scelta quando selezioni questa specie<br><strong>Velocità:</strong> 9 metri</p><p>Come Tiefling, possiedi i seguenti tratti speciali.</p><p><em><strong>Scurovisione.</strong></em><strong> </strong>Possiedi &amp;Reference[Darkvision] con un raggio di 18 metri.</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptFiendishLe caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptOtherworld caption=false cite=false nameStyle=inline]</p>",
+      "advancement": {
+        "lskxIeib6rIreZ1h": {
+          "hint": "<p>Media (circa 1,2–2,1 metri di altezza) o Piccola (circa 0,9–1,2 metri di altezza)</p>"
+        },
+        "T8T6H9TudTleafUL": {
+          "name": "Tratti del Tiefling"
+        }
+      }
+    },
+    "phbsptFiendishLe": {
+      "_id": "phbsptFiendishLe",
+      "name": "Retaggio immondo",
+      "description": "<p>Il personaggio è il destinatario di un retaggio che gli conferisce abilità soprannaturali. Sceglie un retaggio dalla tabella dei Retaggi immondi e ottiene il beneficio di 1° livello del retaggio scelto.</p><p>Quando raggiunge il 3° e il 5° livello di personaggio, apprende un incantesimo di livello superiore, come mostrato nella tabella. Ha sempre quell'incantesimo preparato. Può lanciarlo una volta senza consumare uno slot incantesimo e recupera la capacità di lanciarlo in questo modo quando completa un riposo lungo. Può anche lanciare l'incantesimo usando qualsiasi slot incantesimo a sua disposizione del livello appropriato. Intelligenza, Saggezza o Carisma è la sua caratteristica da incantatore per gli incantesimi lanciati con questo tratto (la caratteristica va scelta quando si seleziona il retaggio).</p><table><caption><p>Retaggi immondi</p></caption><thead><tr><td><p>Lignaggio</p></td><td><p>Livello 1</p></td><td><p>Livello 3</p></td><td><p>Livello 5</p></td></tr></thead><tbody><tr><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptAbyssalLeg]{Abissale}</p></td><td><p>Il personaggio ha &amp;Reference[Resistance] ai danni da veleno. Inoltre, conosce il trucchetto <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplPoisonSpra]{Spruzzo velenoso}</em>.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplRayofSickn]{Raggio di infermità}</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplHoldPerson]{Blocca persone}</em></p></td></tr><tr><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptChthonicLe]{Ctonio}</p></td><td><p>Il personaggio ha &amp;Reference[Resistance] ai danni necrotici. Inoltre, conosce il trucchetto <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplChillTouch]{Tocco gelido}</em>.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplFalseLife0]{Vita falsata}</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplRayofEnfee]{Raggio di affaticamento}</em></p></td></tr><tr><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptInfernalLe]{Infernale}</p></td><td><p>Il personaggio ha &amp;Reference[Resistance] ai danni da fuoco. Inoltre, conosce il trucchetto <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplFireBolt00]{Dardo di fuoco}</em>.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplHellishReb]{Intimorire infernale}</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplDarkness00]{Oscurità}</em></p></td></tr></tbody></table>",
+      "requirements": "Tiefling",
+      "advancement": {
+        "rQL2Qm4vq3c3DBDk": {
+          "name": "Scegli Retaggio",
+          "hint": "<p>Il personaggio è il destinatario di un retaggio che gli conferisce abilità soprannaturali. Sceglie un retaggio dalla tabella dei Retaggi immondi.</p>"
+        }
+      }
     }
   }
 }

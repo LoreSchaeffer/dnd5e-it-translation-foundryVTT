@@ -1,0 +1,152 @@
+{
+  "origins24": {
+    "phbsptHighElfLin": {
+      "system.description.value": "<table><caption><p>Tratti del Lignaggio Elfo Alto</p></caption><thead><tr><td><p>Livello 1</p></td><td><p>Livello 3</p></td><td><p>Livello 5</p></td></tr></thead><tbody><tr><td><p>Il personaggio conosce il trucchetto <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplPrestidigi]{Prestidigitazione}</em>. Ogni volta che completa un riposo lungo, può sostituire quel trucchetto con un altro trucchetto dalla lista degli incantesimi del mago.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplDetectMagi]{Individuazione del magico}</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplMistyStep0]{Passo velato}</em></p></td></tr></tbody></table>",
+      "system.advancement.hraql8YRB41ssDA6.name": "Tratti dell'Elfo Alto",
+      "system.advancement.iztB4GPENKXiA72M.name": "Tratti dell'Elfo Alto",
+      "system.advancement.1LZlC6uInez1oV7n.name": "Tratti dell'Elfo Alto"
+    },
+    "phbsptKeenSenses": {
+      "system.description.value": "<p>Il personaggio ha competenza nell'abilità Intuizione, Percezione o Sopravvivenza.</p>",
+      "system.advancement.nccRK77cXNtEHCHX.hint": "<p>Il personaggio ha competenza nell'abilità Intuizione, Percezione o Sopravvivenza.</p>"
+    },
+    "phbsptTrance0000": {
+      "name": "Trance"
+    },
+    "phbsptWoodElfLin": {
+      "system.description.value": "<table><caption><p>Tratti del Lignaggio Elfo dei Boschi</p></caption><thead><tr><td><p>Livello 1</p></td><td><p>Livello 3</p></td><td><p>Livello 5</p></td></tr></thead><tbody><tr><td><p>La velocità del personaggio aumenta a 10,5 metri. Inoltre, conosce il trucchetto <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplDruidcraft]{Artificio druidico}</em>.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplLongstride]{Passo veloce}</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplPasswithou]{Passare senza tracce}</em></p></td></tr></tbody></table>",
+      "system.advancement.YFS9oEa9Iw1molNm.name": "Tratti dell'Elfo dei Boschi",
+      "system.advancement.FRJszO7cYchbaGzt.hint": "È possibile scegliere Intelligenza, Saggezza o Carisma come caratteristica da incantatore.",
+      "system.advancement.FRJszO7cYchbaGzt.name": "Tratti dell'Elfo dei Boschi",
+      "system.advancement.zFsEPXauTgmYxqiJ.hint": "È possibile scegliere Intelligenza, Saggezza o Carisma come caratteristica da incantatore.",
+      "system.advancement.zFsEPXauTgmYxqiJ.name": "Tratti dell'Elfo dei Boschi",
+      "effects[mvlJfduBL4fdWtAj].name": "Lignaggio Elfo dei Boschi",
+      "effects[mvlJfduBL4fdWtAj].description": "<p>La velocità del personaggio aumenta a 10,5 metri.</p>"
+    },
+    "phbsptForestGnom": {
+      "system.description.value": "<p>Il personaggio conosce il trucchetto <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplMinorIllus]{Illusione minore}</em>. Inoltre, ha sempre preparato l'incantesimo <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplSpeakwithA]{Parlare con gli animali}</em>. Può lanciarlo senza consumare uno slot incantesimo un numero di volte pari al proprio bonus di competenza e recupera tutti gli utilizzi spesi quando completa un riposo lungo. Può anche usare qualsiasi slot incantesimo a sua disposizione per lanciare l'incantesimo.</p>"
+    },
+    "phbsptGnomishCun": {
+      "effects[KNWLGPsZSHtINp6L].name": "Astuzia Gnomesca",
+      "effects[KNWLGPsZSHtINp6L].description": "<p>Il personaggio dispone di vantaggio ai tiri salvezza su Intelligenza, Saggezza e Carisma.</p>"
+    },
+    "phbsptGnomishLin": {
+      "name": "Lignaggio gnomesco",
+      "system.description.value": "<p>Il personaggio fa parte di un lignaggio che gli conferisce abilità soprannaturali. Qualunque opzione scelga, Intelligenza, Saggezza o Carisma è la sua caratteristica da incantatore per gli incantesimi lanciati con questo tratto (la caratteristica va scelta quando si seleziona il lignaggio).</p><div class=\"hide-secrets\"><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptForestGnom caption=false cite=false classes=\"subfeature\" nameStyle=inline]</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptRockGnomeL caption=false cite=false classes=\"subfeature\" nameStyle=inline]</p></div>",
+      "system.advancement.wC1sjM4Uf7Bc9Gg3.name": "Scegli Lignaggio",
+      "system.advancement.wC1sjM4Uf7Bc9Gg3.hint": "<p>Il personaggio fa parte di un lignaggio che gli conferisce abilità soprannaturali.</p>"
+    },
+    "phbsptRockGnomeL": {
+      "system.activities.lw35fEVbZZCAR086.description.value": "<p>Il personaggio può impiegare 10 minuti lanciando <em>Prestidigitazione</em> per creare un congegno a orologeria di taglia Minuscola (CA 5, 1 PF), come un giocattolo, un accendifuoco o un carillon. Quando crea il congegno, ne determina la funzione scegliendo un effetto di <em>Prestidigitazione</em>; il congegno produce quell'effetto ogni volta che il personaggio o un'altra creatura usa un'azione bonus per attivarlo con un contatto. Se l'effetto scelto presenta ulteriori opzioni, il personaggio ne sceglie una per il congegno al momento della creazione. Per esempio, se sceglie l'effetto di accensione-spegnimento dell'incantesimo, determina se il congegno accende o spegne il fuoco; il congegno non fa entrambe le cose. Il personaggio può avere fino a tre congegni di questo tipo attivi contemporaneamente, e ciascuno si disfa 8 ore dopo la sua creazione o quando il personaggio lo smantella con un contatto come azione &amp;Reference[Utilize].</p>",
+      "system.description.value": "<p>Il personaggio conosce i trucchetti <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplMending000]{Riparare}</em> e <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplPrestidigi]{Prestidigitazione}</em>. Inoltre, può impiegare 10 minuti lanciando <em>Prestidigitazione</em> per creare un congegno a orologeria di taglia Minuscola (CA 5, 1 PF), come un giocattolo, un accendifuoco o un carillon. Quando crea il congegno, ne determina la funzione scegliendo un effetto di <em>Prestidigitazione</em>; il congegno produce quell'effetto ogni volta che il personaggio o un'altra creatura usa un'azione bonus per attivarlo con un contatto. Se l'effetto scelto presenta ulteriori opzioni, il personaggio ne sceglie una per il congegno al momento della creazione. Per esempio, se sceglie l'effetto di accensione-spegnimento dell'incantesimo, determina se il congegno accende o spegne il fuoco; il congegno non fa entrambe le cose. Il personaggio può avere fino a tre congegni di questo tipo attivi contemporaneamente, e ciascuno si disfa 8 ore dopo la sua creazione o quando il personaggio lo smantella con un contatto come azione &amp;Reference[Utilize].</p>"
+    },
+    "phbsptCloudsJaun": {
+      "system.activities.t4npBWLqABsnPZwL.name": "Salta-nuvole",
+      "system.requirements": "Goliath"
+    },
+    "phbsptFiresBurn0": {
+      "system.activities.002cv19dj8WGzSl2.name": "Bruciatura",
+      "system.requirements": "Goliath"
+    },
+    "phbsptFrostsChil": {
+      "system.activities.6goWQaWLexUqgig8.name": "Brivido",
+      "system.description.value": "<p>Quando il personaggio colpisce un bersaglio con un tiro per colpire e gli infligge danni, può anche infliggergli 1d6 danni da freddo e ridurne la velocità di 3 metri fino all'inizio del proprio turno successivo.</p>",
+      "system.requirements": "Goliath"
+    },
+    "phbsptGiantAnces": {
+      "system.description.value": "<p>Il personaggio discende dai giganti. Sceglie uno dei seguenti benefici, un dono soprannaturale derivato dalla sua discendenza; può usare il beneficio scelto un numero di volte pari al proprio bonus di competenza e recupera tutti gli utilizzi spesi quando completa un riposo lungo:</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptCloudsJaun caption=false cite=false classes=\"subfeature\" nameStyle=inline]{Salta-nuvole (Gigante delle Nuvole)}</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptFiresBurn0 caption=false cite=false classes=\"subfeature\" nameStyle=inline]{Fuoco bruciante (Gigante del Fuoco)}</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptFrostsChil caption=false cite=false classes=\"subfeature\" nameStyle=inline]{Brivido gelante (Gigante del Gelo)}</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptHillsTumbl caption=false cite=false classes=\"subfeature\" nameStyle=inline]{Forza della collina (Gigante delle Colline)}</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptStonesEndu caption=false cite=false classes=\"subfeature\" nameStyle=inline]{Resistenza della pietra (Gigante delle Pietre)}</p><p>@Embed[Compendium.dnd5e.origins24.Item.phbsptStormsThun caption=false cite=false classes=\"subfeature\" nameStyle=inline]{Tuono tempestoso (Gigante delle Tempeste)}</p>",
+      "system.requirements": "Goliath",
+      "system.advancement.LrdYfRLrRlgsZrNn.hint": "<p>Il personaggio discende dai giganti. Sceglie uno dei seguenti benefici, un dono soprannaturale derivato dalla sua discendenza.</p>",
+      "system.advancement.LrdYfRLrRlgsZrNn.name": "Discendenza gigantica"
+    },
+    "phbsptHillsTumbl": {
+      "system.activities.I2wKOUDxhIb5hHb7.name": "Forza della collina",
+      "system.requirements": "Goliath"
+    },
+    "phbsptLargeForm0": {
+      "system.description.value": "<p>A partire dal 5° livello di personaggio, il personaggio può cambiare la propria taglia in Grande come azione bonus, se si trova in uno spazio sufficientemente ampio. Questa trasformazione dura 10 minuti o finché non la termina (nessuna azione richiesta). Per tutta la durata, dispone di vantaggio alle prove di Forza e la sua &amp;Reference[Speed] aumenta di 3 metri. Una volta utilizzato questo tratto, non può riutilizzarlo finché non completa un riposo lungo.</p>",
+      "system.requirements": "Goliath",
+      "effects[QI7POclNlvX9a8VD].name": "Forma Grande",
+      "effects[QI7POclNlvX9a8VD].description": "<p>Per tutta la durata, il personaggio dispone di vantaggio alle prove di Forza e la sua velocità aumenta di 3 metri. Una volta utilizzato questo tratto, non può riutilizzarlo finché non completa un riposo lungo.</p>"
+    },
+    "phbsptPowerfulBu": {
+      "system.description.value": "<p>Il personaggio dispone di vantaggio a qualsiasi prova di caratteristica effettuata per terminare la condizione &amp;Reference[Grappled apply=false]. Inoltre, conta come di una taglia superiore quando si determina la sua capacità di trasporto.</p>",
+      "system.requirements": "Goliath",
+      "effects[ge1u3EIFvsoj3jZu].name": "Costituzione robusta"
+    },
+    "phbsptStonesEndu": {
+      "system.requirements": "Goliath"
+    },
+    "phbsptStormsThun": {
+      "system.activities.3eWfDnXfYJVJqT1z.name": "Tuono tempestoso",
+      "system.requirements": "Goliath"
+    },
+    "phbsptBrave00000": {
+      "system.requirements": "Halfling"
+    },
+    "phbsptHalflingNi": {
+      "system.requirements": "Halfling",
+      "effects[GQdaDsAEio14WFfG].name": "Agilità halfling"
+    },
+    "phbsptLuck000000": {
+      "system.requirements": "Halfling"
+    },
+    "phbsptNaturallyS": {
+      "system.requirements": "Halfling"
+    },
+    "phbsptResourcefu": {
+      "system.description.value": "<p>Il personaggio ottiene @UUID[Compendium.dnd5e.content24.JournalEntry.phbAppendixCRule.JournalEntryPage.AQ1oTG7jHy5kZuN9]{Ispirazione eroica} ogni volta che completa un riposo lungo.</p><section id=\"secret-76Fxj5ArEsAJk2ZO\" class=\"secret\"><p><strong>Nota Foundry</strong></p><p>L'utilizzo dell'attività di questo tratto non conferisce automaticamente Ispirazione eroica.</p></section>"
+    },
+    "phbsptSkillful00": {
+      "system.description.value": "<p>Il personaggio acquisisce competenza in un'abilità a sua scelta.</p>",
+      "system.advancement.xIdIaWtTj1cBERln.hint": "<p>Il personaggio acquisisce competenza in un'abilità a sua scelta.</p>",
+      "system.advancement.xIdIaWtTj1cBERln.name": "Pluriabilità"
+    },
+    "phbsptVersatile0": {
+      "name": "Versatile",
+      "system.description.value": "<p>Il personaggio ottiene un @UUID[Compendium.dnd5e.content24.JournalEntry.phbFeats00000000.JournalEntryPage.otAeQs0TLHYIBNuj]{talento Origini} a sua scelta. @UUID[Compendium.dnd-players-handbook.feats.Item.phbftSkilled0000]{Abile} è consigliato.</p>",
+      "system.advancement.KB8IQLwyuL6SOFnv.hint": "<p>Il personaggio ottiene un talento Origini a sua scelta. Abile è consigliato.</p>",
+      "system.advancement.KB8IQLwyuL6SOFnv.name": "Versatile"
+    },
+    "phbsptAdrenaline": {
+      "system.activities.jN5Zo6mDXll3c4Cz.name": "Scarica di adrenalina: Scatto"
+    },
+    "phbsptRelentless": {
+      "system.activities.DULUqgjDy0u99UKM.name": "Resistere implacabilmente"
+    },
+    "phbsptAbyssalLeg": {
+      "system.description.value": "<table><caption><p>Tratti del Retaggio Abissale</p></caption><thead><tr><td><p>Livello 1</p></td><td><p>Livello 3</p></td><td><p>Livello 5</p></td></tr></thead><tbody><tr><td><p>Il personaggio ha &amp;Reference[Resistance] ai danni da veleno. Inoltre, conosce il trucchetto <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplPoisonSpra]{Spruzzo velenoso}</em>.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplRayofSickn]{Raggio di infermità}</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplHoldPerson]{Blocca persone}</em></p></td></tr></tbody></table>",
+      "system.requirements": "Tiefling",
+      "system.advancement.V8h8fLg4XG1QGewy.hint": "<p>Il personaggio ha resistenza ai danni da veleno.</p>",
+      "system.advancement.VhCiGFOLtG8H93jy.name": "Tratti Abissali",
+      "system.advancement.KwcwntR3Ai0R5iPN.name": "Tratti Abissali",
+      "system.advancement.9iZufhdzY3XN7Em3.name": "Tratti Abissali"
+    },
+    "phbsptChthonicLe": {
+      "system.description.value": "<table><caption><p>Tratti del Retaggio Ctonio</p></caption><thead><tr><td><p>Livello 1</p></td><td><p>Livello 3</p></td><td><p>Livello 5</p></td></tr></thead><tbody><tr><td><p>Il personaggio ha &amp;Reference[Resistance] ai danni necrotici. Inoltre, conosce il trucchetto <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplChillTouch]{Tocco gelido}</em>.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplFalseLife0]{Vita falsata}</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplRayofEnfee]{Raggio di affaticamento}</em></p></td></tr></tbody></table>",
+      "system.requirements": "Tiefling",
+      "system.advancement.O6M9VGAwHx9Kkfhj.hint": "<p>Il personaggio ha resistenza ai danni necrotici.</p>",
+      "system.advancement.pIi692Cevlw7qZRe.name": "Tratti Ctoni",
+      "system.advancement.DU7Y6D1IJSSgObJK.name": "Tratti Ctoni",
+      "system.advancement.R0k1RmQximNOQw1R.name": "Tratti Ctoni"
+    },
+    "phbsptFiendishLe": {
+      "name": "Retaggio immondo",
+      "system.description.value": "<p>Il personaggio è il destinatario di un retaggio che gli conferisce abilità soprannaturali. Sceglie un retaggio dalla tabella dei Retaggi immondi e ottiene il beneficio di 1° livello del retaggio scelto.</p><p>Quando raggiunge il 3° e il 5° livello di personaggio, apprende un incantesimo di livello superiore, come mostrato nella tabella. Ha sempre quell'incantesimo preparato. Può lanciarlo una volta senza consumare uno slot incantesimo e recupera la capacità di lanciarlo in questo modo quando completa un riposo lungo. Può anche lanciare l'incantesimo usando qualsiasi slot incantesimo a sua disposizione del livello appropriato. Intelligenza, Saggezza o Carisma è la sua caratteristica da incantatore per gli incantesimi lanciati con questo tratto (la caratteristica va scelta quando si seleziona il retaggio).</p><table><caption><p>Retaggi immondi</p></caption><thead><tr><td><p>Lignaggio</p></td><td><p>Livello 1</p></td><td><p>Livello 3</p></td><td><p>Livello 5</p></td></tr></thead><tbody><tr><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptAbyssalLeg]{Abissale}</p></td><td><p>Il personaggio ha &amp;Reference[Resistance] ai danni da veleno. Inoltre, conosce il trucchetto <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplPoisonSpra]{Spruzzo velenoso}</em>.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplRayofSickn]{Raggio di infermità}</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplHoldPerson]{Blocca persone}</em></p></td></tr><tr><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptChthonicLe]{Ctonio}</p></td><td><p>Il personaggio ha &amp;Reference[Resistance] ai danni necrotici. Inoltre, conosce il trucchetto <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplChillTouch]{Tocco gelido}</em>.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplFalseLife0]{Vita falsata}</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplRayofEnfee]{Raggio di affaticamento}</em></p></td></tr><tr><td><p>@UUID[Compendium.dnd5e.origins24.Item.phbsptInfernalLe]{Infernale}</p></td><td><p>Il personaggio ha &amp;Reference[Resistance] ai danni da fuoco. Inoltre, conosce il trucchetto <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplFireBolt00]{Dardo di fuoco}</em>.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplHellishReb]{Intimorire infernale}</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplDarkness00]{Oscurità}</em></p></td></tr></tbody></table>",
+      "system.requirements": "Tiefling",
+      "system.advancement.rQL2Qm4vq3c3DBDk.name": "Scegli Retaggio",
+      "system.advancement.rQL2Qm4vq3c3DBDk.hint": "<p>Il personaggio è il destinatario di un retaggio che gli conferisce abilità soprannaturali. Sceglie un retaggio dalla tabella dei Retaggi immondi.</p>"
+    },
+    "phbsptInfernalLe": {
+      "system.description.value": "<table><caption><p>Tratti del Retaggio Infernale</p></caption><thead><tr><td><p>Livello 1</p></td><td><p>Livello 3</p></td><td><p>Livello 5</p></td></tr></thead><tbody><tr><td><p>Il personaggio ha &amp;Reference[Resistance] ai danni da fuoco. Inoltre, conosce il trucchetto <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplFireBolt00]{Dardo di fuoco}</em>.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplHellishReb]{Intimorire infernale}</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplDarkness00]{Oscurità}</em></p></td></tr></tbody></table>",
+      "system.requirements": "Tiefling",
+      "system.advancement.9V9xGP0Fsqh3NDsB.hint": "<p>Il personaggio ha resistenza ai danni da fuoco.</p>",
+      "system.advancement.gMovXMwHeD9cCL99.name": "Tratti Infernali",
+      "system.advancement.ol3SWLw2FTNEiXrb.name": "Tratti Infernali",
+      "system.advancement.cj8h25IH0Zvdy3Bm.name": "Tratti Infernali"
+    },
+    "phbsptOtherworld": {
+      "system.requirements": "Tiefling"
+    }
+  }
+}
