@@ -1,4 +1,4 @@
-import { EXCLUDED_PACKS, IN_SCOPE_PACKS } from "./config.mjs";
+import { EXCLUDED_PACKS, IN_SCOPE_PACKS, packsForScope } from "./config.mjs";
 import { compareInvariants } from "./invariants.mjs";
 import { detectResiduals } from "./residuals.mjs";
 import { walkVisibleFields } from "./visible-fields.mjs";
@@ -35,9 +35,9 @@ export function translationForField(sourceRecord, field, translation) {
   if (fieldPath === "system.description.chat") return translation?.chat;
   if (fieldPath === "system.materials.value") return translation?.materials;
 
-  let match = fieldPath.match(/^system\.advancement\[([^\]]+)\]\.(.+)$/);
+  let match = fieldPath.match(/^system\.advancement(?:\[([^\]]+)\]|\.([^.]+))\.(.+)$/);
   if (match) {
-    return translateNestedField(translation?.advancement?.[match[1]], match[2]);
+    return translateNestedField(translation?.advancement?.[match[1] ?? match[2]], match[3]);
   }
 
   match = fieldPath.match(/^pages\[([^\]]+)\]\.(.+)$/);
@@ -89,9 +89,14 @@ function emptySummary(total = 0) {
   return { total, translated: 0, missing: 0, partial: 0, review: 0 };
 }
 
-export function auditPack({ pack, sourceRecords, translationRecords, allowlist, permitTestPack = false }) {
-  if (EXCLUDED_PACKS.includes(pack)) throw new Error(`Refusing excluded modern pack ${pack}`);
-  if (!permitTestPack && !IN_SCOPE_PACKS.includes(pack)) throw new Error(`Pack is outside configured scope: ${pack}`);
+export function auditPack({ pack, sourceRecords, translationRecords, allowlist, permitTestPack = false, scope = "legacy" }) {
+  if (scope === "legacy") {
+    if (EXCLUDED_PACKS.includes(pack)) throw new Error(`Refusing excluded modern pack ${pack}`);
+    if (!permitTestPack && !IN_SCOPE_PACKS.includes(pack)) throw new Error(`Pack is outside configured scope: ${pack}`);
+  } else {
+    const allowedPacks = packsForScope(scope);
+    if (!permitTestPack && !allowedPacks.includes(pack)) throw new Error(`Pack is outside configured scope (${scope}): ${pack}`);
+  }
 
   const sourceDocuments = sourceRecords.filter(record => record.kind === "document");
   const sourceFolders = sourceRecords.filter(record => record.kind === "folder");

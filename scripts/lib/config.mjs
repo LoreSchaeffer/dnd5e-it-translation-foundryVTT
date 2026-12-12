@@ -35,6 +35,17 @@ export const EXCLUDED_PACKS = Object.freeze([
 
 export const IN_SCOPE_PACKS = Object.freeze([...LEGACY_PACKS, EFFECTS_PACK]);
 
+export const MODERN_PACKS = EXCLUDED_PACKS;
+
+export const ALL_PACKS = Object.freeze([...IN_SCOPE_PACKS, ...MODERN_PACKS]);
+
+export function packsForScope(scope = "legacy") {
+  if (scope === "legacy") return IN_SCOPE_PACKS;
+  if (scope === "2024" || scope === "modern") return MODERN_PACKS;
+  if (scope === "all") return ALL_PACKS;
+  throw new Error(`Unknown translation scope: ${scope}`);
+}
+
 async function requireDirectory(directory, label) {
   try {
     await access(directory);

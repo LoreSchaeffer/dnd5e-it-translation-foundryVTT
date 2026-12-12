@@ -5,7 +5,9 @@
   "type": "module",
   "scripts": {
     "test": "node --test",
-    "audit": "node scripts/audit-translations.mjs"
+    "audit": "node scripts/audit-translations.mjs",
+    "audit:2024": "node scripts/audit-translations.mjs --scope 2024",
+    "audit:all": "node scripts/audit-translations.mjs --scope all"
   },
   "devDependencies": {
     "js-yaml": "^4.1.0"

@@ -209,6 +209,44 @@ test("auditPack rejects modern content from the legacy coverage boundary", () =>
   );
 });
 
+test("auditPack accepts modern packs when scope is 2024", () => {
+  const audit = auditPack({ pack: "spells24", sourceRecords: [], translationRecords: [], allowlist: [], scope: "2024" });
+  assert.equal(audit.pack, "spells24");
+  assert.equal(audit.issues.length, 0);
+});
+
+test("translationForField resolves keyed object advancements and class journal page fields", () => {
+  const itemRecord = {
+    data: {
+      system: {
+        advancement: { adv1: { name: "Rage Damage", hint: "Hint text" } }
+      }
+    }
+  };
+  const itemTranslation = { advancement: { adv1: { name: "Danni dell'Ira", hint: "Suggerimento" } } };
+  assert.equal(translationForField(itemRecord, { fieldPath: "system.advancement.adv1.name" }, itemTranslation), "Danni dell'Ira");
+  assert.equal(translationForField(itemRecord, { fieldPath: "system.advancement.adv1.hint" }, itemTranslation), "Suggerimento");
+
+  const journalRecord = {
+    data: {
+      pages: [{ _id: "page1", type: "class", system: { description: { value: "<p>Class</p>", subclass: "<p>Sub</p>" }, subclassHeader: "Subclasses" } }]
+    }
+  };
+  const journalTranslation = {
+    pages: {
+      page1: {
+        system: {
+          description: { value: "<p>Classe</p>", subclass: "<p>Sottoclasse</p>" },
+          subclassHeader: "Sottoclassi"
+        }
+      }
+    }
+  };
+  assert.equal(translationForField(journalRecord, { fieldPath: "pages[page1].system.description.value" }, journalTranslation), "<p>Classe</p>");
+  assert.equal(translationForField(journalRecord, { fieldPath: "pages[page1].system.description.subclass" }, journalTranslation), "<p>Sottoclasse</p>");
+  assert.equal(translationForField(journalRecord, { fieldPath: "pages[page1].system.subclassHeader" }, journalTranslation), "Sottoclassi");
+});
+
 test("reports are deterministic and blocking failures control exit status", async () => {
   const audit = await mixedAudit();
   const report = buildReport([audit]);

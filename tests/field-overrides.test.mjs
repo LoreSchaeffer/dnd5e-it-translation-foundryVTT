@@ -56,3 +56,14 @@ test("maps embedded items, journal pages, table results, and actor details", () 
   assert.equal(output.results.result1.text, "Esito");
   assert.equal(output.details.biography.value, "Biografia");
 });
+
+test("maps 2024 class journal page description and subclassHeader fields", () => {
+  const output = applyFieldOverrides({}, {
+    "pages[page1].system.description.value": "<p>Descrizione classe</p>",
+    "pages[page1].system.description.subclass": "<p>Descrizione sottoclasse</p>",
+    "pages[page1].system.subclassHeader": "Sottoclassi"
+  });
+  assert.equal(output.pages.page1.system.description.value, "<p>Descrizione classe</p>");
+  assert.equal(output.pages.page1.system.description.subclass, "<p>Descrizione sottoclasse</p>");
+  assert.equal(output.pages.page1.system.subclassHeader, "Sottoclassi");
+});

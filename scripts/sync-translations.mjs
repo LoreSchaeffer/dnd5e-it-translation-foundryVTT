@@ -3,16 +3,17 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 import { loadBabelePack } from "./lib/babele-inventory.mjs";
-import { IN_SCOPE_PACKS, resolvePaths } from "./lib/config.mjs";
+import { ALL_PACKS, packsForScope, resolvePaths } from "./lib/config.mjs";
 import { loadSourcePack } from "./lib/source-inventory.mjs";
 import { applySynchronization, planSynchronization } from "./lib/synchronizer.mjs";
 
 function parseArguments(argv) {
-  const options = { apply: false };
+  const options = { apply: false, scope: "legacy" };
   for (let index = 0; index < argv.length; index += 1) {
     if (argv[index] === "--source") options.sourceRoot = argv[++index];
     else if (argv[index] === "--module") options.moduleRoot = argv[++index];
     else if (argv[index] === "--pack") options.packs = argv[++index].split(",").filter(Boolean);
+    else if (argv[index] === "--scope") options.scope = argv[++index];
     else if (argv[index] === "--apply") options.apply = true;
     else throw new Error(`Unknown argument: ${argv[index]}`);
   }
@@ -28,9 +29,9 @@ async function exists(filePath) {
   }
 }
 
-async function buildReferenceLabels(paths) {
+async function buildReferenceLabels(paths, scopePacks) {
   const labels = new Map();
-  for (const pack of IN_SCOPE_PACKS) {
+  for (const pack of scopePacks) {
     const translationPath = path.join(paths.compendiumRoot, `dnd5e.${pack}.json`);
     if (!await exists(translationPath)) continue;
     const sourceRecords = (await loadSourcePack(path.join(paths.sourcePacksRoot, pack))).filter(record => record.kind === "document");
@@ -45,14 +46,16 @@ async function buildReferenceLabels(paths) {
 }
 
 export async function runSynchronization(options) {
+  const scope = options.scope ?? "legacy";
+  const scopePacks = packsForScope(scope);
   const paths = await resolvePaths(options);
-  const packs = options.packs ?? IN_SCOPE_PACKS;
+  const packs = options.packs ?? scopePacks;
   for (const pack of packs) {
-    if (!IN_SCOPE_PACKS.includes(pack)) throw new Error(`Pack is outside configured scope: ${pack}`);
+    if (!scopePacks.includes(pack)) throw new Error(`Pack is outside configured scope: ${pack}`);
   }
 
   const report = { schemaVersion: 1, mode: options.apply ? "apply" : "dry-run", packs: [] };
-  const referenceLabels = await buildReferenceLabels(paths);
+  const referenceLabels = await buildReferenceLabels(paths, scope === "legacy" ? scopePacks : ALL_PACKS);
   for (const pack of packs) {
     const translationPath = path.join(paths.compendiumRoot, `dnd5e.${pack}.json`);
     const sourceRecords = await loadSourcePack(path.join(paths.sourcePacksRoot, pack));

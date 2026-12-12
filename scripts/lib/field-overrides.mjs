@@ -29,6 +29,9 @@ export function babelePathForField(fieldPath) {
     if (page[2] === "name") return ["pages", page[1], "name"];
     if (page[2] === "text.content") return ["pages", page[1], "text", "content"];
     if (page[2] === "system.tooltip") return ["pages", page[1], "system", "tooltip"];
+    if (page[2] === "system.description.value") return ["pages", page[1], "system", "description", "value"];
+    if (page[2] === "system.description.subclass") return ["pages", page[1], "system", "description", "subclass"];
+    if (page[2] === "system.subclassHeader") return ["pages", page[1], "system", "subclassHeader"];
   }
   const result = fieldPath.match(/^results\[([^\]]+)\]\.(.+)$/);
   if (result) return ["results", result[1], ...result[2].split(".")];

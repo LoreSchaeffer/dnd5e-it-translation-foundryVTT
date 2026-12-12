@@ -2,16 +2,17 @@ import { access, mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 
 import { loadBabelePack } from "./lib/babele-inventory.mjs";
-import { IN_SCOPE_PACKS, resolvePaths } from "./lib/config.mjs";
+import { ALL_PACKS, packsForScope, resolvePaths } from "./lib/config.mjs";
 import { buildCanonicalEmbeddedOverrides } from "./lib/embedded-canonical.mjs";
 import { applyFieldOverrides, entryKeyForRecord } from "./lib/field-overrides.mjs";
 import { loadSourcePack } from "./lib/source-inventory.mjs";
 
 function parseArguments(argv) {
-  const options = { apply: false };
+  const options = { apply: false, scope: "legacy" };
   for (let index = 0; index < argv.length; index += 1) {
     if (argv[index] === "--source") options.sourceRoot = argv[++index];
     else if (argv[index] === "--pack") options.pack = argv[++index];
+    else if (argv[index] === "--scope") options.scope = argv[++index];
     else if (argv[index] === "--apply") options.apply = true;
     else throw new Error(`Unknown argument: ${argv[index]}`);
   }
@@ -28,11 +29,11 @@ async function exists(filePath) {
   }
 }
 
-async function buildCanonicalIndex(paths, excludedPack) {
+async function buildCanonicalIndex(paths, excludedPack, indexPacks) {
   const canonicalByUuid = new Map();
   const candidatesById = new Map();
   const candidatesByName = new Map();
-  for (const pack of IN_SCOPE_PACKS) {
+  for (const pack of indexPacks) {
     if (pack === excludedPack) continue;
     const sourcePath = path.join(paths.sourcePacksRoot, pack);
     const translationPath = path.join(paths.compendiumRoot, `dnd5e.${pack}.json`);
@@ -65,14 +66,16 @@ async function buildCanonicalIndex(paths, excludedPack) {
 
 async function main() {
   const args = parseArguments(process.argv.slice(2));
-  if (!IN_SCOPE_PACKS.includes(args.pack)) throw new Error(`Pack is outside configured scope: ${args.pack}`);
+  const scopePacks = packsForScope(args.scope);
+  if (!scopePacks.includes(args.pack)) throw new Error(`Pack is outside configured scope: ${args.pack}`);
   const moduleRoot = path.join(import.meta.dirname, "..");
   const paths = await resolvePaths({ moduleRoot, sourceRoot: args.sourceRoot });
   const targetPath = path.join(paths.compendiumRoot, `dnd5e.${args.pack}.json`);
   const document = JSON.parse(await readFile(targetPath, "utf8"));
   const records = (await loadSourcePack(path.join(paths.sourcePacksRoot, args.pack)))
     .filter(record => record.kind === "document" && record.documentType === "Actor");
-  const { canonicalByUuid, canonicalById, canonicalByName } = await buildCanonicalIndex(paths, args.pack);
+  const indexPacks = args.scope === "legacy" ? scopePacks : ALL_PACKS;
+  const { canonicalByUuid, canonicalById, canonicalByName } = await buildCanonicalIndex(paths, args.pack, indexPacks);
   const nameCounts = new Map();
   for (const record of records) nameCounts.set(record.name, (nameCounts.get(record.name) ?? 0) + 1);
   const duplicateNames = new Set([...nameCounts].filter(([, count]) => count > 1).map(([name]) => name));
