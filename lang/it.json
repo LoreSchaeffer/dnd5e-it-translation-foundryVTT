@@ -16,7 +16,9 @@
     "npc": "Personaggio non giocante",
     "npcPl": "Personaggi non giocanti",
     "vehicle": "Veicolo",
-    "vehiclePl": "Veicoli"
+    "vehiclePl": "Veicoli",
+    "faction": "Fazione",
+    "factionPl": "Fazioni"
   },
   "TYPES.ActiveEffect": {
     "enchantment": "Incantesimo",
@@ -59,18 +61,22 @@
     "tool": "Strumento",
     "toolPl": "Strumenti",
     "weapon": "Arma",
-    "weaponPl": "Armi"
+    "weaponPl": "Armi",
+    "renown": "Fama",
+    "renownPl": "Fama"
   },
   "TYPES.RegionBehavior": {
     "dnd5e.applyActiveEffect": "Applica Effetto Attivo (5e)",
     "dnd5e.difficultTerrain": "Terreno difficile",
-    "dnd5e.rotateArea": "Ruota area"
+    "dnd5e.rotateArea": "Ruota area",
+    "dnd5e.antimagic": "Antimagia"
   },
   "TYPES.HINTS": {
     "RegionBehavior": {
       "dnd5e.applyActiveEffect": "Applica gli Effetti Attivi ai Token mentre si trovano all’interno della Regione e soddisfano determinati criteri.",
       "dnd5e.difficultTerrain": "Contrassegna una regione come terreno difficile e definiscine il tipo e i soggetti interessati.",
-      "dnd5e.rotateArea": "Ruota pedine, tile, muri e altri oggetti attorno a un punto di rotazione centrale."
+      "dnd5e.rotateArea": "Ruota pedine, tile, muri e altri oggetti attorno a un punto di rotazione centrale.",
+      "dnd5e.antimagic": "Impedisce l'uso di qualsiasi capacità od oggetto magico all'interno della Regione."
     }
   },
   "DND5E.title": "Dungeons & Dragons 5e",
@@ -572,7 +578,8 @@
     "HitPoints": {
       "Action": {
         "RollClass": "Tira {class} Punti Ferita",
-        "Roll": "Tira {die}"
+        "Roll": "Tira {die}",
+        "RollDie": "Tira {die}"
       },
       "Average": "Medio",
       "Breakdown": {
@@ -667,7 +674,8 @@
         "NoOriginal": "La scelta precedente non è più disponibile.",
         "SpellLevelAvailable": "Possono essere scelti solo incantesimi di livello {level} o inferiore.",
         "SpellLevelSpecific": "Possono essere scelti solo incantesimi di livello {level}.",
-        "SpellList": "Per questo avanzamento possono essere scelti solo incantesimi disponibili nella lista di incantesimi {lists}."
+        "SpellList": "Per questo avanzamento possono essere scelti solo incantesimi disponibili nella lista di incantesimi {lists}.",
+        "SpellSchool": "Per questo avanzamento possono essere scelti solo incantesimi della scuola {schools}."
       }
     },
     "ItemGrant": {
@@ -883,6 +891,9 @@
               "label": "Slot richiesto",
               "hint": "Richiede che venga speso uno slot incantesimo quando si utilizzano gli usi limitati. Se non selezionato, gli usi saranno aggiuntivi e gratuiti, e non consumeranno uno slot."
             }
+          },
+          "prepared": {
+            "label": "Preparazione"
           }
         }
       },
@@ -918,6 +929,14 @@
           "FIELDS": {
             "count": {
               "label": "Quantità"
+            },
+            "pool": {
+              "label": "Tratti"
+            }
+          },
+          "element": {
+            "count": {
+              "label": "Numero"
             },
             "pool": {
               "label": "Tratti"
@@ -1498,7 +1517,8 @@
         "Midsummer": "Mezzestate",
         "Shieldmeet": "Incontro degli scudi",
         "Highharvesttide": "Alta mietitura",
-        "FeastOfTheMoon": "Festa della Luna"
+        "FeastOfTheMoon": "Festa della Luna",
+        "Highharvestide": "Alta mietitura"
       },
       "Formatters": {
         "DayMonth": "{d} {B}",
@@ -1529,7 +1549,9 @@
         "Uktar": "Uktar",
         "UktarCommon": "Il marciume",
         "Nightal": "Nightal",
-        "NightalCommon": "Il calare"
+        "NightalCommon": "Il calare",
+        "Eleasis": "Eleasis",
+        "EleasisCommon": "Sole alto"
       },
       "Name": "Calendario di Harptos (Forgotten Realms)",
       "Season": {
@@ -2468,6 +2490,10 @@
       "Radiant": "Radiante",
       "Slashing": "Tagliente",
       "Thunder": "Tuono"
+    },
+    "Resistance": {
+      "Falling": "Caduta",
+      "UniqueCategory": "Tipi Unici"
     }
   },
   "DND5E.Damage": "Danno",
@@ -2483,21 +2509,22 @@
     "Downgrading": "Declassamento di {source} a Resistenza",
     "Ignoring": "Ignorando {source}",
     "Multiplier": "Moltiplicatore Danno",
-      "Section": {
-        "Changes": "Applicato a questo bersaglio",
-        "Multiplier": "Moltiplicatore",
-        "Targets": "Bersagli in questo gruppo"
-      },
-      "State": {
-        "active": "Applicato",
-        "downgrade": "Ridotto",
-        "ignore": "Ignorato"
-      }
+    "Section": {
+      "Changes": "Applicato a questo bersaglio",
+      "Multiplier": "Moltiplicatore",
+      "Targets": "Bersagli in questo gruppo"
+    },
+    "State": {
+      "active": "Applicato",
+      "downgrade": "Ridotto",
+      "ignore": "Ignorato"
+    }
   },
   "DND5E.DamageModification": {
     "Label": "Modifica del Danno",
     "Hint": "Formule per gli importi che verranno aggiunti ai danni di tipo applicati a questo attore. I valori negativi ridurranno il danno subito.",
-    "BypassHint": "Queste proprietà delle armi ignoreranno la modifica del danno per i danni fisici."
+    "BypassHint": "Queste proprietà delle armi ignoreranno la modifica del danno per i danni fisici.",
+    "Formatter": "Modifica Danni {name}"
   },
   "DND5E.DamageRoll": "Tiro per il Danno",
   "DND5E.DamageThreshold": "Soglia del Danno",
@@ -2699,7 +2726,8 @@
       "Group": {
         "Custom": "Personalizzato",
         "Rules": "Regole",
-        "Standard": "Standard"
+        "Standard": "Standard",
+        "DamageApplicationOptions": "Opzioni di Applicazione dei Danni"
       },
       "Label": "Modifica",
       "Title": "{effect} Modifica #{number}",
@@ -2715,7 +2743,27 @@
         },
         "Minimum": {
           "Label": "Tiro Minimo"
+        },
+        "DowngradeImmunityResistance": {
+          "Label": "Degrada Immunità e Resistenza"
+        },
+        "IgnoreImmunity": {
+          "Label": "Ignora Immunità"
+        },
+        "IgnoreResistance": {
+          "Label": "Ignora Resistenza"
+        },
+        "IgnoreVulnerability": {
+          "Label": "Ignora Vulnerabilità"
         }
+      },
+      "Key": {
+        "Attack": "Tiri per Colpire",
+        "Check": "Prove di Caratteristica",
+        "D20": "Test d20",
+        "Damage": "Tiri per i Danni",
+        "Healing": "Tiri di Guarigione",
+        "Save": "Tiri Salvezza"
       }
     },
     "DisabledTooltip": {
@@ -2861,7 +2909,7 @@
         "Delete": "Elimina Incantamento",
         "Dissociate": "Dissocia Incantamento"
       },
-      "Active": "{name} (active)",
+      "Active": "{name} (attivo)",
       "Empty": "Nessun incantamento associato. Usa il pulsante <i class=\"fas fa-plus\"></i> qui sopra per crearne uno, oppure seleziona un incantamento esistente dal menu a tendina."
     },
     "Hint": "Applica un incantamento a un oggetto che ne modifica le statistiche o la funzionalità.",
@@ -2897,6 +2945,21 @@
       "magical": {
         "hint": "Questo incantamento è magico e dovrebbe essere disabilitato quando la magia non è disponibile.",
         "label": "Magico"
+      },
+      "rider": {
+        "activities": {
+          "hint": "Queste attività aggiuntive verranno aggiunte all'oggetto incantato quando questo incantamento viene applicato e rimosse quando viene rimosso.",
+          "label": "Attività Aggiuntive"
+        },
+        "effects": {
+          "hint": "Questi effetti aggiuntivi verranno aggiunti all'oggetto incantato quando questo incantamento viene applicato e rimossi quando viene rimosso.",
+          "label": "Effetti Aggiuntivi"
+        },
+        "items": {
+          "hint": "Questi oggetti aggiuntivi verranno aggiunti alla creatura quando uno dei suoi oggetti viene incantato e verranno rimossi se l'incantamento viene rimosso.",
+          "label": "Oggetti Aggiuntivi"
+        },
+        "label": "Collegato"
       }
     },
     "Items": {
@@ -2917,6 +2980,9 @@
     "Warning": {
       "NotOnActor": "Gli incantamenti possono essere aggiunti solo agli oggetti, non direttamente agli attori.",
       "Override": "Questo valore è modificato da un incantamento e non può essere modificato. Disattiva l’incantamento nella scheda effetti per modificarlo."
+    },
+    "Rider": {
+      "Activity": "Attività Collegata all'Incantamento"
     }
   },
   "DND5E.ENCOUNTER": {
@@ -3018,7 +3084,7 @@
     "Format": "{value} PE",
     "Label": "Punti Esperienza",
     "Pool": "Pool dei PE",
-    "Progress": "Progress to next Level",
+    "Progress": "Progresso al livello successivo",
     "StatBlock": {
       "Standard": "PE {value}",
       "Lair": "PE {value}, oppure {lair} nella tana"
@@ -3331,7 +3397,7 @@
       "ArcaneShot": "Tiro Arcano",
       "ArtificerInfusion": "Infusione dell'Artefice",
       "ArtificerPlan": "Piano dell'artefice",
-      "ChannelDivinity": "Incanalare Deivinità",
+      "ChannelDivinity": "Incanalare Divinità",
       "DefensiveTactic": "Tattica Difensiva",
       "EldritchInvocation": "Supplica Occulta",
       "ElementalDiscipline": "Disciplina Elementale",
@@ -3355,7 +3421,11 @@
     },
     "Monster": "Caratteristica del Mostro",
     "PietyTrait": "Tratto di Pietà",
-    "Species": "Caratteristica della Specie",
+    "Species": {
+      "Label": "Caratteristica della Specie",
+      "LabelLegacy": "Caratteristica della Razza",
+      "Lineage": "Lignaggio"
+    },
     "SpeciesLegacy": "Caratteristica della Razza",
     "SupernaturalGift": {
       "Label": "Dono Sovrannaturale",
@@ -3542,7 +3612,8 @@
     },
     "Warning": {
       "PhysicalItemOnly": "Sono supportati solo oggetti fisici.",
-      "PlaceMembers": "Errore nel posizionare token nella scena."
+      "PlaceMembers": "Errore nel posizionare token nella scena.",
+      "SupportedItemOnly": "Sono supportati solo oggetti fisici e di fama."
     }
   },
   "DND5E.Habitat": {
@@ -3643,7 +3714,8 @@
       "other": "{number} punti ferita"
     },
     "DT": {
-      "Abbr": "RD"
+      "Abbr": "RD",
+      "abbr": "SD"
     },
     "Other": {
       "label": "Altre opzioni"
@@ -3887,7 +3959,11 @@
     },
     "Communication": {
       "Label": "Comunicazione a Distanza",
-      "Telepathy": "Telepatia"
+      "Telepathy": "Telepatia",
+      "Formatter": {
+        "Units": "Unità di {name}",
+        "Value": "Gittata di {name}"
+      }
     },
     "Language": {
       "Aarakocra": "Aarakocra",
@@ -4077,7 +4153,7 @@
         },
         "label": "Prerequisiti",
         "level": {
-          "display": "Level {level}+",
+          "display": "Livello {level}+",
           "displayLegacy": "{levelOrdinal} livello",
           "hint": "Livello del personaggio o della classe richiesto per selezionare questa caratteristica durante l'avanzamento di livello.",
           "label": "Livello richiesto"
@@ -4169,7 +4245,7 @@
   "DND5E.RechargeShort": "Ricarica dopo un riposo breve o lungo",
   "DND5E.Recovery": "Recupero",
   "DND5E.RecoveryFormula": "Formula di recupero",
-  "DND5E.REGIONBEHAVIORS": {  
+  "DND5E.REGIONBEHAVIORS": {
     "APPLYACTIVEEFFECT": {
       "FIELDS": {
         "dispositions": {
@@ -4642,7 +4718,7 @@
       }
     },
     "Hover": "Fluttuare",
-    "HoverSpeed": "{speed} (hover)",
+    "HoverSpeed": "{speed} (fluttuare)",
     "Speed": "Velocità in combattimento",
     "Type": {
       "Burrow": "Scavare",
@@ -4760,7 +4836,8 @@
     "Rule": "Scheda regola 5e predefinita",
     "SpellList": "Scheda lista incantesimi 5e predefinita",
     "Token": "Scheda token 5e predefinita",
-    "Vehicle": "Scheda veicolo 5e predefinita"
+    "Vehicle": "Scheda veicolo 5e predefinita",
+    "Faction": "Scheda Fazione D&D 5e"
   },
   "DND5E.SheetModeEdit": "Modifica",
   "DND5E.SheetModePlay": "Gioca",
@@ -5046,7 +5123,8 @@
   "DND5E.SpellPreparation": {
     "Label": "Preparazione degli Incantesimi",
     "Formula": "Formula di Preparazione",
-    "Mode": "Modalità di Preparazione"
+    "Mode": "Modalità di Preparazione",
+    "Method": "Metodo di Lancio Incantesimi"
   },
   "DND5E.SpellPrepared": "Preparato",
   "DND5E.SpellProgArt": "Artefice",
@@ -5283,6 +5361,9 @@
       "NoProfile": "Impossibile trovare il profilo di evocazione {profileId} su '{item}'.",
       "PlaceTokens": "Errore nel posizionamento delle evocazioni nella scena.",
       "Wildcard": "Devi avere i permessi 'Usa browser file' per evocare creature con immagini wildcard."
+    },
+    "DamageChanges": {
+      "Label": "Modifiche ai Danni"
     }
   },
   "DND5E.Summoning": {
@@ -5501,8 +5582,8 @@
         "Counted": {
           "one": "{number} linea",
           "other": "{number} linee",
-          "oneSized": "{sizes} Line",
-          "otherSized": "{number} {sizes} Lines"
+          "oneSized": "Linea di {sizes}",
+          "otherSized": "{number} Linee di {sizes}"
         }
       },
       "Object": {
@@ -6531,6 +6612,9 @@
           "value": {
             "label": "Velocità"
           }
+        },
+        "crew": {
+          "label": "Equipaggio"
         }
       }
     },
@@ -6771,7 +6855,8 @@
     "StatusSurprised": "Sorpreso",
     "StatusThreeQuartersCover": "Copertura dei Tre Quarti",
     "StatusTotalCover": "Copertura Totale",
-    "StatusTransformed": "Trasformato"
+    "StatusTransformed": "Trasformato",
+    "StatusAntimagic": "Antimagia"
   },
   "TYPES.JournalEntryPage.class": "Class Summary",
   "TYPES.JournalEntryPage.map": "Map Location",
@@ -7181,10 +7266,45 @@
         "Hint": "Nascondi le descrizioni degli oggetti dei PNG ai giocatori quando vengono pubblicati nella chat dal DM. Nasconde solo le descrizioni degli oggetti privi di descrizione chat.",
         "Name": "Nascondi Descrizioni PNG"
       }
+    },
+    "RENOWN": {
+      "Hint": "Abilita il tracciamento opzionale della Fama per personaggi e gruppi.",
+      "Name": "Punteggi di Fama"
     }
   },
   "SOURCE.BOOK.FreeRules": "Regole gratuite",
   "SOURCE.BOOK.SRD51": "System Reference Document 5.1",
   "SOURCE.BOOK.SRD52": "System Reference Document 5.2",
-  "SIDEBAR.SortModePriority": "Ordina per Priorità"
+  "SIDEBAR.SortModePriority": "Ordina per Priorità",
+  "DND5E.FACTION": {
+    "Action": {
+      "AddMember": "Aggiungi Membro"
+    }
+  },
+  "DND5E.FilterGroupFaction": "Raggruppa per Fazione",
+  "DND5E.IdentifierCustom": "Identificatore Personalizzato",
+  "DND5E.RENOWN": {
+    "Action": {
+      "AddModifier": "Aggiungi Modificatore di Fama",
+      "DeleteModifier": "Elimina Modificatore di Fama"
+    },
+    "Empty": "Nessun modificatore di fama ancora presente. Usa il pulsante <i class=\"fas fa-plus\"></i> qui sopra per aggiungerne uno.",
+    "FIELDS": {
+      "modifiers": {
+        "element": {
+          "faction.label": "Fazione",
+          "value": {
+            "label": "Valore",
+            "placeholder": "0"
+          }
+        },
+        "label": "Modificatori"
+      }
+    },
+    "Search": "Cerca fama",
+    "Unknown": "Sconosciuto"
+  },
+  "DND5E.SpellLevelSpell": "{level} ({n} Slot)",
+  "SETTINGS.5eNoExhaustionN": "Disabilita automazione indebolimento",
+  "SETTINGS.5eNoExhaustionL": "Disabilita l'automazione degli effetti di indebolimento del sistema."
 }

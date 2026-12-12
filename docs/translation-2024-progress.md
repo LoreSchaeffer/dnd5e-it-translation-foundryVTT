@@ -35,9 +35,9 @@ npm run audit:2024
 | Metrica | Stato iniziale | Stato attuale | Obiettivo |
 | --- | ---: | ---: | ---: |
 | Chiavi sorgente (`dnd5e/lang/en.json`) | 4.105 | 4.105 | 4.105 |
-| Chiavi tradotte in `lang/it.json` | 4.040 | 4.040 | 4.105 |
-| Chiavi mancanti | 65 | 65 | 0 |
-| Stato | In attesa | In attesa | 100% |
+| Chiavi tradotte in `lang/it.json` | 4.040 | 4.105 | 4.105 |
+| Chiavi mancanti | 65 | 0 | 0 |
+| Stato | In attesa | **Completato (100%)** | 100% |
 
 ### 2. Compendi 2024 (`compendium/dnd5e.*24.json`)
 
@@ -59,7 +59,7 @@ npm run audit:2024
 ## Piano operativo ordinato
 
 1. [x] **Setup branch, tooling 2024 e baseline** — Estesi `config.mjs`, `visible-fields.mjs`, `coverage.mjs`, `field-overrides.mjs`, `audit-translations.mjs`, `sync-translations.mjs`, `apply-embedded-canonical.mjs`, `apply-exact-memory.mjs`, aggiunti test 2024 (`npm test` 151/151), verificato audit 2014 a 0 errori, generato `reports/translation-audit-2024.{json,md}`.
-2. [ ] **Completamento `lang/it.json`** — Tradurre le 65 chiavi UI mancanti di dnd5e 6.0.6 e verificare assenza di residui inglesi/imperiali.
+2. [x] **Completamento `lang/it.json`** — Tradotte tutte le 65 chiavi UI mancanti di dnd5e 6.0.6, risolto il cambio strutturale di `DND5E.Feature.Species` e corretti 7 residui/refusi esistenti (`4.105 / 4.105`, 100%).
 3. [ ] **Pre-passaggi automatici sicuri sui 9 pack 2024** — Aggiornare i `mapping` Babele 2.9, eseguire `sync-translations --scope 2024 --apply`, `apply-exact-memory --scope 2024`, termini canonici attività/effetti/avanzamenti/unidentified e risolvere alias/extra-entry.
 4. [ ] **Completamento `feats24` (17 doc)** → 100% / 0 errori bloccanti.
 5. [ ] **Completamento `origins24` (63 doc)** → 100% / 0 errori bloccanti.
@@ -82,3 +82,8 @@ npm run audit:2024
 - Escluso il campo residuo non renderizzato `pages[*].system.text.content` sulle pagine di tipo `text` in `content24` (`Monsters A to Z`), registrato in `docs/source-anomalies.md`.
 - Verificati `151/151` test verdi e `0` errori bloccanti sull'audit legacy 2014.
 - Generata baseline 2024: `2.242` documenti, `28.954` campi visibili, `6.863` tradotti (`23,7%`), `15.316` errori bloccanti.
+
+### 2026-12-12 — Fase 2: Completamento `lang/it.json`
+- Tradotte tutte le 65 chiavi UI mancanti da `dnd5e 6.0.6` (`lang/en.json`), incluse Fazioni, Fama, Antimagia, Incantamenti, Calendario di Harptos e opzioni effetti.
+- Risolta la migrazione di `DND5E.Feature.Species` da stringa a oggetto (`Label`, `LabelLegacy`, `Lineage`) e tradotti 6 residui inglesi + refuso `Incanalare Divinità`.
+- Verificati tutti i placeholder `{...}`, tag HTML e suite test (`151/151`). Copertura `lang/it.json`: `4.105 / 4.105` (`100%`).
