@@ -28,7 +28,7 @@ npm run audit:2024
 
 ---
 
-## Avanzamento complessivo (Aggiornato dopo pre-passaggi automatici)
+## Avanzamento complessivo (Aggiornato dopo completamento `feats24`, `origins24`, `tables24`)
 
 ### 1. Interfaccia di sistema (`lang/it.json`)
 
@@ -43,16 +43,16 @@ npm run audit:2024
 
 | Pack | Documenti | Completi | Mancanti | Parziali | Cartelle manc. | Campi tradotti / Totali | Copertura campi | Errori bloccanti | Stato |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| `feats24` | 17 | 9 | 0 | 8 | 0 | 36 / 49 | 73,5% | 17 | In corso |
-| `origins24` | 63 | 1 | 2 | 60 | 0 | 135 / 287 | 47,0% | 229 | In attesa |
-| `tables24` | 42 | 5 | 0 | 37 | 0 | 519 / 545 | 95,2% | 649 | In attesa |
-| `spells24` | 341 | 49 | 0 | 292 | 0 | 816 / 1.548 | 52,7% | 831 | In attesa |
+| `feats24` | 17 | 17 | 0 | 0 | 0 | 49 / 49 | **100,0%** | **0** | **Completato** |
+| `origins24` | 63 | 63 | 0 | 0 | 0 | 287 / 287 | **100,0%** | **0** | **Completato** |
+| `tables24` | 42 | 42 | 0 | 0 | 0 | 545 / 545 | **100,0%** | **0** | **Completato** |
+| `spells24` | 341 | 49 | 0 | 292 | 0 | 816 / 1.548 | 52,7% | 831 | In corso |
 | `equipment24` | 633 | 296 | 6 | 331 | 0 | 1.439 / 2.162 | 66,6% | 807 | In attesa |
 | `classes24` | 276 | 43 | 5 | 228 | 2 | 874 / 1.370 | 63,8% | 1.210 | In attesa |
 | `monsterfeatures24` | 391 | 5 | 0 | 386 | 0 | 935 / 1.293 | 72,3% | 1.238 | In attesa |
 | `content24` | 43 | 0 | 0 | 43 | 0 | 903 / 1.767 | 51,1% | 1.745 | In attesa |
 | `actors24` | 436 | 2 | 0 | 434 | 5 | 7.323 / 19.933 | 36,7% | 14.506 | In attesa |
-| **TOTALE 2024** | **2.242** | **410** | **13** | **1.819** | **7** | **12.980 / 28.954** | **44,8%** | **21.232** | **In corso** |
+| **TOTALE 2024** | **2.242** | **517** | **11** | **1.714** | **7** | **13.171 / 28.954** | **45,5%** | **20.337** | **In corso (3/9 pack al 100%)** |
 
 ---
 
@@ -61,10 +61,10 @@ npm run audit:2024
 1. [x] **Setup branch, tooling 2024 e baseline** — Estesi `config.mjs`, `visible-fields.mjs`, `coverage.mjs`, `field-overrides.mjs`, `audit-translations.mjs`, `sync-translations.mjs`, `apply-embedded-canonical.mjs`, `apply-exact-memory.mjs`, aggiunti test 2024 (`npm test` 151/151), verificato audit 2014 a 0 errori, generato `reports/translation-audit-2024.{json,md}`.
 2. [x] **Completamento `lang/it.json`** — Tradotte tutte le 65 chiavi UI mancanti di dnd5e 6.0.6, risolto il cambio strutturale di `DND5E.Feature.Species` e corretti 7 residui/refusi esistenti (`4.105 / 4.105`, 100%).
 3. [x] **Pre-passaggi automatici sicuri sui 9 pack 2024** — Eseguiti `sync-translations --scope 2024 --apply` (547 riparazioni sicure, invarianti da 563 a 471), `apply-activity-terms`, `apply-effect-terms` e `apply-exact-memory --scope 2024 --memory-scope legacy` (+6.117 campi esatti riutilizzati, copertura dal 23,7% al 44,8%).
-4. [ ] **Completamento `feats24` (17 doc)** → 100% / 0 errori bloccanti.
-5. [ ] **Completamento `origins24` (63 doc)** → 100% / 0 errori bloccanti.
-6. [ ] **Completamento `tables24` (42 doc)** → 100% / 0 errori bloccanti.
-7. [ ] **Completamento `spells24` (341 doc)** → 100% / 0 errori bloccanti.
+4. [x] **Completamento `feats24` (17 doc)** → **100% / 0 errori bloccanti** (`940cfac`).
+5. [x] **Completamento `origins24` (63 doc)** → **100% / 0 errori bloccanti** (`732b3f9`).
+6. [x] **Completamento `tables24` (42 doc)** → **100% / 0 errori bloccanti**.
+7. [ ] **Completamento `spells24` (341 doc)** → In corso (4 batch paralleli).
 8. [ ] **Completamento `equipment24` (633 doc)** → 100% / 0 errori bloccanti.
 9. [ ] **Completamento `classes24` (276 doc)** → 100% / 0 errori bloccanti.
 10. [ ] **Completamento `monsterfeatures24` (391 doc)** → 100% / 0 errori bloccanti.
@@ -93,3 +93,8 @@ npm run audit:2024
 - Eseguiti `apply-activity-terms`, `apply-effect-terms` e `apply-exact-memory --scope 2024 --memory-scope legacy` (solo dalla memoria 100% verificata 2014 + `effects`): riutilizzati 6.117 campi visibili esatti senza introdurre nuovi errori.
 - Copertura campi 2024 salita da `23,7%` (`6.863 / 28.954`) a `44,8%` (`12.980 / 28.954`), documenti completi da `304` a `410`.
 - Verificati `151/151` test verdi e `0` errori sull'audit 2014.
+
+### 2026-12-12 — Fase 4: Completamento `feats24`, `origins24` e `tables24` (3/9 pack al 100%)
+- **`feats24`** (`17/17` doc, `49/49` campi, `0` errori bloccanti): tradotti tutti i campi mancanti, corretti invarianti HTML/inline-roll e aggiunti mapping Babele `requirements` + `advancement`.
+- **`origins24`** (`63/63` doc, `287/287` campi, `0` errori bloccanti): tradotti 182 campi (specie 2024 consolidate, background, lignaggi, tratti), rimosse 8 voci obsolete pre-6.0, aggiunte eccezioni allowlist mirate (`Goliath`, `Halfling`, `Tiefling`, `Trance`, `Versatile`) e documentate anomalie sorgente.
+- **`tables24`** (`42/42` doc, `545/545` campi, `0` errori bloccanti): tradotte tutte le tabelle casuali con conversione metrica completa, rimosse 24 tabelle obsolete non presenti in dnd5e 6.0.6, aggiunte eccezioni allowlist mirate per nomi propri canonici di Piani/creature/specie e documentate anomalie sorgente.

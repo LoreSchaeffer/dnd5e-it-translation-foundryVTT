@@ -76,6 +76,9 @@
         },
         "oRpNqb5LQrTBwcdV": {
           "name": "Trono"
+        },
+        "xzCuVY29JwIHHgbB": {
+          "name": "Vuoto"
         }
       }
     },
@@ -176,6 +179,18 @@
         },
         "rMJiKI5wApRiSebO": {
           "name": "Trono"
+        },
+        "JIVjZDR7dWYLBJi4": {
+          "name": "Fati"
+        },
+        "1HtTelpxxOAc4vID": {
+          "name": "Enigma"
+        },
+        "nvT66fqxT99k5jKd": {
+          "name": "Saggio"
+        },
+        "93Y3C0JT1dJtoFwW": {
+          "name": "Vuoto"
         }
       }
     },
@@ -190,14 +205,29 @@
       }
     },
     "dmgAmuletOfThePl": {
-      "name": "Amulet of the Planes Destination",
+      "name": "Amuleto dei Piani: Destinazione",
       "description": "",
       "results": {
         "1-60": "Random location on the plane you named",
         "61-70": "Random location on an Inner Plane determined by rolling [[/r 1d6]]: on a 1 , the Plane of Air; on a 2 , the Plane of Earth; on a 3 , the Plane of Fire; on a 4 , the Plane of Water; on a 5 , the Feywild; on a 6 , the Shadowfell",
         "71-80": "Random location on an Outer Plane determined by rolling [[/r 1d8]]: on a 1 , Arborea; on a 2 , Arcadia; on a 3 , the Beastlands; on a 4 , Bytopia; on a 5 , Elysium; on a 6 , Mechanus; on a 7 , Mount Celestia; on an 8 , Ysgard",
         "81-90": "Random location on an Outer Plane determined by rolling [[/r 1d8]]: on a 1 , the Abyss; on a 2 , Acheron; on a 3 , Carceri; on a 4 , Gehenna; on a 5 , Hades; on a 6 , Limbo; on a 7 , the Nine Hells; on an 8 , Pandemonium",
-        "91-100": "Random location on the Astral Plane"
+        "91-100": "Random location on the Astral Plane",
+        "m2UKvzZf0ZibczrG": {
+          "description": "Luogo casuale sul piano che hai nominato"
+        },
+        "vH6t70BzwrR0dfnM": {
+          "description": "Luogo casuale su un Piano Interno determinato tirando [[/r 1d6]]: con 1, il Piano dell’Aria; con 2, il Piano della Terra; con 3, il Piano del Fuoco; con 4, il Piano dell’Acqua; con 5, la Selva Fatata; con 6, la Coltre Oscura"
+        },
+        "k7P9te8NuEctUdxE": {
+          "description": "Luogo casuale su un Piano Esterno determinato tirando [[/r 1d8]]: con 1, Arborea; con 2, Arcadia; con 3, le Terre Bestiali; con 4, Bytopia; con 5, l’Elisio; con 6, Mechanus; con 7, il Monte Celestia; con 8, Ysgard"
+        },
+        "iMtDiN65JNwyr8oG": {
+          "description": "Luogo casuale su un Piano Esterno determinato tirando [[/r 1d8]]: con 1, l’Abisso; con 2, l’Acheronte; con 3, Carceri; con 4, la Gehenna; con 5, l’Ade; con 6, il Limbo; con 7, i Nove Inferi; con 8, il Pandemonio"
+        },
+        "nF1GNDH2Vmrg1HM0": {
+          "description": "Luogo casuale sul Piano Astrale"
+        }
       }
     },
     "dmgArmorOfResist": {
@@ -217,7 +247,7 @@
       }
     },
     "dmgBagOfBeansEff": {
-      "name": "Bag of Beans Effect",
+      "name": "Effetti della Sacca dei Fagioli",
       "description": "",
       "results": {
         "1-1": "[[/r 5d4#Toadstools]] toadstools sprout. If a creature eats a toadstool, roll [[/r 1d2#Toadstool side-effect]]{any die}. On an odd roll, the eater must succeed on a [[/save ability=con dc=15 format=long]] or take [[/damage 5d6 type=poison]] damage and have the &amp;Reference[Poisoned] condition for 1 hour. On an even roll, the eater gains [[/healing 5d6 type=temphp]] for 1 hour.",
@@ -231,11 +261,47 @@
         "71-80": "A fruit tree grows. It has [[/r 1d10 + 20#Pieces of fruit]] fruit, [[/gmr 1d8#Fruits acting as Potions]] of which act as randomly determined potions. The tree vanishes after 1 hour. Picked fruit remains, retaining any magic for 30 days.",
         "81-90": "A nest of [[/r 1d4 + 3#Rainbow-colored eggs]] rainbow-colored eggs springs up. Any creature that eats an egg makes a [[/save ability=con dc=20 format=long]]. On a successful save, a creature permanently increases its lowest ability score by 1, randomly choosing among equally low scores. On a failed save, the creature takes [[/damage 10d6 type=force]] damage from an internal explosion.",
         "91-95": "A pyramid with a 60-foot-square base bursts upward. Inside is a burial chamber containing a @UUID[Compendium.dnd5e.actors24.Actor.mmMummy000000000]{Mummy} , a @UUID[Compendium.dnd5e.actors24.Actor.mmMummyLord00000]{Mummy Lord} , or some other Undead of the DM’s choice. Its sarcophagus contains treasure of the DM’s choice.",
-        "96-100": "A giant beanstalk sprouts, growing to a height of the DM’s choice. The top leads where the DM chooses, such as to a great view, a cloud giant’s castle, or another plane of existence."
+        "96-100": "A giant beanstalk sprouts, growing to a height of the DM’s choice. The top leads where the DM chooses, such as to a great view, a cloud giant’s castle, or another plane of existence.",
+        "pzLmgpW1yj3mYwzX": {
+          "description": "Spuntano [[/r 5d4#Toadstools]] funghi velenosi. Se una creatura mangia uno di questi funghi, tira [[/r 1d2#Toadstool side-effect]]{un dado qualsiasi}. Con un risultato dispari, chi lo ha mangiato deve superare un [[/save ability=con dc=15 format=long]] o subire [[/damage 5d6 type=poison]] danni da veleno e avere la condizione &amp;Reference[Poisoned] per 1 ora. Con un risultato pari, chi lo ha mangiato ottiene [[/healing 5d6 type=temphp]] per 1 ora."
+        },
+        "Jhz5rfNBanKmcBVS": {
+          "description": "Un geyser erutta e spruzza acqua, birra, maionese, tè, aceto, vino o olio (a scelta del DM) fino a 9 metri in aria per [[/r 1d4#Geyser duration (minutes)]] minuti."
+        },
+        "U8QzXRMnrYX14lFR": {
+          "description": "Spunta un @UUID[Compendium.dnd5e.actors24.Actor.mmTreant00000000]{Treant}. Tira [[/r 1d2#Treant alignment]]{un dado qualsiasi}. Con un risultato dispari, il treant è Caotico Malvagio. Con un risultato pari, il treant è Caotico Buono."
+        },
+        "Y0w1OXdEMe9adHEU": {
+          "description": "Una statua di pietra animata ma immobile con le tue sembianze emerge dal terreno e ti rivolge minacce verbali. Se la lasci indietro e altri si avvicinano, ti descrive come il più efferato dei malvagi e sprona i nuovi arrivati a trovarti e attaccarti. Se ti trovi sullo stesso piano di esistenza della statua, essa sa dove sei. La statua diventa inanimata dopo 24 ore."
+        },
+        "uo7H3eT6dBXf1kas": {
+          "description": "Un falò dalle fiamme verdi divampa e brucia per 24 ore o finché non viene spento."
+        },
+        "2XUZ3pcRsXgZVNUs": {
+          "description": "Spuntano tre @UUID[Compendium.dnd5e.actors24.Actor.mmShriekerFungus]{Boleti Stridenti}."
+        },
+        "mr4qhK4Tkaotu5Lo": {
+          "description": "Strisciano fuori [[/r 1d4 + 4#Bright-pink toads]] @UUID[Compendium.dnd5e.actors24.Actor.mmFrog0000000000]{rospi} rosa brillante. Ogni volta che un rospo viene toccato, si trasforma in un mostro di taglia Grande o inferiore a scelta del DM, che agisce in accordo con il proprio allineamento e la propria natura. Il mostro rimane per 1 minuto, poi scompare in una nuvola di fumo rosa brillante."
+        },
+        "udTEwZi4QrPNpiRQ": {
+          "description": "Un @UUID[Compendium.dnd5e.actors24.Actor.mmBulette0000000]{Bulette} affamato emerge dal sottosuolo e attacca."
+        },
+        "aynJXtHJBHMjXmzH": {
+          "description": "Cresce un albero da frutto. Porta [[/r 1d10 + 20#Pieces of fruit]] frutti, di cui [[/gmr 1d8#Fruits acting as Potions]] agiscono come pozioni determinate casualmente. L’albero svanisce dopo 1 ora. I frutti raccolti rimangono, conservando la loro magia per 30 giorni."
+        },
+        "0JjaduR8bN32lrRT": {
+          "description": "Compare un nido con [[/r 1d4 + 3#Rainbow-colored eggs]] uova color arcobaleno. Qualsiasi creatura che mangia un uovo effettua un [[/save ability=con dc=20 format=long]]. Con un tiro salvezza riuscito, la creatura aumenta permanentemente di 1 il proprio punteggio di caratteristica più basso, scegliendo casualmente in caso di parità. Con un tiro salvezza fallito, la creatura subisce [[/damage 10d6 type=force]] danni da forza a causa di un’esplosione interna."
+        },
+        "JmBO5EE0A1artKn7": {
+          "description": "Una piramide con una base quadrata di 18 metri di lato erompe verso l’alto. Al suo interno si trova una camera sepolcrale contenente una @UUID[Compendium.dnd5e.actors24.Actor.mmMummy000000000]{Mummia}, un @UUID[Compendium.dnd5e.actors24.Actor.mmMummyLord00000]{Signore delle Mummie} o un altro Non Morto a scelta del DM. Il suo sarcofago contiene un tesoro a scelta del DM."
+        },
+        "1Ki8jM8135BzIQcF": {
+          "description": "Germoglia una pianta di fagioli gigante che cresce fino a un’altezza a scelta del DM. La cima conduce dove sceglie il DM, ad esempio a un panorama magnifico, al castello di un gigante delle nuvole o su un altro piano di esistenza."
+        }
       }
     },
     "dmgCandleOfInvoc": {
-      "name": "Candle of Invocation: Outer Plane Destination",
+      "name": "Candela dell’Invocazione: Destinazione Piano Esterno",
       "description": "",
       "results": {
         "1-5": "Abyss",
@@ -253,22 +319,58 @@
         "42-46": "Carceri",
         "91-95": "Pandemonium",
         "47-54": "Elysium",
-        "96-100": "Ysgard"
+        "96-100": "Ysgard",
+        "ag0urHCE1g8iDteP": {
+          "description": "Abisso"
+        },
+        "OZ1lU2EWqnzeBQqm": {
+          "description": "Acheronte"
+        },
+        "vXez4BUgXFHAayCM": {
+          "description": "Ade"
+        },
+        "vctndF7xPiru2vGe": {
+          "description": "Terre Bestiali"
+        },
+        "dmCLeLfvwj5jLDnN": {
+          "description": "Monte Celestia"
+        },
+        "FNEgnQ7Zo62CbsSo": {
+          "description": "Nove Inferi"
+        },
+        "5VNozBp2PgScksuZ": {
+          "description": "Pandemonio"
+        },
+        "efnExAQ7h5U5JY9c": {
+          "description": "Elisio"
+        }
       }
     },
     "dmgCarpetOfFlyin": {
-      "name": "Carpet of Flying: Size, Capacity, and Speed",
+      "name": "Tappeto Volante: Dimensioni, Capacità e Velocità",
       "description": "",
       "results": {
         "1-20": "3 × 5 ft. | 200 lb. capacity | 80 ft. Fly speed",
         "21-55": "4 × 6 ft. | 400 lb. capacity | 60 ft. Fly speed",
         "56-80": "5 × 7 ft. | 600 lb. capacity | 40 ft. Fly speed",
-        "81-100": "6 × 9 ft. | 800 lb. capacity | 30 ft. Fly speed"
+        "81-100": "6 × 9 ft. | 800 lb. capacity | 30 ft. Fly speed",
+        "NcFzEzCwypsVMRNM": {
+          "description": "0,9 × 1,5 m | Capacità 100 kg | Velocità di Volo 24 m"
+        },
+        "SeuSATVRfn9PNk5i": {
+          "description": "1,2 × 1,8 m | Capacità 200 kg | Velocità di Volo 18 m"
+        },
+        "jmCslHbnZ20wlGo7": {
+          "description": "1,5 × 2,1 m | Capacità 300 kg | Velocità di Volo 12 m"
+        },
+        "uhPivfkjbQ5TGQE5": {
+          "description": "1,8 × 2,7 m | Capacità 400 kg | Velocità di Volo 9 m"
+        }
       }
     },
     "dmgDeckOfIllusio": {
-      "name": "Deck of Illusions",
-      "description": "<p>Stat blocks for these creatures (except the card drawer) appear in Monsters.</p>",
+      "name": "Mazzo delle Illusioni",
+      "description": "<p>I blocchi statistiche di queste creature (tranne chi pesca la carta) compaiono in Mostri.</p>",
       "results": {
         "1-3": "@UUID[Compendium.dnd5e.actors24.Actor.mmAdultRedDragon]{Adult Red Dragon}",
         "4-6": "@UUID[Compendium.dnd5e.actors24.Actor.mmArchmage000000]{Archmage}",
@@ -302,20 +404,107 @@
         "88-90": "@UUID[Compendium.dnd5e.actors24.Actor.mmTroll000000000]{Troll}",
         "91-93": "@UUID[Compendium.dnd5e.actors24.Actor.mmWarriorVeteran]{Veteran Warrior}",
         "94-96": "@UUID[Compendium.dnd5e.actors24.Actor.mmWyvern00000000]{Wyvern}",
-        "97-100": "The card drawer"
+        "97-100": "The card drawer",
+        "puCLY8CovjPcAHsR": {
+          "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmAdultRedDragon]{Drago Rosso Adulto}"
+        },
+        "5A0gdVZp1RJ7kHGz": {
+          "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmArchmage000000]{Arcimago}"
+        },
+        "9JjUzTXBg0YpHTV4": {
+          "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmAssassin000000]{Assassino}"
+        },
+        "zzuZN7Cma4EawVwM": {
+          "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmBanditCaptain0]{Capitano dei Banditi}"
+        },
+        "3N6LHyqypWCulkAS": {
+          "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmBasilisk000000]{Basilisco}"
+        },
+        "EBzG2RJaf4XU5pY4": {
+          "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmBugbearWarrior]{Guerriero Bugbear}"
+        },
+        "q9xiE7m5VLdmBR5I": {
+          "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmCloudGiant0000]{Gigante delle Nuvole}"
+        },
+        "rPXPnYkewTkeNGMC": {
+          "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmDruid000000000]{Druido}"
+        },
+        "6DiPdPHH1udqptb8": {
+          "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmErinyes0000000]{Erinni}"
+        },
+        "sJmnRnsu66XzyZCi": {
+          "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmFireGiant00000]{Gigante del Fuoco}"
+        },
+        "Jcvm2ZmszPFY2Okl": {
+          "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmFrostGiant0000]{Gigante del Gelo}"
+        },
+        "El0rFvUPS47tTY3D": {
+          "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGnollWarrior00]{Guerriero Gnoll}"
+        },
+        "4NCSDc0ymCJ9Wmkf": {
+          "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGoblinWarrior0]{Guerriero Goblin}"
+        },
+        "K7uYqee6btAO3aGK": {
+          "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGuardianNaga00]{Naga Guardiana}"
+        },
+        "0f0O7u5DRrP2h0de": {
+          "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmHillGiant00000]{Gigante delle Colline}"
+        },
+        "XndgbB9hILAd946i": {
+          "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmHobgoblinWarri]{Guerriero Hobgoblin}"
+        },
+        "lR1wCwCy9IcdW5VY": {
+          "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmIncubus0000000]{Incubo}"
+        },
+        "PYc4DmzV4Qf9873j": {
+          "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmIronGolem00000]{Golem di Ferro}"
+        },
+        "F1rP3n27aAUn7ekR": {
+          "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmKnight00000000]{Cavaliere}"
+        },
+        "dkNG6ImYh80SPas0": {
+          "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmKoboldWarrior0]{Guerriero Coboldo}"
+        },
+        "YtZUrk6uPcbm36hL": {
+          "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmNightHag000000]{Megera Notturna}"
+        },
+        "LyKKtLVk4RDgX6el": {
+          "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmPriest00000000]{Sacerdote}"
+        },
+        "4qkqLeoZZLXiYqfX": {
+          "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmSuccubus000000]{Succube}"
+        },
+        "9e55MWHgCZPcaSNX": {
+          "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmWarriorVeteran]{Guerriero Veterano}"
+        },
+        "2bU5kGh4wXfr8OwT": {
+          "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmWyvern00000000]{Viverna}"
+        },
+        "94rRs4dmQqaF7aGJ": {
+          "description": "Chi pesca la carta"
+        }
       }
     },
     "dmgEfreetiBottle": {
-      "name": "Efreeti Bottle",
-      "description": "<p>The first time the @UUID[Compendium.dnd5e.equipment24.Item.dmgEfreetiBottle]{bottle} is opened, the DM rolls on the following table to determine what happens.</p>",
+      "name": "Bottiglia dell’Efreet",
+      "description": "<p>La prima volta che la @UUID[Compendium.dnd5e.equipment24.Item.dmgEfreetiBottle]{bottiglia} viene aperta, il DM tira sulla tabella seguente per determinare cosa succede.</p>",
       "results": {
         "1-1": "The efreeti attacks you. After fighting for 5 rounds, the efreeti disappears, and the bottle loses its magic.",
         "2-9": "The efreeti understands your languages and obeys your commands for 1 hour, after which it returns to the bottle, and a new stopper contains it. The stopper can’t be removed for 24 hours. The next two times the bottle is opened, the same effect occurs. If the bottle is opened a fourth time, the efreeti escapes and disappears, and the bottle loses its magic.",
-        "10-10": "The efreeti understands your languages and can cast <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplWish000000]{Wish}</em> once for you. It disappears when it grants the wish or after 1 hour, and the bottle loses its magic."
+        "10-10": "The efreeti understands your languages and can cast <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplWish000000]{Wish}</em> once for you. It disappears when it grants the wish or after 1 hour, and the bottle loses its magic.",
+        "hIMFk3cFV5DvTi5P": {
+          "description": "L’efreet ti attacca. Dopo aver combattuto per 5 round, l’efreet scompare e la bottiglia perde la sua magia."
+        },
+        "2Qz1VaCKqhOTnHY0": {
+          "description": "L’efreet comprende i tuoi linguaggi e obbedisce ai tuoi comandi per 1 ora, dopodiché ritorna nella bottiglia e un nuovo tappo lo sigilla all’interno. Il tappo non può essere rimosso per 24 ore. Le due volte successive in cui la bottiglia viene aperta, si verifica lo stesso effetto. Se la bottiglia viene aperta una quarta volta, l’efreet fugge e scompare, e la bottiglia perde la sua magia."
+        },
+        "o1BN0d6UGKqzFWvU": {
+          "description": "L’efreet comprende i tuoi linguaggi e può lanciare <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplWish000000]{Desiderio}</em> una volta per te. Scompare quando esaudisce il desiderio o dopo 1 ora, e la bottiglia perde la sua magia."
+        }
       }
     },
     "dmgGrayBagOfTric": {
-      "name": "Gray Bag of Tricks",
+      "name": "Sacchetto dei Trucchi Grigio",
       "description": "",
       "results": {
         "1-1": "Weasel",
@@ -353,7 +542,7 @@
       }
     },
     "dmgHatOfManySpel": {
-      "name": "Hat of Many Spells",
+      "name": "Cappello dei Molti Incantesimi",
       "description": "",
       "results": {
         "1-50": "You cast a random spell determined by rolling [[/r 1d10]]: on a 1, @UUID[Compendium.dnd5e.spells24.Item.phbsplEnlargeRed]{Enlarge/Reduce} (enlarge effect); on a 2, Enlarge/Reduce (reduce effect); on a 3, @UUID[Compendium.dnd5e.spells24.Item.phbsplFaerieFire]{Faerie Fire}; on a 4, @UUID[Compendium.dnd5e.spells24.Item.phbsplFireball00]{Fireball}; on a 5, @UUID[Compendium.dnd5e.spells24.Item.phbsplGustofWind]{Gust of Wind}; on a 6, @UUID[Compendium.dnd5e.spells24.Item.phbsplInvisibili]{Invisibility} (cast on yourself); on a 7, @UUID[Compendium.dnd5e.spells24.Item.phbsplLightningB]{Lightning Bolt}; on an 8, @UUID[Compendium.dnd5e.spells24.Item.phbPhantasmalFor]{Phantasmal Force}; on a 9, @UUID[Compendium.dnd5e.spells24.Item.phbsplPolymorph0]{Polymorph}; on a 10, @UUID[Compendium.dnd5e.spells24.Item.phbsplStinkingCl]{Stinking Cloud}.",
@@ -366,21 +555,66 @@
         "81-85": "A creature appears in an unoccupied space as close to you as possible. The creature isn’t under your control and acts as it normally would, and it disappears after 1 hour or when it drops to 0 Hit Points. Roll [[/r 1d4]] to determine the creature: on a 1, a @UUID[Compendium.dnd5e.actors24.Actor.mmCamel000000000]{Camel}; on a 2, a @UUID[Compendium.dnd5e.actors24.Actor.mmConstrictorSna]{Constrictor Snake}; on a 3, an @UUID[Compendium.dnd5e.actors24.Actor.mmElephant000000]{Elephant}; on a 4, a @UUID[Compendium.dnd5e.actors24.Actor.mmMule0000000000]{Mule}.",
         "86-90": "A Hostile @UUID[Compendium.dnd5e.actors24.Actor.PcZ0QjIG6bHpffp9]{Swarm of Bats} flies out of the hat, occupies your space, and attacks you.",
         "91-95": "A vertical, 10-foot-diameter, two-way portal to another plane of existence opens in an unoccupied space within 30 feet of you and remains open until the end of your next turn. The DM determines where it leads.",
-        "96-100": "You pull a magic item out of the hat. Roll [[/r 1d6]] to determine the item’s rarity: on a 1–3, Common; on a 4–5, Uncommon; on a 6, Rare. The DM chooses the item, which disappears after 1 hour if it’s not consumed or destroyed before then."
+        "96-100": "You pull a magic item out of the hat. Roll [[/r 1d6]] to determine the item’s rarity: on a 1–3, Common; on a 4–5, Uncommon; on a 6, Rare. The DM chooses the item, which disappears after 1 hour if it’s not consumed or destroyed before then.",
+        "SEMlrVV4fhfPfPXM": {
+          "description": "Lanci un incantesimo casuale determinato tirando [[/r 1d10]]: con 1, @UUID[Compendium.dnd5e.spells24.Item.phbsplEnlargeRed]{Ingrandire/Ridurre} (effetto ingrandire); con 2, Ingrandire/Ridurre (effetto ridurre); con 3, @UUID[Compendium.dnd5e.spells24.Item.phbsplFaerieFire]{Luminescenza}; con 4, @UUID[Compendium.dnd5e.spells24.Item.phbsplFireball00]{Palla di Fuoco}; con 5, @UUID[Compendium.dnd5e.spells24.Item.phbsplGustofWind]{Folata di Vento}; con 6, @UUID[Compendium.dnd5e.spells24.Item.phbsplInvisibili]{Invisibilità} (lanciato su te stesso); con 7, @UUID[Compendium.dnd5e.spells24.Item.phbsplLightningB]{Fulmine}; con 8, @UUID[Compendium.dnd5e.spells24.Item.phbPhantasmalFor]{Allucinazione di Forza}; con 9, @UUID[Compendium.dnd5e.spells24.Item.phbsplPolymorph0]{Metamorfosi}; con 10, @UUID[Compendium.dnd5e.spells24.Item.phbsplStinkingCl]{Nube Maleodorante}."
+        },
+        "rObwGUYoOwdT0zZB": {
+          "description": "Hai la condizione &amp;Reference[Stunned] fino alla fine del tuo turno successivo, convinto che sia appena successo qualcosa di straordinario."
+        },
+        "mx2wCNIBI2owZwgT": {
+          "description": "Uno sciame innocuo di farfalle riempie un Cubo con lato di 3 metri entro 9 metri da te. Lo sciame si disperde dopo 1 minuto."
+        },
+        "jcTRxko4j2lpnPag": {
+          "description": "Estrai dal cappello un oggetto non magico. Tira [[/r 1d4]] per determinare l’oggetto: con 1, una fiala di @UUID[Compendium.dnd5e.equipment24.Item.phbagAcid0000000]{Acido}; con 2, un @UUID[Compendium.dnd5e.equipment24.Item.phbagAlchemistsF]{fiasco di Fuoco dell’Alchimista}; con 3, un @UUID[Compendium.dnd5e.equipment24.Item.phbagCrowbar0000]{Piede di Porco}; con 4, una @UUID[Compendium.dnd5e.equipment24.Item.phbagTorch000000]{Torcia} accesa."
+        },
+        "DgIRZyY9ddEJEJl1": {
+          "description": "Soffri di un attacco di «malessere magico» e hai la condizione &amp;Reference[Poisoned] per 1 ora."
+        },
+        "7fE5iCFCTVcbkDSL": {
+          "description": "Hai la condizione &amp;Reference[Petrified] fino alla fine del tuo turno successivo."
+        },
+        "0L5mg4Y6U9VJlULX": {
+          "description": "Estrai dal cappello un oggetto non magico. Tira [[/r 1d4]] per determinare l’oggetto: con 1, un @UUID[Compendium.dnd5e.equipment24.Item.phbwepDagger0000]{Pugnale}; con 2, una @UUID[Compendium.dnd5e.equipment24.Item.phbagRope0000000]{Corda} con un @UUID[Compendium.dnd5e.equipment24.Item.phbagGrapplingHo]{Rampino} legato a un’estremità; con 3, un sacchetto di @UUID[Compendium.dnd5e.equipment24.Item.phbagCaltrops000]{Triboli}; con 4, una gemma del valore di 50 mo."
+        },
+        "YxqEHizhmvT56Mo8": {
+          "description": "Una creatura appare in uno spazio libero il più vicino possibile a te. La creatura non è sotto il tuo controllo, agisce come farebbe normalmente e scompare dopo 1 ora o quando scende a 0 Punti Ferita. Tira [[/r 1d4]] per determinare la creatura: con 1, un @UUID[Compendium.dnd5e.actors24.Actor.mmCamel000000000]{Cammello}; con 2, un @UUID[Compendium.dnd5e.actors24.Actor.mmConstrictorSna]{Serpente Costrittore}; con 3, un @UUID[Compendium.dnd5e.actors24.Actor.mmElephant000000]{Elefante}; con 4, un @UUID[Compendium.dnd5e.actors24.Actor.mmMule0000000000]{Mulo}."
+        },
+        "cHmj1WiPWe6BTZns": {
+          "description": "Uno @UUID[Compendium.dnd5e.actors24.Actor.PcZ0QjIG6bHpffp9]{Sciame di Pipistrelli} Ostile vola fuori dal cappello, occupa il tuo spazio e ti attacca."
+        },
+        "rpeeI4CQhukJnIi8": {
+          "description": "Un portale verticale bidirezionale dal diametro di 3 metri verso un altro piano di esistenza si apre in uno spazio libero entro 9 metri da te e rimane aperto fino alla fine del tuo turno successivo. Il DM determina dove conduce."
+        },
+        "mJeNkGaZKY4xkHCV": {
+          "description": "Estrai dal cappello un oggetto magico. Tira [[/r 1d6]] per determinare la rarità dell’oggetto: con 1–3, Comune; con 4–5, Non Comune; con 6, Raro. Il DM sceglie l’oggetto, che scompare dopo 1 ora se non viene consumato o distrutto prima."
+        }
       }
     },
     "dmgHornOfValhall": {
-      "name": "Horn of Valhalla: Type and Requirement",
+      "name": "Corno di Valhalla: Tipo e Requisito",
       "description": "",
       "results": {
         "1-40": "@UUID[Compendium.dnd5e.equipment24.Item.dmgSilverHornOfV]{Silver} (2 spirits); No requirement",
         "41-75": "@UUID[Compendium.dnd5e.equipment24.Item.dmgBrassHornOfVa]{Brass} (3 spirits); Proficiency with all Simple weapons",
         "76-90": "@UUID[Compendium.dnd5e.equipment24.Item.dmgBronzeHornOfV]{Bronze} (4 spirits); Training with all Medium armor",
-        "91-100": "@UUID[Compendium.dnd5e.equipment24.Item.dmgIronHornOfVal]{Iron} (5 spirits); Proficiency with all Martial weapons"
+        "91-100": "@UUID[Compendium.dnd5e.equipment24.Item.dmgIronHornOfVal]{Iron} (5 spirits); Proficiency with all Martial weapons",
+        "eWS51SY5F1OCOHOT": {
+          "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgSilverHornOfV]{Argento} (2 spiriti); Nessun requisito"
+        },
+        "vsuTVLSnSFqxIfeV": {
+          "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgBrassHornOfVa]{Ottone} (3 spiriti); Competenza in tutte le armi Semplici"
+        },
+        "IawBPbUJ4QPD80hH": {
+          "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgBronzeHornOfV]{Bronzo} (4 spiriti); Addestramento con tutte le armature Medie"
+        },
+        "znOdbmKsZl4MZ96Q": {
+          "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgIronHornOfVal]{Ferro} (5 spiriti); Competenza in tutte le armi da Guerra"
+        }
       }
     },
     "dmgIronFlaskCont": {
-      "name": "Iron Flask Contents",
+      "name": "Contenuto della Fiasca di Ferro",
       "description": "",
       "results": {
         "1-50": "No creature",
@@ -412,21 +646,72 @@
         "95-95": "@UUID[Compendium.dnd5e.actors24.Actor.mmSuccubus000000]{Succubus}",
         "96-96": "Ultroloth",
         "97-99": "@UUID[Compendium.dnd5e.actors24.Actor.mmVrock000000000]{Vrock}",
-        "100-100": "@UUID[Compendium.dnd5e.actors24.Actor.mmXorn0000000000]{Xorn}"
+        "100-100": "@UUID[Compendium.dnd5e.actors24.Actor.mmXorn0000000000]{Xorn}",
+        "FzxlBkxfevasbrc3": {
+          "description": "Nessuna creatura"
+        },
+        "zpHwjd1YJow38mZB": {
+          "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmBoneDevil00000]{Diavolo d’Ossa}"
+        },
+        "lrHMKxSlGjCLPuOZ": {
+          "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmEfreeti0000000]{Efreet}"
+        },
+        "kuilN1qOGLjst4Wl": {
+          "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmErinyes0000000]{Erinni}"
+        },
+        "obCOgvqVL9KjwcpP": {
+          "description": "Fomoriano"
+        },
+        "xHh95qbfKFKEq01U": {
+          "description": "Cavaliere Githyanki"
+        },
+        "8FK8zuLGc0tDJm4p": {
+          "description": "Zerth Githzerai"
+        },
+        "ZOcXFCF42vOPHsbg": {
+          "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmIncubus0000000]{Incubo}"
+        },
+        "VqMOV26INyDc0A6O": {
+          "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmInvisibleStalk]{Cacciatore Invisibile}"
+        },
+        "yJ7LJnX0RVRAJO63": {
+          "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmNightHag000000]{Megera Notturna}"
+        },
+        "uwaotDWieh3D6R5g": {
+          "description": "Slaad Rosso"
+        },
+        "QORMgdB0pFnRQhBA": {
+          "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmSalamander0000]{Salamandra}"
+        },
+        "ENAbwd5BuTe2MSlN": {
+          "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmSuccubus000000]{Succube}"
+        }
       }
     },
     "dmgManualOfGolem": {
-      "name": "Manual of Golems: Type, Time, and Cost",
+      "name": "Manuale dei Golem: Tipo, Tempo e Costo",
       "description": "",
       "results": {
         "1-5": "<strong>Golem:</strong> Clay Golem<br /><strong>Time:</strong> 30 days<br /><strong>Cost:</strong> 65,000 GP",
         "6-17": "<strong>Golem:</strong> Flesh Golem<br /><strong>Time:</strong> 60 days<br /><strong>Cost:</strong> 50,000 GP",
         "18-18": "<strong>Golem:</strong> Iron Golem<br /><strong>Time:</strong> 120 days<br /><strong>Cost:</strong> 100,000 GP",
-        "19-20": "<strong>Golem:</strong> Stone Golem<br /><strong>Time:</strong> 90 days<br /><strong>Cost:</strong> 80,000 GP"
+        "19-20": "<strong>Golem:</strong> Stone Golem<br /><strong>Time:</strong> 90 days<br /><strong>Cost:</strong> 80,000 GP",
+        "7I6vQPv0T86eyaR4": {
+          "description": "<strong>Golem:</strong> Golem d’Argilla<br /><strong>Tempo:</strong> 30 giorni<br /><strong>Costo:</strong> 65.000 mo"
+        },
+        "OkN7NDendLyIZpeN": {
+          "description": "<strong>Golem:</strong> Golem di Carne<br /><strong>Tempo:</strong> 60 giorni<br /><strong>Costo:</strong> 50.000 mo"
+        },
+        "fDMIU1f5wTvvhGYg": {
+          "description": "<strong>Golem:</strong> Golem di Ferro<br /><strong>Tempo:</strong> 120 giorni<br /><strong>Costo:</strong> 100.000 mo"
+        },
+        "4Jv2P9MWTX6Hk8kO": {
+          "description": "<strong>Golem:</strong> Golem di Pietra<br /><strong>Tempo:</strong> 90 giorni<br /><strong>Costo:</strong> 80.000 mo"
+        }
       }
     },
     "dmgNecklaceOfPra": {
-      "name": "Necklace of Prayer Beads Type",
+      "name": "Collana delle Perle di Preghiera: Tipo",
       "description": "",
       "results": {
         "1-6": "Bead of Blessing: @UUID[Compendium.dnd5e.spells24.Item.phbsplBless00000]{Bless}",
@@ -434,11 +719,29 @@
         "13-16": "Bead of Favor: @UUID[Compendium.dnd5e.spells24.Item.phbsplGreaterRes]{Greater Restoration}",
         "17-18": "Bead of Smiting: @UUID[Compendium.dnd5e.spells24.Item.phbsplShiningSmi]{Shining Smite}",
         "19-19": "Bead of Summons: @UUID[Compendium.dnd5e.spells24.Item.phbsplGuardianof]{Guardian of Faith}",
-        "20-20": "Bead of Wind Walking: @UUID[Compendium.dnd5e.spells24.Item.phbsplWindWalk00]{Wind Walk}"
+        "20-20": "Bead of Wind Walking: @UUID[Compendium.dnd5e.spells24.Item.phbsplWindWalk00]{Wind Walk}",
+        "DGX7VRis7cyeKc3W": {
+          "description": "Perla della Benedizione: @UUID[Compendium.dnd5e.spells24.Item.phbsplBless00000]{Benedizione}"
+        },
+        "rO4l6hUX4STCaLnr": {
+          "description": "Perla della Guarigione: @UUID[Compendium.dnd5e.spells24.Item.phbsplCureWounds]{Cura Ferite} (versione di 2° livello)"
+        },
+        "AYyoSc0yTxndZKvK": {
+          "description": "Perla del Favore: @UUID[Compendium.dnd5e.spells24.Item.phbsplGreaterRes]{Ristorare Superiore}"
+        },
+        "rLL2e4XBcPzZ10so": {
+          "description": "Perla del Castigo: @UUID[Compendium.dnd5e.spells24.Item.phbsplShiningSmi]{Punizione Splendente}"
+        },
+        "EIMC5cl350CzhRLU": {
+          "description": "Perla dell’Evocazione: @UUID[Compendium.dnd5e.spells24.Item.phbsplGuardianof]{Guardiano della Fede}"
+        },
+        "b0h1ljFd14vqLQSO": {
+          "description": "Perla del Camminare nel Vento: @UUID[Compendium.dnd5e.spells24.Item.phbsplWindWalk00]{Camminare nel Vento}"
+        }
       }
     },
     "dmgPotionMiscibi": {
-      "name": "Potion Miscibility",
+      "name": "Miscibilità delle pozioni",
       "description": "",
       "results": {
         "1-1": "Both potions lose their effects, and the mixture creates a magical explosion in a 5-foot-radius Sphere centered on itself. Each creature in that area takes [[/damage 4d10 type=force]] damage.",
@@ -448,11 +751,35 @@
         "26-35": "Both potions work, but with their numerical effects and durations halved. If a potion has no numerical effect and no duration, it instead loses its effect.",
         "36-90": "Both potions work normally.",
         "91-99": "Both potions work, but the numerical effects and duration of one potion are <span>doubled</span>. If neither potion has anything to double in this way, they work normally.",
-        "100-100": "Only one potion works, but its effects are permanent. Choose the simplest effect to make permanent or the one that seems the most fun. For example, a Potion of Healing might increase the drinker’s Hit Point maximum by [[/roll 2d4 + 2]], or a Potion of Invisibility might give the drinker the Invisible condition indefinitely. At your discretion, a Dispel Magic spell or similar magic might end this lasting effect."
+        "100-100": "Only one potion works, but its effects are permanent. Choose the simplest effect to make permanent or the one that seems the most fun. For example, a Potion of Healing might increase the drinker’s Hit Point maximum by [[/roll 2d4 + 2]], or a Potion of Invisibility might give the drinker the Invisible condition indefinitely. At your discretion, a Dispel Magic spell or similar magic might end this lasting effect.",
+        "nzczvt9tOAWk3pcO": {
+          "description": "Entrambe le pozioni perdono i loro effetti e la miscela genera un’esplosione magica in una Sfera dal raggio di 1,5 metri centrata su sé stessa. Ogni creatura in quell’area subisce [[/damage 4d10 type=force]] danni."
+        },
+        "YOg721h1c08NTssm": {
+          "description": "Entrambe le pozioni perdono i loro effetti e la miscela diventa un veleno da ingestione a tua scelta (vedi @UUID[Compendium.dnd5e.content24.JournalEntry.dmgDmsToolbox000.JournalEntryPage.UfAEdm3LbTzvQHC5]{Veleno})."
+        },
+        "fMSHjSMweAnnZYsn": {
+          "description": "Entrambe le pozioni perdono i loro effetti."
+        },
+        "KxvMJW5a8Nr7wWCg": {
+          "description": "Una pozione perde il suo effetto."
+        },
+        "QqB2o1VFtAJmFrCD": {
+          "description": "Entrambe le pozioni funzionano, ma i loro effetti numerici e le loro durate sono dimezzati. Se una pozione non ha effetti numerici né durata, perde invece il suo effetto."
+        },
+        "OuMyVYWmto2IanjY": {
+          "description": "Entrambe le pozioni funzionano normalmente."
+        },
+        "bSAO3Vx0LrbFecwI": {
+          "description": "Entrambe le pozioni funzionano, ma gli effetti numerici e la durata di una pozione sono <span>raddoppiati</span>. Se nessuna delle due pozioni ha nulla da raddoppiare in questo modo, funzionano normalmente."
+        },
+        "TsdsAf1A9DydPzVQ": {
+          "description": "Solo una pozione funziona, ma i suoi effetti sono permanenti. Scegli l’effetto più semplice da rendere permanente o quello che sembra più divertente. Per esempio, una Pozione di guarigione potrebbe aumentare il massimo dei Punti Ferita del bevitore di [[/roll 2d4 + 2]], oppure una Pozione di invisibilità potrebbe conferire al bevitore la condizione Invisibile a tempo indeterminato. A tua discrezione, un incantesimo Dissolvi magie o una magia analoga potrebbe porre fine a questo effetto duraturo."
+        }
       }
     },
     "dmgPotionOfResis": {
-      "name": "Potion of Resistance Type",
+      "name": "Tipo di Pozione di resistenza",
       "description": "",
       "results": {
         "1-1": "Acid",
@@ -464,11 +791,41 @@
         "7-7": "Poison",
         "8-8": "Psychic",
         "9-9": "Radiant",
-        "10-10": "Thunder"
+        "10-10": "Thunder",
+        "jYpzxdXBzoZCjllp": {
+          "description": "Acido"
+        },
+        "3oIOBK8BgRYfKafk": {
+          "description": "Freddo"
+        },
+        "XKHBRiYlsavqLLeO": {
+          "description": "Fuoco"
+        },
+        "RNYLvvsXg3HisLPS": {
+          "description": "Forza"
+        },
+        "yp10YxYVnVXwyUlZ": {
+          "description": "Fulmine"
+        },
+        "TwHkuphOIWzxjrfb": {
+          "description": "Necrotico"
+        },
+        "3Kw9mPUhp1uLXn0d": {
+          "description": "Veleno"
+        },
+        "3lYokZU6Ne0J9HkI": {
+          "description": "Psichico"
+        },
+        "Uyak5Ygg0HNnRFiE": {
+          "description": "Radioso"
+        },
+        "RcsCTzBmpfhAxfuw": {
+          "description": "Tuono"
+        }
       }
     },
     "dmgQuaalsFeather": {
-      "name": "Feather Tokens",
+      "name": "Piume Magiche",
       "description": "",
       "results": {
         "1-20": "@UUID[Compendium.dnd5e.equipment24.Item.dmgAnchorQuaalsF]{Anchor (Uncommon)}",
@@ -476,11 +833,29 @@
         "36-50": "@UUID[Compendium.dnd5e.equipment24.Item.dmgFanQuaalsFeat]{Fan (Uncommon)}",
         "51-65": "@UUID[Compendium.dnd5e.equipment24.Item.dmgSwanBoatQuaal]{Swan boat (Rare)}",
         "66-90": "@UUID[Compendium.dnd5e.equipment24.Item.dmgTreeQuaalsFea]{Tree (Uncommon)}",
-        "91-100": "@UUID[Compendium.dnd5e.equipment24.Item.dmgWhipQuaalsFea]{Whip (Rare)}"
+        "91-100": "@UUID[Compendium.dnd5e.equipment24.Item.dmgWhipQuaalsFea]{Whip (Rare)}",
+        "6ts9sOOmi8asXRRY": {
+          "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgAnchorQuaalsF]{Ancora (Non comune)}"
+        },
+        "woWPcAMvykC0hSse": {
+          "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgBirdQuaalsFea]{Uccello (Raro)}"
+        },
+        "uN2o6j8HCqjDSxin": {
+          "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgFanQuaalsFeat]{Ventaglio (Non comune)}"
+        },
+        "07qegfRyfFxCLRcu": {
+          "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgSwanBoatQuaal]{Barca cigno (Raro)}"
+        },
+        "PfCCS7GgUYI9rf5G": {
+          "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgTreeQuaalsFea]{Albero (Non comune)}"
+        },
+        "PdtTtSFdX9kIcD1O": {
+          "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgWhipQuaalsFea]{Frusta (Raro)}"
+        }
       }
     },
     "dmgRingOfResista": {
-      "name": "Ring of Resistance: Damage Type and Gemstone",
+      "name": "Anello della resistenza: Tipo di danno e gemma",
       "description": "",
       "results": {
         "1-1": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.dBl3gfYXWn7YguDb]{Acid (Pearl)}",
@@ -492,11 +867,41 @@
         "7-7": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.9r8SX6QYbeLa780J]{Poison (Amethyst)}",
         "8-8": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.ls5HwdyGS36zGNsf]{Psychic (Jade)}",
         "9-9": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.zgCVJEc1e9dCj7Ut]{Radiant (Topaz)}",
-        "10-10": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.JA9aLSXZ6W3O0W9l]{Thunder (Spinel)}"
+        "10-10": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.JA9aLSXZ6W3O0W9l]{Thunder (Spinel)}",
+        "n5eFVZKGRo6Rxy4a": {
+          "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.dBl3gfYXWn7YguDb]{Acido (Perla)}"
+        },
+        "xnFb80dWJtRoNx7k": {
+          "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.P5fYc9OEg5GKGgkR]{Fuoco (Granato)}"
+        },
+        "e0N3YSm0uveQ1gWw": {
+          "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.8IIAYzI3gqAJIBYo]{Fuoco (Granato)}"
+        },
+        "97EfeVQ5Nh5wQhtY": {
+          "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.ivnRnslXhD6UZH0L]{Forza (Zaffiro)}"
+        },
+        "J3sfMzhF6UTSGgGq": {
+          "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.96wcenml9tk62g37]{Fulmine (Citrino)}"
+        },
+        "sHcZrNeK31eYvQZC": {
+          "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.9r8SX6QYbeLa780J]{Necrotico (Giaietto)}"
+        },
+        "W4X3OE4buVrrguLW": {
+          "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.9r8SX6QYbeLa780J]{Veleno (Ametista)}"
+        },
+        "XqDcxMZ5OtPAXIJ6": {
+          "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.ls5HwdyGS36zGNsf]{Psichico (Giada)}"
+        },
+        "xw4IIE7xXkMBNDyT": {
+          "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.zgCVJEc1e9dCj7Ut]{Radioso (Topazio)}"
+        },
+        "UWx3HTlcdQYzQnI0": {
+          "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.JA9aLSXZ6W3O0W9l]{Tuono (Spinello)}"
+        }
       }
     },
     "dmgRobeOfUsefulI": {
-      "name": "Robe of Useful Items",
+      "name": "Veste degli oggetti utili",
       "description": "",
       "results": {
         "1-8": "Bag of [[/award 100GP]]",
@@ -511,11 +916,47 @@
         "76-83": "Spell Scroll containing one spell of level 1, 2, or 3 (your choice)",
         "84-90": "2 @UUID[Compendium.dnd5e.actors24.Actor.mmMastiff0000000]{Mastiffs}",
         "91-96": "Window (2 feet by 4 feet, up to 2 feet deep), which you can place on a vertical surface you can reach",
-        "97-100": "@UUID[Compendium.dnd5e.equipment24.Item.phbagRamPortable]"
+        "97-100": "@UUID[Compendium.dnd5e.equipment24.Item.phbagRamPortable]",
+        "OUgwmAmcltOGuJsv": {
+          "description": "Borsa con [[/award 100GP]]"
+        },
+        "rELmjJyELlRSGiTq": {
+          "description": "Forziere d’argento (lungo 0,3 metri, largo e profondo 15 cm) del valore di 500 mo"
+        },
+        "BoW7DYNLCYDUNXBh": {
+          "description": "Porta di ferro (larga fino a 3 metri e alta fino a 3 metri, sbarrata su un lato a tua scelta), che puoi collocare in un’apertura che puoi raggiungere; si adatta all’apertura, fissandosi e incernierandosi da sola"
+        },
+        "OLwbPjkoRICTyupR": {
+          "description": "10 gemme del valore di 100 mo ciascuna"
+        },
+        "5gwQ3GAy1yILxjoG": {
+          "description": "Scala a pioli di legno (lunga 7,2 metri)"
+        },
+        "3WMrqVawmzUN3Mup": {
+          "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmRidingHorse000]{Cavallo da galoppo} con una sella da equitazione"
+        },
+        "af27HCC1qAytgiox": {
+          "description": "Fossa aperta (un Cubo con spigolo di 3 metri), che puoi collocare sul terreno entro 3 metri da te"
+        },
+        "9A6nqy0pMCsnIUhN": {
+          "description": "4 @UUID[Compendium.dnd5e.equipment24.Item.phbagPotionofHea]{Pozioni di guarigione}"
+        },
+        "7hpFhlBHSmTvOXym": {
+          "description": "@UUID[Compendium.dnd5e.actors24.Actor.phbmobRowboat000]{Barca a remi} (lunga 3,6 metri)"
+        },
+        "6cvuu0JdRm1kxS3d": {
+          "description": "Pergamena d’incantesimo contenente un incantesimo di livello 1, 2 o 3 (a tua scelta)"
+        },
+        "gElJkfuYLWEebRy1": {
+          "description": "2 @UUID[Compendium.dnd5e.actors24.Actor.mmMastiff0000000]{Mastini}"
+        },
+        "0faRhBZEgCVjdAWS": {
+          "description": "Finestra (0,6 metri per 1,2 metri, profonda fino a 0,6 metri), che puoi collocare su una superficie verticale che puoi raggiungere"
+        }
       }
     },
     "dmgRustBagOfTric": {
-      "name": "Rust Bag of Tricks",
+      "name": "Sacchetto dei Trucchi Color Ruggine",
       "description": "",
       "results": {
         "1-1": "Rat",
@@ -553,7 +994,7 @@
       }
     },
     "dmgSenAlignment0": {
-      "name": "Alignment",
+      "name": "Allineamento",
       "description": "",
       "results": {
         "1-15": "Lawful Good",
@@ -564,30 +1005,78 @@
         "74-85": "Chaotic Neutral",
         "86-89": "Lawful Evil",
         "90-96": "Neutral Evil",
-        "97-100": "Chaotic Evil"
+        "97-100": "Chaotic Evil",
+        "HaGsk3odLNg4sF8C": {
+          "description": "Legale Buono"
+        },
+        "N2puDdiTsMaS2ZVa": {
+          "description": "Neutrale Buono"
+        },
+        "fO9KQdZ47YlokV5E": {
+          "description": "Caotico Buono"
+        },
+        "kz8hcyPc2uE3K34P": {
+          "description": "Legale Neutrale"
+        },
+        "OzctcEiStYZZ1HMS": {
+          "description": "Neutrale"
+        },
+        "pOEQJL67y863YIed": {
+          "description": "Caotico Neutrale"
+        },
+        "jbBP7ixoJDUANp8i": {
+          "description": "Legale Malvagio"
+        },
+        "v1Pl8lZvAkXB6z6X": {
+          "description": "Neutrale Malvagio"
+        },
+        "vzBNXh4m46S5Rr1X": {
+          "description": "Caotico Malvagio"
+        }
       }
     },
     "dmgSenCommunicat": {
-      "name": "Communication",
+      "name": "Comunicazione",
       "description": "",
       "results": {
         "1-6": "The item communicates by transmitting emotion to the creature carrying or wielding it&lt;.",
         "7-9": "The item speaks one or more languages.",
-        "10-10": "The item speaks one or more languages. In addition, the item can communicate telepathically with any creature that carries or wields it."
+        "10-10": "The item speaks one or more languages. In addition, the item can communicate telepathically with any creature that carries or wields it.",
+        "81Hqjkrnbx1sSwOJ": {
+          "description": "L’oggetto comunica trasmettendo emozioni alla creatura che lo trasporta o lo impugna."
+        },
+        "mO16jIRjET7lrS3e": {
+          "description": "L’oggetto parla uno o più linguaggi."
+        },
+        "CZz643QK97uhNWCX": {
+          "description": "L’oggetto parla uno o più linguaggi. Inoltre, l’oggetto può comunicare telepaticamente con qualsiasi creatura che lo trasporti o lo impugni."
+        }
       }
     },
     "dmgSenSenses0000": {
-      "name": "Senses",
+      "name": "Sensi",
       "description": "",
       "results": {
         "1-1": "Hearing and standard vision out to 30 feet",
         "2-2": "Hearing and standard vision out to 60 feet",
         "3-3": "Hearing and standard vision out to 120 feet",
-        "4-4": "Hearing and Darkvision out to 120 feet"
+        "4-4": "Hearing and Darkvision out to 120 feet",
+        "Ci8p2gyHULtiT1Uw": {
+          "description": "Udito e vista normale fino a 9 metri"
+        },
+        "ZTU8T3tLr5DEtyUi": {
+          "description": "Udito e vista normale fino a 18 metri"
+        },
+        "GEjkKdxm7q5XvDuM": {
+          "description": "Udito e vista normale fino a 36 metri"
+        },
+        "pOJu9D3HQQlGSpoQ": {
+          "description": "Udito e Scurovisione fino a 36 metri"
+        }
       }
     },
     "dmgSenSpecialPur": {
-      "name": "Special Purpose",
+      "name": "Scopo speciale",
       "description": "",
       "results": {
         "1-1": "<strong>Aligned.</strong> The item seeks to defeat or destroy those of a diametrically opposed alignment. Such an item is never Neutral.",
@@ -599,11 +1088,41 @@
         "7-7": "<strong>Lore Seeker.</strong> The item craves knowledge or is determined to solve a mystery, learn a secret, or unravel a cryptic prophecy.",
         "8-8": "<strong>Protector.</strong> The item seeks to defend a particular kind of creature, such as elves or werewolves.",
         "9-9": "<strong>Soulmate Seeker.</strong> The item seeks another sentient magic item, perhaps one that is similar to itself.",
-        "10-10": "<strong>Templar.</strong> The item seeks to defend the servants and interests of a particular deity."
+        "10-10": "<strong>Templar.</strong> The item seeks to defend the servants and interests of a particular deity.",
+        "R02Xt6fkm8XdbWLk": {
+          "description": "<strong>Allineato.</strong> L’oggetto cerca di sconfiggere o distruggere chi possiede un allineamento diametralmente opposto. Un oggetto simile non è mai Neutrale."
+        },
+        "kRr85em4JParVCQy": {
+          "description": "<strong>Anatema.</strong> L’oggetto cerca di contrastare o distruggere creature di un tipo particolare, come Costrutti, Immondi o Non Morti."
+        },
+        "SskIQAsN9L231Aip": {
+          "description": "<strong>Cercatore del Creatore.</strong> L’oggetto cerca il proprio creatore e vuole comprendere perché è stato creato."
+        },
+        "8DsIidU6KrIK8aA3": {
+          "description": "<strong>Cercatore del Destino.</strong> L’oggetto crede che esso e il suo portatore abbiano ruoli fondamentali da svolgere negli eventi futuri."
+        },
+        "XH6KU6wUB5VOaUb6": {
+          "description": "<strong>Distruttore.</strong> L’oggetto brama la distruzione e incita il suo utilizzatore a combattere arbitrariamente."
+        },
+        "7JK4YLaze4s1z8ww": {
+          "description": "<strong>Cercatore di Gloria.</strong> L’oggetto cerca fama come il più grande oggetto magico del mondo conquistando gloria o notorietà per il suo utilizzatore."
+        },
+        "FbFyLC891jvuiPLY": {
+          "description": "<strong>Cercatore di Conoscenza.</strong> L’oggetto brama la conoscenza o è determinato a risolvere un mistero, apprendere un segreto o svelare una profezia criptica."
+        },
+        "QKFHYR8MSe1IBVyW": {
+          "description": "<strong>Protettore.</strong> L’oggetto cerca di difendere un particolare genere di creatura, come elfi o lupi mannari."
+        },
+        "8ymxZZK5xEeJVyR8": {
+          "description": "<strong>Cercatore di Anime Gemelle.</strong> L’oggetto cerca un altro oggetto magico senziente, magari uno simile a sé stesso."
+        },
+        "m3bxgqbRQWUJCSwh": {
+          "description": "<strong>Templare.</strong> L’oggetto cerca di difendere i servitori e gli interessi di una particolare divinità."
+        }
       }
     },
     "dmgSlayingAmmuni": {
-      "name": "Ammunition of Slaying: Creature Type",
+      "name": "Munizione Micidiale: Tipo di Creatura",
       "description": "",
       "results": {
         "1-10": "@UUID[Compendium.dnd5e.equipment24.Item.dmgSlayingAmmuni.ActiveEffect.4GIkMFeZQHZnfjvq]",
@@ -623,16 +1142,25 @@
       }
     },
     "dmgSphereOfAnnih": {
-      "name": "Sphere of Annihilation Interaction Results",
+      "name": "Risultati di interazione della Sfera dell’annientamento",
       "description": "",
       "results": {
         "1-50": "The sphere is destroyed.",
         "51-85": "The sphere moves through the portal or into the extradimensional space.",
-        "86-100": "A spatial rift sends the sphere and each creature and object within 180 feet of the sphere to a random plane of existence."
+        "86-100": "A spatial rift sends the sphere and each creature and object within 180 feet of the sphere to a random plane of existence.",
+        "jcbSwmojW07pbuSR": {
+          "description": "La sfera viene distrutta."
+        },
+        "bjcgoj9e1pNuEgoz": {
+          "description": "La sfera attraversa il portale o entra nello spazio extradimensionale."
+        },
+        "Bzi6el4tj31VYJo6": {
+          "description": "Una fenditura spaziale invia la sfera e ogni creatura e oggetto entro 54 metri dalla sfera su un piano di esistenza casuale."
+        }
       }
     },
     "dmgTanBagOfTrick": {
-      "name": "Tan Bag of Tricks",
+      "name": "Sacchetto dei Trucchi Marrone",
       "description": "",
       "results": {
         "1-1": "Jackal",
@@ -670,8 +1198,8 @@
       }
     },
     "dmgWandOfWonderE": {
-      "name": "Wand of Wonder Effects",
-      "description": "<p>A roll table of effects for the @UUID[Compendium.dnd5e.equipment24.Item.dmgWandOfWonder0]{Wand of Wonder} which implements the effects as activities where possible.</p>",
+      "name": "Effetti della Bacchetta delle meraviglie",
+      "description": "<p>Una tabella casuale di effetti per la @UUID[Compendium.dnd5e.equipment24.Item.dmgWandOfWonder0]{Bacchetta delle meraviglie} che implementa gli effetti come attività ove possibile.</p>",
       "results": {
         "1-20": "You cast a spell originating from the chosen point. Roll 1d10 to determine the spell: on a 1–2, @UUID[Compendium.dnd5e.spells24.Item.phbsplDarkness00]{Darkness}; on a 3–4, @UUID[Compendium.dnd5e.spells24.Item.phbsplFaerieFire]{Faerie Fire}; on a 5–6, @UUID[Compendium.dnd5e.spells24.Item.phbsplFireball00]{Fireball}; on a 7–8, @UUID[Compendium.dnd5e.spells24.Item.phbsplSlow000000]{Slow}; on a 9–10, @UUID[Compendium.dnd5e.spells24.Item.phbsplStinkingCl]{Stinking Cloud}.",
         "21-25": "Nothing happens at the chosen point of origin. Instead, you have the &amp;Reference[Stunned] condition until the start of your next turn, believing something awesome just happened.",
@@ -690,315 +1218,65 @@
         "83-87": "Nothing happens at the chosen point of origin. Instead, you cast @UUID[Compendium.dnd5e.spells24.Item.phbsplInvisibili]{Invisibility} on yourself.",
         "88-92": "Nothing happens at the chosen point of origin. Instead, a stream of [[/r 1d4*10 #Gems]] gems, each worth 1 GP, shoots from the wand’s tip in a Line 30 feet long and 5 feet wide toward the chosen point of origin. Each gem deals [[/damage 1 type=bludgeoning]] damage, and the total damage of the gems is divided equally among all creatures in the Line.",
         "93-97": "You cast @UUID[Compendium.dnd5e.spells24.Item.phbsplPolymorph0]{Polymorph}, targeting the creature closest to the chosen point of origin. Roll [[/r 1d4]] to determine the target’s new form. On a 1, the new form is a Black Bear; on a 2, the new form is a Giant Wasp; on a 3–4, the new form is a Frog.",
-        "98-100": "The creature closest to the chosen point of origin makes a [[/save con 15]] saving throw. On a failed save, the creature has the &amp;Reference[Restrained] condition and begins to turn to stone. While Restrained in this way, the creature repeats the save at the end of its next turn. On a successful save, the effect ends. On a failed save, the creature has the &amp;Reference[Petrified] condition instead of the Restrained condition. The petrification lasts until the creature is freed by the @UUID[Compendium.dnd5e.spells24.Item.phbsplGreaterRes]{Greater Restoration} spell or similar magic."
-      }
-    },
-    "mmAnimatedObject": {
-      "name": "Animated Object Catalysts",
-      "description": "<p>The Object Was Animated By …</p>",
-      "results": {
-        "1-1": "A Celestial or Fiend using the object to protect or torment a mortal.",
-        "2-2": "A combination of magic and technology, such as alchemy or alien science.",
-        "3-3": "The essence of someone transformed by a supernatural trickster.",
-        "4-4": "Fey as part of their games or wiles.",
-        "5-5": "A magic-user in need of a guardian or servant.",
-        "6-6": "Happenstance, with the item gaining a semblance of life after a hundred years of use.",
-        "7-7": "The song of a magical instrument.",
-        "8-8": "A spirit possessing the object.",
-        "9-9": "Wild magic, a spell that went awry, or a chaotic Artifact.",
-        "10-10": "The will of a powerful psychic being."
-      }
-    },
-    "mmBanditMotivati": {
-      "name": "Bandit Motivations",
-      "description": "<p>The Bandit …</p>",
-      "results": {
-        "1-1": "Fights only oppressors.",
-        "2-2": "Is an ex-soldier who was discarded by their nation and now takes what they were promised.",
-        "3-3": "Is in a gang that views nonmembers as foes.",
-        "4-4": "Hesitantly serves a villainous leader.",
-        "5-5": "Secretly works for a government or a regional ruler to sow chaos.",
-        "6-6": "Takes what they need to survive."
-      }
-    },
-    "mmCultSymbols000": {
-      "name": "Cult Symbols",
-      "description": "",
-      "results": {
-        "1-1": "<strong>The symbol is</strong> an alchemical sign",
-        "2-2": "<strong>The symbol is</strong> an animal",
-        "3-3": "<strong>The symbol is</strong> a celestial body",
-        "4-4": "<strong>The symbol is</strong> a deity’s icon",
-        "5-5": "<strong>The symbol is</strong> an element",
-        "6-6": "<strong>The symbol is</strong> an eye",
-        "7-7": "<strong>The symbol is</strong> a geometric shape",
-        "8-8": "<strong>The symbol is</strong> a letter or number",
-        "9-9": "<strong>The symbol is</strong> part of a monster",
-        "10-10": "<strong>The symbol is</strong> a skull"
-      }
-    },
-    "mmCultSymbolsDep": {
-      "name": "Cult Symbols - Depictions",
-      "description": "",
-      "results": {
-        "1-1": "<strong>Depicted as</strong> A calendar or map",
-        "2-2": "<strong>Depicted as</strong> A crest or as heraldry",
-        "3-3": "<strong>Depicted as</strong> An elaborate diagram",
-        "4-4": "<strong>Depicted as</strong> A metaphorical image",
-        "5-5": "<strong>Depicted as</strong> A mystical being",
-        "6-6": "<strong>Depicted as</strong> Part of an equation",
-        "7-7": "<strong>Depicted as</strong> A repeating pattern",
-        "8-8": "<strong>Depicted as</strong> A series of scratches",
-        "9-9": "<strong>Depicted as</strong> A simple pictogram",
-        "10-10": "<strong>Depicted as</strong> A weapon or tool"
-      }
-    },
-    "mmCultistAgendas": {
-      "name": "Cultist Agendas",
-      "description": "<p>The Cultist Strives To …</p>",
-      "results": {
-        "1-1": "Bring about the end of a dominant order, an age, or the world.",
-        "2-2": "Expand their faith though mind control or supernatural coercion.",
-        "3-3": "Burn away the comfortable lies of reality, revealing forgotten or terrible truths.",
-        "4-4": "Make global changes, like sinking the land or awakening volcanoes.",
-        "5-5": "Remake life on a mass scale, altering other creatures’ bodies or spiritual beings.",
-        "6-6": "Summon their deity or its herald, weapon, or realm into their world."
-      }
-    },
-    "mmDoppelgangerDe": {
-      "name": "Doppelganger Deceptions",
-      "description": "<p>The Doppelganger Schemes To …</p>",
-      "results": {
-        "1-1": "Cause chaos within the temple of a deity that cursed it to live without a true form.",
-        "2-2": "Conceal evidence of a vast conspiracy.",
-        "3-3": "Control a community through fear by posing as a legendary bogeyman.",
-        "4-4": "Replace a noble to enjoy a decadent lifestyle.",
-        "5-5": "Spy on wizards to learn how to complete its own botched magical creation.",
-        "6-6": "Take an influential position, acting as a sleeper agent for a doppelganger invasion."
-      }
-    },
-    "mmFireElementalC": {
-      "name": "Fire Elemental Compositions",
-      "description": "<p>The Fire Elemental’s Body Features …</p>",
-      "results": {
-        "1-1": "Colorful, superheated gases.",
-        "2-2": "A column of diabolical or divine flame.",
-        "3-3": "Crackling shapes that look like animals, fiends, skeletons, sprites, or other beings.",
-        "4-4": "Flames that are predominantly white, blue, or a more unusual color.",
-        "5-5": "The form of a calm or tormented humanoid.",
-        "6-6": "Smoke that forms eerie shapes or symbols.",
-        "7-7": "Soot that smells like cedar, cloves, incense, or burning meat.",
-        "8-8": "Swirls of cinders and burning debris."
-      }
-    },
-    "mmGelatinousCube": {
-      "name": "Gelatinous Cube Debris",
-      "description": "<p>Floating in the Gelatinous Cube Is A …</p>",
-      "results": {
-        "1-1": "Chest or recently trapped mimic.",
-        "2-2": "Collection of bubbles or rocks resembling eyes.",
-        "3-3": "Key to a nearby door or coffer.",
-        "4-4": "Remarkable weapon in need of repair.",
-        "5-5": "Skeleton belonging to a famous adventurer.",
-        "6-6": "Tablet bearing a mysterious message."
-      }
-    },
-    "mmIncubusNightma": {
-      "name": "Incubus Nightmares",
-      "description": "<p>The Incubus’s Victim Has Dreams Of …</p>",
-      "results": {
-        "1-1": "An angry family member or authority figure.",
-        "2-2": "Being chased through the wilderness.",
-        "3-3": "Being devoured by animals or monsters.",
-        "4-4": "Falling, drowning, or suffocating.",
-        "5-5": "A ruinous public embarrassment.",
-        "6-6": "A shadowy intruder or monstrous silhouette.",
-        "7-7": "A traumatic past event.",
-        "8-8": "A visitor with an eerie or enigmatic message."
-      }
-    },
-    "mmMageRoles00000": {
-      "name": "Mage Roles",
-      "description": "<p>The Mage Is …</p>",
-      "results": {
-        "1-1": "An astronomer who draws magic from stars.",
-        "2-2": "An author who writes about the occult.",
-        "3-3": "A magical engineer who creates wonders.",
-        "4-4": "An oracle who interprets omens.",
-        "5-5": "A prodigy with a remarkable magical heritage.",
-        "6-6": "A psion whose powers manifest as spells.",
-        "7-7": "A scholar investigating ancient lore.",
-        "8-8": "A soothsayer who advises rulers.",
-        "9-9": "A war mage who aids soldiers in battle.",
-        "10-10": "A witch who shares secret wisdom."
-      }
-    },
-    "mmMinotaurMazes0": {
-      "name": "Minotaur Mazes",
-      "description": "<p>The Minotaur of Baphomet Lurks In …</p>",
-      "results": {
-        "1-1": "A multilevel mine or sewer.",
-        "2-2": "Multiple mazes connected by magic portals.",
-        "3-3": "A poisonous swamp with labyrinthine paths.",
-        "4-4": "The ruins of a buried palace or temple."
-      }
-    },
-    "mmOwlbearDenFeat": {
-      "name": "Owlbear Den Features",
-      "description": "<p>An Owlbear Den Contains …</p>",
-      "results": {
-        "1-1": "Evidence of previous occupants, like bandits, wolves, or dragons.",
-        "2-2": "Heaps of regurgitated pellets studded with coins or other treasure.",
-        "3-3": "A nest with 1d6 owlbear eggs.",
-        "4-4": "Passages through the earth or hollow trees."
-      }
-    },
-    "mmPseudodragonTr": {
-      "name": "Pseudodragon Treats",
-      "description": "<p>The Pseudodragon Wants …</p>",
-      "results": {
-        "1-1": "Flamboyant accessories it can wear.",
-        "2-2": "Mementos from a lost friend or master.",
-        "3-3": "Outlandish delicacies—like axe beak-egg omelets or mammoth-milk cheese.",
-        "4-4": "The possessions of a sibling, rival, or master.",
-        "5-5": "Shiny gifts, from gems to abalone shells.",
-        "6-6": "Soft bedding and stuffed toys.",
-        "7-7": "A specific cook’s signature dessert.",
-        "8-8": "Time-consuming beauty treatments.",
-        "9-9": "To hear a bedtime story or favorite song.",
-        "10-10": "Trophies and important-sounding titles."
-      }
-    },
-    "mmShadowShapes00": {
-      "name": "Shadow Shapes",
-      "description": "<p>The Shadow Appears As …</p>",
-      "results": {
-        "1-1": "A distorted stalker that lurks in the woods.",
-        "2-2": "A fiend that dwells near a wicked ritual site.",
-        "3-3": "Grasping hands that haunt a miser’s home.",
-        "4-4": "A grim storybook character that follows those who speak its name.",
-        "5-5": "Its target, acting in eerie pantomime.",
-        "6-6": "An ominous priest that haunts a defiled site."
-      }
-    },
-    "mmSkeletonPantom": {
-      "name": "Skeleton Pantomimes",
-      "description": "<p>Left to Its Own Devices, the Skeleton …</p>",
-      "results": {
-        "1-1": "Delivers meal salvers or ages-old correspondence to the crypt of its dead master.",
-        "2-2": "Endlessly trains in battle with other skeletons, despite being hacked to animate splinters.",
-        "3-3": "Mimics ways it entertained itself in life, such as acting, dancing, or reading.",
-        "4-4": "Performs a familiar task, such as cleaning, cooking, mining, or praying.",
-        "5-5": "Repeats its final moments of life.",
-        "6-6": "Stands guard at the post it protected in life."
-      }
-    },
-    "mmStirgeRoosts00": {
-      "name": "Stirge Roosts",
-      "description": "<p>Between Hunts, the Stirge Lurks In …</p>",
-      "results": {
-        "1-1": "The attic or furniture of a ruined building.",
-        "2-2": "A cave or narrow crevice.",
-        "3-3": "A hollow tree or thicket.",
-        "4-4": "The remains of a gigantic, dead creature."
-      }
-    },
-    "mmStoneGolemOrde": {
-      "name": "Stone Golem Orders",
-      "description": "<p>The Stone Golem Follows Orders To …</p>",
-      "results": {
-        "1-1": "Allow only those wearing ritual garb to pass.",
-        "2-2": "Cast Slow on and aid in apprehending anyone who touches a city’s prized relic.",
-        "3-3": "Destroy a dam or bridge at the command of one bearing a ruler’s medallion of office.",
-        "4-4": "Obey whoever places a missing crest in its chest, then deactivate for a year.",
-        "5-5": "Reveal a hidden passage to those who recite a leader’s final words.",
-        "6-6": "Watch for and do battle with the type of monster that slew the hero it resembles."
-      }
-    },
-    "mmSuccubusTempta": {
-      "name": "Succubus Temptations",
-      "description": "<p>The Succubus Manipulates Its Target By …</p>",
-      "results": {
-        "1-1": "Adopting the form of a lost loved one.",
-        "2-2": "Charming someone close to its target.",
-        "3-3": "Isolating them from their loved ones.",
-        "4-4": "Manipulating events to bring surprise fortune.",
-        "5-5": "Posing as a flattering underling.",
-        "6-6": "Taking the form of one in need of protection."
-      }
-    },
-    "mmVampireResting": {
-      "name": "Vampire Resting Places",
-      "description": "<p>The Vampire’s Resting Place Is …</p>",
-      "results": {
-        "1-1": "Among the roots of a dead tree.",
-        "2-2": "At the bottom of a stagnant pool.",
-        "3-3": "A coffin filled with grave dirt.",
-        "4-4": "A large pot full of blood or vinegar.",
-        "5-5": "A space accessible only by shape-shifting.",
-        "6-6": "Within a statue or suit of armor."
-      }
-    },
-    "mmWarriorRoles00": {
-      "name": "Warrior Roles",
-      "description": "<p>The Warrior Is …</p>",
-      "results": {
-        "1-1": "A bodyguard who protects a noble.",
-        "2-2": "A cavalry officer with an unusual steed.",
-        "3-3": "A crusader who fights for a divine cause.",
-        "4-4": "A duelist who claims to be unbeatable.",
-        "5-5": "A gate guard who asks nonsensical questions.",
-        "6-6": "A grizzled veteran who trains new recruits.",
-        "7-7": "A hunter skilled at slaying specific monsters.",
-        "8-8": "A retired general who is weary of battle.",
-        "9-9": "A volunteer with a homemade weapon.",
-        "10-10": "A young mercenary trying to prove their skill."
-      }
-    },
-    "mmWraithManifest": {
-      "name": "Wraith Manifestations",
-      "description": "<p>The Wraith Embodies …</p>",
-      "results": {
-        "1-1": "The blasphemous magic of a cursed location.",
-        "2-2": "The exorcised evil of a redeemed villain.",
-        "3-3": "A legendary villain who returns once a century.",
-        "4-4": "Locals’ fear of a superstition or legend.",
-        "5-5": "The memory of a tragedy.",
-        "6-6": "A profane idea or foul piece of lore.",
-        "7-7": "The torment of one or more suffering souls.",
-        "8-8": "The viciousness of a profane Artifact.",
-        "9-9": "The vile dreams of a slumbering god.",
-        "10-10": "The voracity of a life-hungry realm, such as the Shadowfell or Negative Plane."
-      }
-    },
-    "phbElvenLineage0": {
-      "name": "Elven Lineage",
-      "description": "<p>You are part of a lineage that grants you supernatural abilities.</p>",
-      "results": {
-        "1-1": "Elf, Drow",
-        "2-2": "Elf, High",
-        "3-3": "Elf, Wood"
-      }
-    },
-    "phbFiendishLegac": {
-      "name": "Fiendish Legacy",
-      "description": "<p>You are the recipient of a legacy that grants you supernatural abilities.</p>",
-      "results": {
-        "1-1": "Tiefling, Abyssal",
-        "2-2": "Tiefling, Chthonic",
-        "3-3": "Tiefling, Infernal"
-      }
-    },
-    "phbGnomishLineag": {
-      "name": "Gnomish Lineage",
-      "description": "<p>You are part of a lineage that grants you supernatural abilities.</p>",
-      "results": {
-        "1-1": "Gnome, Forest",
-        "2-2": "Gnome, Rock"
+        "98-100": "The creature closest to the chosen point of origin makes a [[/save con 15]] saving throw. On a failed save, the creature has the &amp;Reference[Restrained] condition and begins to turn to stone. While Restrained in this way, the creature repeats the save at the end of its next turn. On a successful save, the effect ends. On a failed save, the creature has the &amp;Reference[Petrified] condition instead of the Restrained condition. The petrification lasts until the creature is freed by the @UUID[Compendium.dnd5e.spells24.Item.phbsplGreaterRes]{Greater Restoration} spell or similar magic.",
+        "2I7bZrYZgzKuOSf6": {
+          "description": "Lanci un incantesimo che ha origine dal punto scelto. Tira 1d10 per determinare l’incantesimo: con 1–2, @UUID[Compendium.dnd5e.spells24.Item.phbsplDarkness00]{Oscurità}; con 3–4, @UUID[Compendium.dnd5e.spells24.Item.phbsplFaerieFire]{Luminescenza}; con 5–6, @UUID[Compendium.dnd5e.spells24.Item.phbsplFireball00]{Palla di fuoco}; con 7–8, @UUID[Compendium.dnd5e.spells24.Item.phbsplSlow000000]{Lentezza}; con 9–10, @UUID[Compendium.dnd5e.spells24.Item.phbsplStinkingCl]{Nube maleodorante}."
+        },
+        "MgohXc5L0ALOJ9J1": {
+          "description": "Non accade nulla nel punto di origine scelto. Invece, sei nella condizione &amp;Reference[Stunned] fino all’inizio del tuo turno successivo, convinto che sia appena successo qualcosa di straordinario."
+        },
+        "NdZZ0RbaqUnMmpsZ": {
+          "description": "Lanci @UUID[Compendium.dnd5e.spells24.Item.phbsplGustofWind]{Folata di vento}. La Linea creata dall’incantesimo si estende da te fino al punto di origine scelto."
+        },
+        "AOZqEKwIPSsmYlWH": {
+          "description": "Non accade nulla nel punto di origine scelto. Invece, subisci [[/damage 1d6 type=psychic]] danni."
+        },
+        "By7IyRJgT1XLmT7p": {
+          "description": "Una pioggia intensa cade per 1 minuto in un Cilindro alto 36 metri e dal raggio di 18 metri, centrato sul punto di origine scelto. Durante quel periodo, l’area di effetto è &amp;Reference[Lightly Obscured]."
+        },
+        "VTPznWLFXBljIIpo": {
+          "description": "Una nube di 600 farfalle di dimensioni eccessive riempie un Cilindro alto 18 metri e dal raggio di 9 metri, centrato sul punto di origine scelto. Le farfalle rimangono per 10 minuti, durante i quali l’area di effetto è &amp;Reference[Heavily Obscured]."
+        },
+        "tJmickpM5EOCde6g": {
+          "description": "Lanci @UUID[Compendium.dnd5e.spells24.Item.phbsplLightningB]{Fulmine}. La Linea creata dall’incantesimo si estende da te fino al punto di origine scelto."
+        },
+        "mHnstASeHRgEcEam": {
+          "description": "La creatura più vicina al punto di origine scelto viene ingrandita come se avessi lanciato @UUID[Compendium.dnd5e.spells24.Item.phbsplEnlargeRed]{Ingrandire/ridurre} su di essa. Se il bersaglio non sei tu e non può essere influenzato da quell’incantesimo, diventi invece tu il bersaglio."
+        },
+        "8G9Ky0WzPb8UnJQF": {
+          "description": "Una creatura formata magicamente appare in uno spazio non occupato il più vicino possibile al punto di origine scelto. La creatura non è sotto il tuo controllo, agisce come farebbe normalmente e scompare dopo 1 ora o quando scende a 0 Punti Ferita. Tira [[/r 1d4]] per determinare quale creatura appare. Con 1 appare un Rinoceronte; con 2 appare un Elefante; con 3–4 appare un Ratto."
+        },
+        "oHSWbZhRqZmbGK8c": {
+          "description": "L’erba ricopre un cerchio di terreno dal raggio di 18 metri, con il centro di tale cerchio il più vicino possibile al punto di origine scelto. L’erba già presente cresce fino a dieci volte le sue dimensioni normali e rimane rigogliosa per 1 minuto."
+        },
+        "SEbtgSxovGRCQ4Dq": {
+          "description": "Un oggetto a scelta del DM scompare nel Piano Etereo. L’oggetto non deve essere indossato né trasportato, deve trovarsi entro 36 metri dal punto di origine scelto e non deve superare i 3 metri in nessuna dimensione. Se non ci sono oggetti di questo tipo a portata, non accade nulla."
+        },
+        "caPlRb51hUbh7kir": {
+          "description": "Non accade nulla nel punto di origine scelto. Invece, ti rimpicciolisci come se avessi lanciato @UUID[Compendium.dnd5e.spells24.Item.phbsplEnlargeRed]{Ingrandire/ridurre} su te stesso e rimani in quello stato per 1 minuto."
+        },
+        "Fhw5JKvvrZgJOOz7": {
+          "description": "Delle foglie spuntano dalla creatura più vicina al punto di origine scelto. A meno che non vengano staccate, le foglie diventano marroni e cadono dopo 24 ore."
+        },
+        "ydNv7BubjEfpgVDa": {
+          "description": "Non accade nulla nel punto di origine scelto. Invece, un’esplosione di luce colorata e scintillante si estende da te in un’Emanazione di 9 metri. Ogni creatura nell’area deve superare un tiro salvezza [[/save con 15]] o subire la condizione &amp;Reference[Blinded] per 1 minuto. Una creatura ripete il tiro salvezza alla fine di ogni suo turno, terminando l’effetto su di sé in caso di successo."
+        },
+        "AnmrUluiTuPEDidg": {
+          "description": "Non accade nulla nel punto di origine scelto. Invece, lanci @UUID[Compendium.dnd5e.spells24.Item.phbsplInvisibili]{Invisibilità} su te stesso."
+        },
+        "A5UAwk4VoCaxFJ5F": {
+          "description": "Non accade nulla nel punto di origine scelto. Invece, un getto di [[/r 1d4*10 #Gems]] gemme, ciascuna del valore di 1 mo, scaturisce dalla punta della bacchetta in una Linea lunga 9 metri e larga 1,5 metri verso il punto di origine scelto. Ogni gemma infligge [[/damage 1 type=bludgeoning]] danni, e i danni totali delle gemme sono divisi equamente tra tutte le creature nella Linea."
+        },
+        "0oGFkNQHSlt9HzJY": {
+          "description": "Lanci @UUID[Compendium.dnd5e.spells24.Item.phbsplPolymorph0]{Metamorfosi}, bersagliando la creatura più vicina al punto di origine scelto. Tira [[/r 1d4]] per determinare la nuova forma del bersaglio. Con 1 la nuova forma è un Orso nero; con 2 la nuova forma è una Vespa gigante; con 3–4 la nuova forma è una Rana."
+        },
+        "4cFS9yfJW2gakbcA": {
+          "description": "La creatura più vicina al punto di origine scelto effettua un tiro salvezza [[/save con 15]]. In caso di fallimento, la creatura ha la condizione &amp;Reference[Restrained] e inizia a trasformarsi in pietra. Mentre è Trattenuta in questo modo, la creatura ripete il tiro salvezza alla fine del suo turno successivo. In caso di successo, l’effetto termina. In caso di fallimento, la creatura ha la condizione &amp;Reference[Petrified] invece della condizione Trattenuto. La pietrificazione dura finché la creatura non viene liberata dall’incantesimo @UUID[Compendium.dnd5e.spells24.Item.phbsplGreaterRes]{Ristorare superiore} o da una magia analoga."
+        }
       }
     },
     "phbPrismaticLaye": {
-      "name": "Prismatic Layers",
+      "name": "Strati prismatici",
       "description": "",
       "results": {
         "1-1": "<p><em>Failed Save:</em> [[/damage 12d6 fire]] damage.</p><p><em>Successful Save:</em> Half as much damage.</p><p><em>Additional Effects</em>: Nonmagical ranged attacks can’t pass through this layer, which is destroyed if it takes at least 25 Cold damage.</p>",
@@ -1009,21 +1287,37 @@
         "6-6": "<p><em>Failed Save:</em> The target has the &amp;Reference[Restrained] condition and makes a [[/save con]] saving throw at the end of each of its turns. If it successfully saves three times, the condition ends. If it fails three times, it has the &amp;Reference[Petrified] condition until it is freed by an effect like the <em>Greater Restoration</em> spell. The successes and failures needn’t be consecutive; keep track of both until the target collects three of a kind.</p><p><em>Additional Effects:</em> Spells can’t be cast through this layer, which is destroyed by Bright Light shed by the <em>Daylight</em> spell.</p>",
         "7-7": "<p><em>Failed Save:</em> The target has the &amp;Reference[Blinded] condition and makes a [[/save wis]] saving throw at the start of your next turn. On a successful save, the condition ends. On a failed save, the condition ends, and the creature teleports to another plane of existence (DM’s choice).</p><p><em>Additional Effects:</em> This layer is destroyed by <em>Dispel Magic</em>.</p>",
         "jAjDgUISYpf5GnE5": {
-          "name": "Arancione"
+          "name": "Arancione",
+          "description": "<p><em>Tiro Salvezza Fallito:</em> [[/damage 12d6 acid]] danni.</p><p><em>Tiro Salvezza Riuscito:</em> La metà di questi danni.</p><p><em>Effetti Aggiuntivi:</em> Gli attacchi a distanza magici non possono attraversare questo strato, che viene distrutto da un forte vento (come quello creato da <em>Folata di vento</em>).</p>"
         },
         "6ofDupJRAkCwQL5d": {
-          "name": "Giallo"
+          "name": "Giallo",
+          "description": "<p><em>Tiro Salvezza Fallito:</em> [[/damage 12d6 lightning]] danni.</p><p><em>Tiro Salvezza Riuscito:</em> La metà di questi danni.</p><p><em>Effetti Aggiuntivi:</em> Lo strato viene distrutto se subisce almeno 60 danni da forza.</p>"
         },
         "b1ryx7FwWLGwgQiQ": {
-          "name": "Indaco"
+          "name": "Indaco",
+          "description": "<p><em>Tiro Salvezza Fallito:</em> Il bersaglio ha la condizione &amp;Reference[Restrained] ed effettua un tiro salvezza [[/save con]] alla fine di ogni suo turno. Se lo supera tre volte, la condizione termina. Se lo fallisce tre volte, ha la condizione &amp;Reference[Petrified] finché non viene liberato da un effetto come l’incantesimo <em>Ristorare superiore</em>. I successi e i fallimenti non devono essere consecutivi; tieni traccia di entrambi finché il bersaglio non ne accumula tre dello stesso tipo.</p><p><em>Effetti Aggiuntivi:</em> Non è possibile lanciare incantesimi attraverso questo strato, che viene distrutto dalla Luce Intensa emessa dall’incantesimo <em>Luce diurna</em>.</p>"
         },
         "cbfHzGC7oLI48i1F": {
-          "name": "Violetto"
+          "name": "Violetto",
+          "description": "<p><em>Tiro Salvezza Fallito:</em> Il bersaglio ha la condizione &amp;Reference[Blinded] ed effettua un tiro salvezza [[/save wis]] all’inizio del tuo turno successivo. In caso di successo, la condizione termina. In caso di fallimento, la condizione termina e la creatura si teletrasporta su un altro piano di esistenza (a scelta del DM).</p><p><em>Effetti Aggiuntivi:</em> Questo strato viene distrutto da <em>Dissolvi magie</em>.</p>"
+        },
+        "t0CrtbVhYtW3a7Lt": {
+          "description": "<p><em>Tiro Salvezza Fallito:</em> [[/damage 12d6 fire]] danni.</p><p><em>Tiro Salvezza Riuscito:</em> La metà di questi danni.</p><p><em>Effetti Aggiuntivi</em>: Gli attacchi a distanza non magici non possono attraversare questo strato, che viene distrutto se subisce almeno 25 danni da Freddo.</p>",
+          "name": "Rosso"
+        },
+        "uA69bAczU0ATdEt4": {
+          "description": "<p><em>Tiro Salvezza Fallito:</em> [[/damage 12d6 poison]] danni.</p><p><em>Tiro Salvezza Riuscito:</em> La metà di questi danni.</p><p><em>Effetti Aggiuntivi:</em> Un incantesimo <em>Passapareti</em>, o un altro incantesimo di livello pari o superiore in grado di aprire un portale su una superficie solida, distrugge questo strato.</p>",
+          "name": "Verde"
+        },
+        "0UVk1kE4Nz7qMSlj": {
+          "description": "<p><em>Tiro Salvezza Fallito:</em> [[/damage 12d6 cold]] danni.</p><p><em>Tiro Salvezza Riuscito:</em> La metà di questi danni.</p><p><em>Effetti Aggiuntivi:</em> Lo strato viene distrutto se subisce almeno 25 danni da Fuoco.</p>",
+          "name": "Blu"
         }
       }
     },
     "phbPrismaticRays": {
-      "name": "Prismatic Rays",
+      "name": "Raggi prismatici",
       "description": "",
       "results": {
         "1-1": "<p><em>Failed Save:</em> [[/damage 12d6 fire]] damage.</p><p><em>Successful Save:</em> Half as much damage.</p>",
@@ -1035,28 +1329,57 @@
         "7-7": "<p><em>Failed Save:</em> The target has the &amp;Reference[Blinded] condition and makes a [[/save wis]] saving throw at the start of your next turn. On a successful save, the condition ends. On a failed save, the condition ends, and the creature teleports to another plane of existence (DM’s choice).</p>",
         "8-8": "<p>The target is struck by two rays. Roll twice, rerolling any 8.</p>",
         "WtYqe4zm1DJyXmI5": {
-          "name": "Arancione"
+          "name": "Arancione",
+          "description": "<p><em>Tiro Salvezza Fallito:</em> [[/damage 12d6]] danni da acido.</p><p><em>Tiro Salvezza Riuscito:</em> La metà di questi danni.</p>"
         },
         "DYdvoPQwjzkQAmOz": {
-          "name": "Giallo"
+          "name": "Giallo",
+          "description": "<p><em>Tiro Salvezza Fallito:</em> [[/damage 12d6 lightning]] danni.</p><p><em>Tiro Salvezza Riuscito:</em> La metà di questi danni.</p>"
         },
         "9roEeqKHIauLWYsP": {
-          "name": "Indaco"
+          "name": "Indaco",
+          "description": "<p><em>Tiro Salvezza Fallito:</em> Il bersaglio ha la condizione &amp;Reference[Restrained] ed effettua un tiro salvezza [[/save con]] alla fine di ogni suo turno. Se lo supera tre volte, la condizione termina. Se lo fallisce tre volte, ha la condizione &amp;Reference[Petrified] finché non viene liberato da un effetto come l’incantesimo <em>Ristorare superiore</em>. I successi e i fallimenti non devono essere consecutivi; tieni traccia di entrambi finché il bersaglio non ne accumula tre dello stesso tipo.</p>"
         },
         "YRy23VFeS34ZU0kN": {
-          "name": "Violetto"
+          "name": "Violetto",
+          "description": "<p><em>Tiro Salvezza Fallito:</em> Il bersaglio ha la condizione &amp;Reference[Blinded] ed effettua un tiro salvezza [[/save wis]] all’inizio del tuo turno successivo. In caso di successo, la condizione termina. In caso di fallimento, la condizione termina e la creatura si teletrasporta su un altro piano di esistenza (a scelta del DM).</p>"
+        },
+        "Yh9bG6idhWWwUmdS": {
+          "description": "<p><em>Tiro Salvezza Fallito:</em> [[/damage 12d6 fire]] danni.</p><p><em>Tiro Salvezza Riuscito:</em> La metà di questi danni.</p>",
+          "name": "Rosso"
+        },
+        "VJ0WNUsuWtNqlr7M": {
+          "description": "<p><em>Tiro Salvezza Fallito:</em> [[/damage 12d6 poison]] danni.</p><p><em>Tiro Salvezza Riuscito:</em> La metà di questi danni.</p>",
+          "name": "Verde"
+        },
+        "xZgEE34Oi8lV3z8S": {
+          "description": "<p><em>Tiro Salvezza Fallito:</em> [[/damage 12d6 cold]] danni.</p><p><em>Tiro Salvezza Riuscito:</em> La metà di questi danni.</p>",
+          "name": "Blu"
+        },
+        "w7WNMlR1c0Bmsj1l": {
+          "description": "<p>Il bersaglio viene colpito da due raggi. Tira due volte, ritirando ogni 8.</p>",
+          "name": "Speciale"
         }
       }
     },
     "phbStandardLangu": {
-      "name": "Standard Languages",
+      "name": "Linguaggi Standard",
       "description": "",
       "results": {
-        "1-1": "Sub-Languages Table"
+        "1-1": "Sub-Languages Table",
+        "rViHFEn5WjhRbElK": {
+          "description": "<strong>Linguaggio:</strong> Comune. <strong>Origine:</strong> Sigil."
+        },
+        "pzL0RD1tg43fqDTo": {
+          "name": "Tabella dei Sottolinguaggi"
+        },
+        "JpUuNwaf83gmUwV4": {
+          "name": "Tabella dei Sottolinguaggi"
+        }
       }
     },
     "phbStartingTrink": {
-      "name": "Trinkets",
+      "name": "Cianfrusaglie",
       "description": "",
       "results": {
         "1-1": "A mummified goblin hand",
@@ -1158,11 +1481,311 @@
         "97-97": "A tiny mechanical crab or spider that moves about when it’s not being observed",
         "98-98": "A glass jar containing lard with a label that reads, “Griffon Grease”",
         "99-99": "A wooden box with a ceramic bottom that holds a living worm with a head on each end of its body",
-        "100-100": "A metal urn containing the ashes of a hero"
+        "100-100": "A metal urn containing the ashes of a hero",
+        "1UB86NcSDUIBykNm": {
+          "description": "Una mano di goblin mummificata"
+        },
+        "M1IWLp8ChJcJvuO6": {
+          "description": "Un cristallo che brilla debolmente al chiaro di luna"
+        },
+        "XRqEMbHsMsA7J9VH": {
+          "description": "Una moneta d’oro coniata in una terra sconosciuta"
+        },
+        "VlXxfsGYaBWe8lmv": {
+          "description": "Un diario scritto in un linguaggio che non conosci"
+        },
+        "w5us6YeOVVr5CTzu": {
+          "description": "Un anello d’ottone che non si ossida mai"
+        },
+        "zawsPbsknbRsAruh": {
+          "description": "Un vecchio pezzo degli scacchi fatto di vetro"
+        },
+        "0Z5jMrvmiZ8HK8xd": {
+          "description": "Un paio di dadi d’osso, ciascuno con il simbolo di un teschio sulla faccia che normalmente mostrerebbe sei punti"
+        },
+        "doz8Ggqs6mdGLHHM": {
+          "description": "Un piccolo idolo raffigurante una creatura da incubo che ti provoca sogni inquietanti quando dormi vicino a esso"
+        },
+        "bMI91XR4KMvo4tjI": {
+          "description": "Una ciocca di capelli di qualcuno"
+        },
+        "u8DhaWBstONiXblV": {
+          "description": "L’atto di proprietà di un appezzamento di terreno in un regno a te sconosciuto"
+        },
+        "C2uOPhK0TUu8dTXN": {
+          "description": "Un blocco da 30 grammi fatto di un materiale sconosciuto"
+        },
+        "OYKb6uraFnjRkgmd": {
+          "description": "Una piccola bambola di stoffa trafitta da spilli"
+        },
+        "ln8C5RrIfteVeu3B": {
+          "description": "Un dente di una bestia sconosciuta"
+        },
+        "SSpTgkp4wvU8lHWp": {
+          "description": "Una scaglia enorme, forse appartenuta a un drago"
+        },
+        "uh2ybtxRs8M3VjmX": {
+          "description": "Una piuma verde brillante"
+        },
+        "wjOwLB6kmGbWP2qD": {
+          "description": "Una vecchia carta da divinazione con le tue sembianze"
+        },
+        "EY007jl51tPPREYT": {
+          "description": "Una sfera di vetro piena di fumo in movimento"
+        },
+        "IDGi7ijU97dtydoh": {
+          "description": "Un uovo da 0,5 kg con un guscio rosso brillante"
+        },
+        "LvAMmmHYYZQu95th": {
+          "description": "Una pipa che soffia bolle"
+        },
+        "ntkr8bH7QTevl9jA": {
+          "description": "Un barattolo di vetro contenente un pezzo di carne che galleggia in un liquido da salamoia"
+        },
+        "SFJefOoyTvSYf2DW": {
+          "description": "Un carillon di fattura gnomesca che suona una melodia che ricordi vagamente dalla tua infanzia"
+        },
+        "0j3emj0PU8amfwS3": {
+          "description": "Una statuetta di legno di un halfling compiaciuto"
+        },
+        "3LTEcTwsUr9m5mGV": {
+          "description": "Una sfera d’ottone incisa con strane rune"
+        },
+        "4Mrq1XRbsUJjKceK": {
+          "description": "Un disco di pietra multicolore"
+        },
+        "kcyLpCJmO7UFWW2H": {
+          "description": "Un’icona d’argento raffigurante un corvo"
+        },
+        "twUx2e03YCRFeN1f": {
+          "description": "Un sacchetto contenente quarantasette denti, uno dei quali è marcio"
+        },
+        "McuVqsG6pSeSN7S6": {
+          "description": "Una scheggia di ossidiana che risulta sempre calda al tatto"
+        },
+        "l1PHw7hxFHIJ6tUh": {
+          "description": "Un artiglio di drago infilato in una collana di cuoio"
+        },
+        "o7vFqKnuUZ2sV10C": {
+          "description": "Un paio di vecchi calzini"
+        },
+        "nMWe5i4J7zB89CWq": {
+          "description": "Un libro vuoto le cui pagine rifiutano di trattenere inchiostro, gesso, grafite o qualsiasi altro segno"
+        },
+        "mUigbGOt583dBuX4": {
+          "description": "Un distintivo d’argento a forma di stella a cinque punte"
+        },
+        "K8IUYfsaAz2sdFwM": {
+          "description": "Un coltello appartenuto a un parente"
+        },
+        "VBZ5z1IzyOMxWjh3": {
+          "description": "Una fiala di vetro piena di ritagli di unghie"
+        },
+        "n1SWfDr140Czy7Dk": {
+          "description": "Un dispositivo rettangolare di metallo con due minuscole coppette metalliche a un’estremità che emette scintille quando si bagna"
+        },
+        "vv4Ogu0Sc5byy86S": {
+          "description": "Un guanto bianco con paillettes della misura di un umano"
+        },
+        "G1WR64ROhRxe4SlZ": {
+          "description": "Un panciotto con cento minuscole tasche"
+        },
+        "xl1zdaiiFf991Iqt": {
+          "description": "Una pietra priva di peso"
+        },
+        "G8H06tR6Rv6YweY1": {
+          "description": "Uno schizzo di un goblin"
+        },
+        "QAjgAqeSpPQOAxbv": {
+          "description": "Una fiala di vetro vuota che odora di profumo"
+        },
+        "K1CvAxT4EQIa1KqT": {
+          "description": "Una gemma che sembra un pezzo di carbone quando viene esaminata da chiunque tranne te"
+        },
+        "WJN8tK4NZWbXPu6B": {
+          "description": "Un brandello di stoffa di un vecchio stendardo"
+        },
+        "VV9aOlIjb6Eeijk0": {
+          "description": "Un’insegna di grado di un legionario scomparso"
+        },
+        "tCjByq1RqPKTMByr": {
+          "description": "Una campanella d’argento senza batacchio"
+        },
+        "nKavwZYOnFrOHkG3": {
+          "description": "Un canarino meccanico dentro una lampada"
+        },
+        "p4KCpZunRqNmEC9F": {
+          "description": "Uno scrigno in miniatura intagliato in modo da sembrare dotato di numerosi piedini sul fondo"
+        },
+        "iQYOjVF2WdcGGgxR": {
+          "description": "Uno spiritello morto dentro una bottiglia di vetro trasparente"
+        },
+        "7JFlRuHhcNgFBQCL": {
+          "description": "Un barattolo di metallo privo di aperture che, scosso, suona come se fosse pieno di liquido, sabbia, ragni o vetro rotto (a tua scelta)"
+        },
+        "JJewPitLKW29w7us": {
+          "description": "Una sfera di vetro piena d’acqua, in cui nuota un pesce rosso a orologeria"
+        },
+        "sFUjvmAhIHtUIAwn": {
+          "description": "Un cucchiaio d’argento con una M incisa sul manico"
+        },
+        "agFIuW6qay5wyhR3": {
+          "description": "Un fischietto fatto di legno color oro"
+        },
+        "CYeyOuA30ohcfPgd": {
+          "description": "Uno scarabeo morto grande quanto la tua mano"
+        },
+        "XyePtfYIngJ5suzP": {
+          "description": "Due soldatini giocattolo, uno dei quali senza testa"
+        },
+        "YqT3ro2COewxvBQK": {
+          "description": "Una scatolina piena di bottoni di varie dimensioni"
+        },
+        "6GFmEhglG9rjrj2G": {
+          "description": "Una candela che non può essere accesa"
+        },
+        "BJ9OaK1OeRxCLcsm": {
+          "description": "Una gabbietta in miniatura senza sportello"
+        },
+        "uDyEGNdkNoZflKJG": {
+          "description": "Una vecchia chiave"
+        },
+        "wCHlXVeLGW0nvsPp": {
+          "description": "Una mappa del tesoro indecifrabile"
+        },
+        "C2EdF8CZHmvexHDX": {
+          "description": "L’elsa di una spada spezzata"
+        },
+        "BoJHLiKzZPvCmkIf": {
+          "description": "Una zampa di coniglio"
+        },
+        "xhmkotcrYgtDq0jQ": {
+          "description": "Un occhio di vetro"
+        },
+        "NMkW290csrmB9JGQ": {
+          "description": "Un cammeo raffigurante una persona orrenda"
+        },
+        "H16sxzL3mY0ab0SD": {
+          "description": "Un teschio d’argento grande quanto una moneta"
+        },
+        "9kaaUYVwfMkFfsjo": {
+          "description": "Una maschera di alabastro"
+        },
+        "yrZzanhn0D1p9Nyb": {
+          "description": "Un cono di incenso nero appiccicoso che puzza"
+        },
+        "G2KxS5pdZuxtDf4D": {
+          "description": "Un berretto da notte che ti regala sogni piacevoli quando lo indossi"
+        },
+        "zYFlKKsvc4HPr7Ub": {
+          "description": "Un singolo tribolo fatto d’osso"
+        },
+        "RMfr9DqzeXVEYAtv": {
+          "description": "Una montatura d’oro per monocolo senza lente"
+        },
+        "uTzd9hG7fVG1nBZB": {
+          "description": "Un cubo con lato di 2,5 cm, con ogni faccia di un colore diverso"
+        },
+        "xsWDSHfrSy9hQmk8": {
+          "description": "Un pomello di cristallo"
+        },
+        "OpI3dqeFnDcvRr75": {
+          "description": "Un sacchettino pieno di polvere rosa"
+        },
+        "TREYOVgNQppBKl9c": {
+          "description": "Un frammento di una splendida canzone, scritto in note musicali su due fogli di pergamena"
+        },
+        "rlRDpniFUS5xuWhG": {
+          "description": "Un orecchino d’argento a forma di lacrima contenente una vera lacrima"
+        },
+        "W0dQHJTZDRf2UAwp": {
+          "description": "Un guscio d’uovo dipinto con scene di miseria nei minimi e inquietanti dettagli"
+        },
+        "K0MYrwt4UTvNMiP3": {
+          "description": "Un ventaglio che, una volta aperto, mostra un gatto assonnato"
+        },
+        "qYB6PvEKrZYEV3Pw": {
+          "description": "Un flauto di Pan d’osso"
+        },
+        "QRxf4NB36YiWnfJ4": {
+          "description": "Un quadrifoglio essiccato tra le pagine di un libro sulle buone maniere e il galateo"
+        },
+        "gUs56tkBL7gnr0Wa": {
+          "description": "Un foglio di pergamena su cui è disegnato un congegno meccanico"
+        },
+        "DSfbe9YWWPwPT99n": {
+          "description": "Un fodero decorato che non si adatta a nessuna lama che tu abbia mai trovato"
+        },
+        "GZbSniAp67RYeulU": {
+          "description": "Un invito a una festa durante la quale è avvenuto un omicidio"
+        },
+        "37vysK5qfyjHWBWm": {
+          "description": "Un pentacolo di bronzo con l’incisione della testa di un ratto al centro"
+        },
+        "r7gWpB24Slndb3wJ": {
+          "description": "Un fazzoletto viola su cui è ricamato il nome di un arcimago"
+        },
+        "yEot4MFFCGmRRTST": {
+          "description": "Metà della planimetria di un tempio, un castello o un’altra struttura"
+        },
+        "vfO9PhxUuVH3Leb4": {
+          "description": "Un pezzo di stoffa piegato che, una volta aperto, diventa un berretto elegante"
+        },
+        "RzQeJWipC6ESuUrn": {
+          "description": "Una ricevuta di deposito presso una banca di una città lontana"
+        },
+        "H625UbkdnmJ64aw9": {
+          "description": "Un diario a cui mancano sette pagine"
+        },
+        "I0exL9dzZg0wthMa": {
+          "description": "Una tabacchiera d’argento vuota con l’incisione «sogni» sul coperchio"
+        },
+        "z0tFDFVY2u9jXO68": {
+          "description": "Un simbolo sacro di ferro dedicato a una divinità sconosciuta"
+        },
+        "rReB5FdOho5GjkDt": {
+          "description": "Un libro sull’ascesa e la caduta di un eroe leggendario, privo dell’ultimo capitolo"
+        },
+        "axl0VE5AthESWIkd": {
+          "description": "Una fiala di sangue di drago"
+        },
+        "x48dbt5uqwW7yvjG": {
+          "description": "Un’antica freccia di fattura elfica"
+        },
+        "Hpp4hV1sKIoFqzIf": {
+          "description": "Un ago che non si piega mai"
+        },
+        "Oa6sAjObddYMlClx": {
+          "description": "Una spilla decorata di fattura nanica"
+        },
+        "lyVvx6NPjT1Emz7v": {
+          "description": "Una bottiglia di vino vuota che reca una graziosa etichetta con scritto: «Azienda Vinicola del Mago dei Vini, Pigiatura del Drago Rosso, 331422-W»"
+        },
+        "jzjeBPYKZviXaGE9": {
+          "description": "Una tessera di mosaico dalla superficie smaltata multicolore"
+        },
+        "fWWyjtohJHtz6NpV": {
+          "description": "Un topo pietrificato"
+        },
+        "tJILEUhHQJgZd3h7": {
+          "description": "Una bandiera pirata nera ornata con il teschio e le ossa incrociate di un drago"
+        },
+        "nlYHh9O5My9VbXb5": {
+          "description": "Un minuscolo granchio o ragno meccanico che si muove in giro quando non viene osservato"
+        },
+        "x3XWO1tRDDjc0Dyt": {
+          "description": "Un barattolo di vetro contenente strutto con un’etichetta che recita: «Grasso di Grifone»"
+        },
+        "99Zmqkbbj1YyO4Cm": {
+          "description": "Una scatola di legno con il fondo in ceramica che contiene un verme vivo con una testa a ciascuna estremità del corpo"
+        },
+        "BjTpLIR1DSNUQA7E": {
+          "description": "Un’urna di metallo contenente le ceneri di un eroe"
+        }
       }
     },
     "phbSublanguageTa": {
-      "name": "Sub-Languages Table",
+      "name": "Tabella dei Sottolinguaggi",
       "description": "",
       "results": {
         "1-1": "<strong>Language:</strong> Common Sign Language. <strong>Origin:</strong> Sigil.",
@@ -1173,32 +1796,86 @@
         "8-8": "<strong>Language:</strong> Gnomish. <strong>Origin:</strong> Gnomes.",
         "9-9": "<strong>Language:</strong> Goblin. <strong>Origin:</strong> Goblinoids.",
         "10-11": "<strong>Language:</strong> Halfling. <strong>Origin:</strong> Halflings.",
-        "12-12": "<strong>Language:</strong> Orc. <strong>Origin:</strong> Orcs."
+        "12-12": "<strong>Language:</strong> Orc. <strong>Origin:</strong> Orcs.",
+        "pyVRbUOfHAgtAvnf": {
+          "description": "<strong>Linguaggio:</strong> Linguaggio dei Segni Comune. <strong>Origine:</strong> Sigil."
+        },
+        "LoCbKgBhdONPEPVB": {
+          "description": "<strong>Linguaggio:</strong> Draconico. <strong>Origine:</strong> Draghi."
+        },
+        "0uKZmKF7znJNVuzU": {
+          "description": "<strong>Linguaggio:</strong> Nanico. <strong>Origine:</strong> Nani."
+        },
+        "llH2J2NFDJ7eTCim": {
+          "description": "<strong>Linguaggio:</strong> Elfico. <strong>Origine:</strong> Elfi."
+        },
+        "ldceHBQUUr4q4wxq": {
+          "description": "<strong>Linguaggio:</strong> Gigante. <strong>Origine:</strong> Giganti."
+        },
+        "K6WzOtBKakv6WBWo": {
+          "description": "<strong>Linguaggio:</strong> Gnomesco. <strong>Origine:</strong> Gnomi."
+        },
+        "8jwF2ojzhkWpRtUw": {
+          "description": "<strong>Linguaggio:</strong> Goblin. <strong>Origine:</strong> Goblinoidi."
+        },
+        "b0CKmtsTQ7J2GBz0": {
+          "description": "<strong>Linguaggio:</strong> Halfling. <strong>Origine:</strong> Halfling."
+        },
+        "0ax92ObMEQPSC2fm": {
+          "description": "<strong>Linguaggio:</strong> Orchesco. <strong>Origine:</strong> Orchi."
+        }
       }
     },
     "phbgenCardinalDi": {
-      "name": "Cardinal Directions",
+      "name": "Punti cardinali",
       "description": "",
       "results": {
         "1-1": "North",
         "2-2": "East",
         "3-3": "South",
-        "4-4": "West"
+        "4-4": "West",
+        "DNSpGtmvbcTFYI70": {
+          "description": "Nord"
+        },
+        "tKlkAqCz2QJZMRaB": {
+          "description": "Est"
+        },
+        "OkQWirC6VKB68BXa": {
+          "description": "Sud"
+        },
+        "CyJrrodLJ2WzWGqT": {
+          "description": "Ovest"
+        }
       }
     },
     "phbsplConfusionB": {
-      "name": "Confusion Behavior",
-      "description": "<p>Behavior for the Turn</p>",
+      "name": "Comportamento da Confusione",
+      "description": "<p>Comportamento durante il turno</p>",
       "results": {
         "1-1": "Cardinal Directions",
         "2-6": "The target doesn’t move or take actions.",
         "7-8": "The target doesn’t move, and it takes the Attack action to make one melee attack against a random creature within reach. If none are within reach, the target takes no action.",
-        "9-10": "The target chooses its behavior."
+        "9-10": "The target chooses its behavior.",
+        "wOokSBLpTsUWBccD": {
+          "description": "Il bersaglio non compie alcuna azione e usa tutto il proprio movimento per spostarsi. Tira [[/r 1d4]] per la direzione: 1, nord; 2, est; 3, sud; oppure 4, ovest."
+        },
+        "VTOEaomsUWS6eaCb": {
+          "description": "Il bersaglio non si muove e non compie azioni."
+        },
+        "usPRYhAMow3voSIj": {
+          "description": "Il bersaglio non si muove e compie l’azione Attacco per effettuare un attacco in mischia contro una creatura casuale entro portata. Se non ce n’è alcuna entro portata, il bersaglio non compie alcuna azione."
+        },
+        "Vk9ifvOs3jxCZhvd": {
+          "description": "Il bersaglio sceglie il proprio comportamento."
+        },
+        "8oHL5jQ0fXbXGpuf": {
+          "name": "Punti cardinali"
+        }
       }
     },
     "phbsplReincarnat": {
-      "name": "Reincarnated Species",
-      "description": "<p>Roll [[/r 1d10]] and consult the table below to determine the body’s species, or the DM chooses another playable species.</p>",
+      "name": "Specie reincarnata",
+      "description": "<p>Tira [[/r 1d10]] e consulta la tabella seguente per determinare la specie del corpo, oppure il DM sceglie un’altra specie giocabile.</p>",
       "results": {
         "1-1": "Aasimar",
         "2-2": "Dragonborn",
@@ -1230,12 +1907,21 @@
         },
         "xNcsrma8ucsEEgz3": {
           "name": "Orco"
+        },
+        "9FtTDJCOwnD97SOu": {
+          "name": "Goliath"
+        },
+        "RI73kNpd5iAababR": {
+          "name": "Halfling"
+        },
+        "PkXN8vlW5cXx8vbB": {
+          "name": "Tiefling"
         }
       }
     },
     "phbsplTeleportMi": {
-      "name": "Teleport Mishap",
-      "description": "<p><strong>Mishap damage:</strong> [[/damage 3d10 type=force]]</p><p><strong>Off target distance:</strong> [[/r 2d12#Miles]]{2d12 miles} [[/r 1d8#Direction]]{Direction}</p>",
+      "name": "Incidente di Teletrasporto",
+      "description": "<p><strong>Danni da errore:</strong> [[/damage 3d10 type=force]]</p><p><strong>Distanza fuori bersaglio:</strong> [[/r 2d12#Miles]]{2d12 × 1,5 km} [[/r 1d8#Direction]]{Direzione}</p>",
       "results": {
         "1-100": "<strong>Linked object:</strong> On target",
         "1-5": "<strong>Very familiar:</strong> Mishap",
@@ -1249,7 +1935,65 @@
         "1-43": "<strong>Viewed or described:</strong> Mishap",
         "74-100": "<strong>Viewed or described:</strong> On target",
         "1-50": "<strong>False destination:</strong> Mishap",
-        "51-100": "<strong>False destination:</strong> Similar area"
+        "51-100": "<strong>False destination:</strong> Similar area",
+        "RaCnOnLRcJPv11Vf": {
+          "description": "<strong>Cerchio permanente:</strong> Sul bersaglio"
+        },
+        "4W9YPHqIIDyt3WbV": {
+          "description": "<strong>Oggetto collegato:</strong> Sul bersaglio"
+        },
+        "MgxjepFoJzZqVf1M": {
+          "description": "<strong>Molto familiare:</strong> Errore"
+        },
+        "BtifMFAP26aAcDOx": {
+          "description": "<strong>Molto familiare:</strong> Area simile"
+        },
+        "K6jZpSdlRXI1Wg9Q": {
+          "description": "<strong>Molto familiare:</strong> Fuori bersaglio"
+        },
+        "ZPWjjJxSnyLENM8O": {
+          "description": "<strong>Molto familiare:</strong> Sul bersaglio"
+        },
+        "niANcATD48MDIE5s": {
+          "description": "<strong>Visto occasionalmente:</strong> Errore"
+        },
+        "rPgQoygHRRWRRmIK": {
+          "description": "<strong>Visto occasionalmente:</strong> Area simile"
+        },
+        "KShVQqILsbEKwNQ1": {
+          "description": "<strong>Visto occasionalmente:</strong> Fuori bersaglio"
+        },
+        "n7LhrgNZV6rYGYBv": {
+          "description": "<strong>Visto una volta o descritto:</strong> Errore"
+        },
+        "S3FXuqVgRazP23RK": {
+          "description": "<strong>Visto una volta o descritto:</strong> Area simile"
+        },
+        "LWWefv3FEwkukueE": {
+          "description": "<strong>Visto una volta o descritto:</strong> Fuori bersaglio"
+        },
+        "K3Uun9ZfyGTdLNJl": {
+          "description": "<strong>Visto una volta o descritto:</strong> Sul bersaglio"
+        },
+        "UH8N3zGLSGiLPObv": {
+          "description": "<strong>Falsa destinazione:</strong> Errore"
+        },
+        "yJ4FhyyZvenG7AJl": {
+          "description": "<strong>Falsa destinazione:</strong> Area simile"
+        }
+      }
+    }
+  },
+  "mapping": {
+    "activities": {
+      "path": "system.activities",
+      "converter": "structured",
+      "cardinality": "many",
+      "container": "keyed",
+      "key": "_id",
+      "mapping": {
+        "name": "name",
+        "chatFlavor": "description.chatFlavor"
       }
     }
   }
