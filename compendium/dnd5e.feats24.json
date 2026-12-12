@@ -1,7 +1,29 @@
 {
   "label": "Talenti",
   "mapping": {
-    "description": "system.description.value"
+    "description": "system.description.value",
+    "activities": {
+      "path": "system.activities",
+      "converter": "structured",
+      "cardinality": "many",
+      "container": "keyed",
+      "key": "_id",
+      "mapping": {
+        "name": "name",
+        "chatFlavor": "description.chatFlavor"
+      }
+    },
+    "effects": {
+      "path": "effects",
+      "converter": "structured",
+      "cardinality": "many",
+      "container": "array",
+      "key": "_id",
+      "mapping": {
+        "name": "name",
+        "description": "description"
+      }
+    }
   },
   "folders": {
     "Origin Feats": "Talenti Origini",
@@ -16,7 +38,12 @@
     },
     "phbBoonofDimensi": {
       "name": "Dono del Viaggio Dimensionale",
-      "description": "<p>Il personaggio ottiene i seguenti benefici.</p><p><strong>Incremento dei punteggi di caratteristica.</strong> Il punteggio di una sua caratteristica a scelta aumenta di 1, fino a un massimo di 30.</p><p><strong>Passi fulminei.</strong> Subito dopo che il personaggio effettua un'azione di Attacco o Magia, può teletrasportarsi di massimo 9 metri in uno spazio libero che è in grado di vedere.</p>"
+      "description": "<p>Il personaggio ottiene i seguenti benefici.</p><p><strong>Incremento dei punteggi di caratteristica.</strong> Il punteggio di una sua caratteristica a scelta aumenta di 1, fino a un massimo di 30.</p><p><strong>Passi fulminei.</strong> Subito dopo che il personaggio effettua un'azione di Attacco o Magia, può teletrasportarsi di massimo 9 metri in uno spazio libero che è in grado di vedere.</p>",
+      "activities": {
+        "2nds7MCSvJOeZ3Ar": {
+          "name": "Teletrasporto"
+        }
+      }
     },
     "phbBoonofFate000": {
       "name": "Dono del fato",
@@ -44,7 +71,12 @@
     },
     "phbfstDefense000": {
       "name": "Difesa",
-      "description": "<p><em>(prerequisito: privilegio Stile di combattimento)</em></p><p>Finché il personaggio indossa un'armatura leggera, media o pesante, ottiene un +1 alla Classe Armatura.</p><section id=\"secret-y8skH0HHunT4I5NR\" class=\"secret\"><p><strong>Nota Foundry</strong></p><p>Questa capacità include un Effetto Attivo che fornisce il bonus alla Classe Armatura. Disattivalo quando il personaggio non indossa un'armatura.</p></section>"
+      "description": "<p><em>(prerequisito: privilegio Stile di combattimento)</em></p><p>Finché il personaggio indossa un'armatura leggera, media o pesante, ottiene un +1 alla Classe Armatura.</p><section id=\"secret-y8skH0HHunT4I5NR\" class=\"secret\"><p><strong>Nota Foundry</strong></p><p>Questa capacità include un Effetto Attivo che fornisce il bonus alla Classe Armatura. Disattivalo quando il personaggio non indossa un'armatura.</p></section>",
+      "effects": {
+        "W0ObItz7sS8ZJ09Y": {
+          "name": "Stile di Combattimento: Difesa"
+        }
+      }
     },
     "phbfstGreatWeapo": {
       "name": "Combattere con Armi Possenti",
@@ -76,7 +108,7 @@
     },
     "phbftSkilled0000": {
       "name": "Abile",
-      "description": "<p>Il personaggio ottiene competenza in una combinazione di tre abilità o strumenti a scelta.<p></p><strong>Ripetibile.</strong> Questo talento è ottenibile più di una volta.</p>"
+      "description": "<p>Il personaggio ottiene competenza in una combinazione di tre abilità o strumenti a scelta.</p><p><strong>Ripetibile.</strong>Questo talento è ottenibile più di una volta.</p>"
     }
   }
 }

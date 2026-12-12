@@ -20,11 +20,12 @@ async function exists(filePath) {
 }
 
 function argumentsOf(argv) {
-  const options = { scope: "legacy" };
+  const options = { scope: "legacy", memoryScope: "legacy" };
   for (let index = 0; index < argv.length; index += 1) {
     if (argv[index] === "--source") options.sourceRoot = argv[++index];
     else if (argv[index] === "--pack") options.packs = argv[++index].split(",").filter(Boolean);
     else if (argv[index] === "--scope") options.scope = argv[++index];
+    else if (argv[index] === "--memory-scope") options.memoryScope = argv[++index];
     else if (argv[index] === "--phrases") options.phrasesPath = argv[++index];
     else throw new Error(`Unknown argument: ${argv[index]}`);
   }
@@ -39,12 +40,14 @@ async function main() {
   const packs = new Map();
   const pairs = [];
   const folderCandidates = new Map();
-  const memoryPacks = args.scope === "legacy" ? packsForScope("legacy") : ALL_PACKS;
-  for (const pack of memoryPacks) {
+  const memoryPacks = packsForScope(args.memoryScope);
+  const loadPacks = [...new Set([...memoryPacks, ...args.packs])];
+  for (const pack of loadPacks) {
     const source = await loadSourcePack(path.join(paths.sourcePacksRoot, pack));
     const targetPath = path.join(paths.compendiumRoot, `dnd5e.${pack}.json`);
     const translations = await exists(targetPath) ? await loadBabelePack(targetPath) : [];
     packs.set(pack, { source, targetPath, translations });
+    if (!memoryPacks.includes(pack)) continue;
     const byKey = new Map(translations.filter(record => record.kind === "entry").map(record => [record.lookupKey, record]));
     for (const record of source.filter(item => item.kind === "document")) {
       const translated = byKey.get(record.id) ?? byKey.get(record.name);

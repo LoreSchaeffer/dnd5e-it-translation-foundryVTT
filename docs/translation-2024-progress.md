@@ -28,7 +28,7 @@ npm run audit:2024
 
 ---
 
-## Avanzamento complessivo (Baseline iniziale)
+## Avanzamento complessivo (Aggiornato dopo pre-passaggi automatici)
 
 ### 1. Interfaccia di sistema (`lang/it.json`)
 
@@ -43,16 +43,16 @@ npm run audit:2024
 
 | Pack | Documenti | Completi | Mancanti | Parziali | Cartelle manc. | Campi tradotti / Totali | Copertura campi | Errori bloccanti | Stato |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| `feats24` | 17 | 6 | 0 | 11 | 0 | 34 / 49 | 69,4% | 20 | In attesa |
-| `origins24` | 63 | 0 | 17 | 46 | 0 | 92 / 287 | 32,1% | 248 | In attesa |
-| `tables24` | 42 | 5 | 0 | 37 | 0 | 459 / 545 | 84,2% | 727 | In attesa |
-| `spells24` | 341 | 41 | 0 | 300 | 0 | 682 / 1.548 | 44,1% | 992 | In attesa |
-| `equipment24` | 633 | 238 | 6 | 389 | 0 | 1.201 / 2.162 | 55,6% | 1.055 | In attesa |
-| `classes24` | 276 | 12 | 6 | 258 | 2 | 539 / 1.370 | 39,3% | 1.591 | In attesa |
-| `monsterfeatures24` | 391 | 2 | 0 | 389 | 0 | 782 / 1.293 | 60,5% | 1.392 | In attesa |
-| `content24` | 43 | 0 | 0 | 43 | 0 | 883 / 1.767 | 50,0% | 1.821 | In attesa |
-| `actors24` | 436 | 0 | 51 | 385 | 5 | 2.191 / 19.933 | 11,0% | 7.470 | In attesa |
-| **TOTALE 2024** | **2.242** | **304** | **80** | **1.858** | **7** | **6.863 / 28.954** | **23,7%** | **15.316** | **Avviato** |
+| `feats24` | 17 | 9 | 0 | 8 | 0 | 36 / 49 | 73,5% | 17 | In corso |
+| `origins24` | 63 | 1 | 2 | 60 | 0 | 135 / 287 | 47,0% | 229 | In attesa |
+| `tables24` | 42 | 5 | 0 | 37 | 0 | 519 / 545 | 95,2% | 649 | In attesa |
+| `spells24` | 341 | 49 | 0 | 292 | 0 | 816 / 1.548 | 52,7% | 831 | In attesa |
+| `equipment24` | 633 | 296 | 6 | 331 | 0 | 1.439 / 2.162 | 66,6% | 807 | In attesa |
+| `classes24` | 276 | 43 | 5 | 228 | 2 | 874 / 1.370 | 63,8% | 1.210 | In attesa |
+| `monsterfeatures24` | 391 | 5 | 0 | 386 | 0 | 935 / 1.293 | 72,3% | 1.238 | In attesa |
+| `content24` | 43 | 0 | 0 | 43 | 0 | 903 / 1.767 | 51,1% | 1.745 | In attesa |
+| `actors24` | 436 | 2 | 0 | 434 | 5 | 7.323 / 19.933 | 36,7% | 14.506 | In attesa |
+| **TOTALE 2024** | **2.242** | **410** | **13** | **1.819** | **7** | **12.980 / 28.954** | **44,8%** | **21.232** | **In corso** |
 
 ---
 
@@ -60,7 +60,7 @@ npm run audit:2024
 
 1. [x] **Setup branch, tooling 2024 e baseline** — Estesi `config.mjs`, `visible-fields.mjs`, `coverage.mjs`, `field-overrides.mjs`, `audit-translations.mjs`, `sync-translations.mjs`, `apply-embedded-canonical.mjs`, `apply-exact-memory.mjs`, aggiunti test 2024 (`npm test` 151/151), verificato audit 2014 a 0 errori, generato `reports/translation-audit-2024.{json,md}`.
 2. [x] **Completamento `lang/it.json`** — Tradotte tutte le 65 chiavi UI mancanti di dnd5e 6.0.6, risolto il cambio strutturale di `DND5E.Feature.Species` e corretti 7 residui/refusi esistenti (`4.105 / 4.105`, 100%).
-3. [ ] **Pre-passaggi automatici sicuri sui 9 pack 2024** — Aggiornare i `mapping` Babele 2.9, eseguire `sync-translations --scope 2024 --apply`, `apply-exact-memory --scope 2024`, termini canonici attività/effetti/avanzamenti/unidentified e risolvere alias/extra-entry.
+3. [x] **Pre-passaggi automatici sicuri sui 9 pack 2024** — Eseguiti `sync-translations --scope 2024 --apply` (547 riparazioni sicure, invarianti da 563 a 471), `apply-activity-terms`, `apply-effect-terms` e `apply-exact-memory --scope 2024 --memory-scope legacy` (+6.117 campi esatti riutilizzati, copertura dal 23,7% al 44,8%).
 4. [ ] **Completamento `feats24` (17 doc)** → 100% / 0 errori bloccanti.
 5. [ ] **Completamento `origins24` (63 doc)** → 100% / 0 errori bloccanti.
 6. [ ] **Completamento `tables24` (42 doc)** → 100% / 0 errori bloccanti.
@@ -87,3 +87,9 @@ npm run audit:2024
 - Tradotte tutte le 65 chiavi UI mancanti da `dnd5e 6.0.6` (`lang/en.json`), incluse Fazioni, Fama, Antimagia, Incantamenti, Calendario di Harptos e opzioni effetti.
 - Risolta la migrazione di `DND5E.Feature.Species` da stringa a oggetto (`Label`, `LabelLegacy`, `Lineage`) e tradotti 6 residui inglesi + refuso `Incanalare Divinità`.
 - Verificati tutti i placeholder `{...}`, tag HTML e suite test (`151/151`). Copertura `lang/it.json`: `4.105 / 4.105` (`100%`).
+
+### 2026-12-12 — Fase 3: Pre-passaggi automatici sicuri sui 9 pack 2024
+- Eseguito `sync-translations --scope 2024 --apply`: 547 riparazioni sicure applicate (errori invarianti ridotti da 563 a 471).
+- Eseguiti `apply-activity-terms`, `apply-effect-terms` e `apply-exact-memory --scope 2024 --memory-scope legacy` (solo dalla memoria 100% verificata 2014 + `effects`): riutilizzati 6.117 campi visibili esatti senza introdurre nuovi errori.
+- Copertura campi 2024 salita da `23,7%` (`6.863 / 28.954`) a `44,8%` (`12.980 / 28.954`), documenti completi da `304` a `410`.
+- Verificati `151/151` test verdi e `0` errori sull'audit 2014.

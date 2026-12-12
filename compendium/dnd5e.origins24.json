@@ -1,21 +1,43 @@
 {
   "label": "Origini",
   "mapping": {
-    "description": "system.description.value"
+    "description": "system.description.value",
+    "activities": {
+      "path": "system.activities",
+      "converter": "structured",
+      "cardinality": "many",
+      "container": "keyed",
+      "key": "_id",
+      "mapping": {
+        "name": "name",
+        "chatFlavor": "description.chatFlavor"
+      }
+    },
+    "effects": {
+      "path": "effects",
+      "converter": "structured",
+      "cardinality": "many",
+      "container": "array",
+      "key": "_id",
+      "mapping": {
+        "name": "name",
+        "description": "description"
+      }
+    }
   },
   "folders": {
     "Backgrounds": "Background",
-		"Species": "Specie",
-		"Traits": "Tratti",
-		"Dragonborn": "Dragonide",
-		"Dwarf": "Nano",
-		"Elf": "Elfo",
-		"Gnome": "Gnomo",
-		"Goliath": "Goliath",
-		"Halfling": "Halfling",
-		"Human": "Umano",
-		"Orc": "Orco",
-		"Tiefling": "Tiefling"
+    "Species": "Specie",
+    "Traits": "Tratti",
+    "Dragonborn": "Dragonide",
+    "Dwarf": "Nano",
+    "Elf": "Elfo",
+    "Gnome": "Gnomo",
+    "Goliath": "Goliath",
+    "Halfling": "Halfling",
+    "Human": "Umano",
+    "Orc": "Orco",
+    "Tiefling": "Tiefling"
   },
   "entries": {
     "phbbgAcolyte0000": {
@@ -96,7 +118,8 @@
     },
     "phbsptAdrenaline": {
       "name": "Scarica di adrenalina",
-      "description": "<p>Il personaggio può utilizzare l’azione di Scatto come azione bonus. Ogni volta che lo fa, ottiene un numero di punti ferita temporanei pari al suo bonus di competenza. Può usare questo tratto un numero di volte pari al valore del suo bonus di competenza e recupera tutti gli utilizzi spesi quando completa un riposo breve o lungo.</p>"
+      "description": "<p>Il personaggio può utilizzare l’azione di Scatto come azione bonus. Ogni volta che lo fa, ottiene un numero di punti ferita temporanei pari al suo bonus di competenza. Può usare questo tratto un numero di volte pari al valore del suo bonus di competenza e recupera tutti gli utilizzi spesi quando completa un riposo breve o lungo.</p>",
+      "requirements": "Orco"
     },
     "phbsptBrave00000": {
       "name": "Coraggioso",
@@ -104,7 +127,8 @@
     },
     "phbsptBreathWeap": {
       "name": "Soffio",
-      "description": "<p>Quando compi l'azione di Attacco nel tuo turno, puoi sostituire uno dei tuoi attacchi con un'esalazione di energia magica in un Cono di 4,5 metri oppure in una Linea di 9 metri di lunghezza e 1,5 metri di larghezza (scegli la forma ogni volta). Ogni creatura in quell'area deve effettuare un tiro salvezza su Destrezza (CD 8 + il tuo modificatore di Costituzione + il tuo Bonus di Competenza). Se fallisce il tiro salvezza, la creatura subisce 1d10 danni del tipo determinato dal tuo tratto Discendenza Draconica. Se lo supera, subisce metà dei danni. Questo danno aumenta di 1d10 quando raggiungi il 5° livello (2d10), l'11° livello (3d10) e il 17° livello (4d10). Puoi usare quest'Arma a Soffio un numero di volte pari al tuo Bonus di Competenza e recuperi tutti gli usi spesi al termine di un Riposo Lungo.</p><section class=\"secret\" id=\"secret-iuhfGfxgl8GeYWBf\"><p><strong>Nota Foundry</strong></p><p>Le attività <strong>Arma a Soffio (Cono)</strong> e <strong>Arma a Soffio (Linea)</strong> sono entrambe configurate per il loro tipo di sagoma e includono ciascun tipo di danno. Il danno scala anche con l'aumentare del livello.</p><p>Puoi selezionare il tipo di danno nella finestra di dialogo del tiro di danno. La scelta del danno verrà ricordata in seguito. Puoi modificare le attività per rimuovere gli altri tipi di danno e saltare questa selezione.</p></section>"
+      "description": "<p>Quando compi l'azione di Attacco nel tuo turno, puoi sostituire uno dei tuoi attacchi con un'esalazione di energia magica in un Cono di 4,5 metri oppure in una Linea di 9 metri di lunghezza e 1,5 metri di larghezza (scegli la forma ogni volta). Ogni creatura in quell'area deve effettuare un tiro salvezza su Destrezza (CD 8 + il tuo modificatore di Costituzione + il tuo Bonus di Competenza). Se fallisce il tiro salvezza, la creatura subisce 1d10 danni del tipo determinato dal tuo tratto Discendenza Draconica. Se lo supera, subisce metà dei danni. Questo danno aumenta di 1d10 quando raggiungi il 5° livello (2d10), l'11° livello (3d10) e il 17° livello (4d10). Puoi usare quest'Arma a Soffio un numero di volte pari al tuo Bonus di Competenza e recuperi tutti gli usi spesi al termine di un Riposo Lungo.</p><section class=\"secret\" id=\"secret-iuhfGfxgl8GeYWBf\"><p><strong>Nota Foundry</strong></p><p>Le attività <strong>Arma a Soffio (Cono)</strong> e <strong>Arma a Soffio (Linea)</strong> sono entrambe configurate per il loro tipo di sagoma e includono ciascun tipo di danno. Il danno scala anche con l'aumentare del livello.</p><p>Puoi selezionare il tipo di danno nella finestra di dialogo del tiro di danno. La scelta del danno verrà ricordata in seguito. Puoi modificare le attività per rimuovere gli altri tipi di danno e saltare questa selezione.</p></section>",
+      "requirements": "Dragonide"
     },
     "phbsptChthonicLe": {
       "name": "Retaggio immondo, Ctonio",
@@ -120,19 +144,28 @@
     },
     "phbsptDrowElfLin": {
       "name": "Lignaggio elfico, Drow",
-      "description": "<p>Come parte di un lignaggio, il personaggio è dotato di abilità soprannaturali.</p><p>Quando raggiunge i livelli 3 e 5, apprende un incantesimo di livello superiore, come mostrato nella tabella. Tale incantesimo è sempre considerato come preparato. Può lanciarlo una volta senza consumare uno slot incantesimo e ne recupera l’utilizzo in questo modo dopo aver completato un riposo lungo. Può anche lanciarlo usando gli slot incantesimo a sua disposizione del livello appropriato. La caratteristica da incantatore del personaggio può essere Intelligenza, Saggezza o Carisma per gli incantesimi lanciati con questo tratto (decidi l’abilità quando scegli il lignaggio).</p><h3>Lignaggio Drow</h3><table><thead><tr><td><p>Livello 1</p></td><td><p>Livello 3</p></td><td><p>Livello 5</p></td></tr></thead><tbody><tr><td><p>La portata della scurovisione aumenta fino a 36 metri. Inoltre, il personaggio conosce il trucchetto @UUID[Compendium.dnd5e.spells24.Item.phbsplDancingLig]{Luci danzanti}.</p></td><td><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplFaerieFire]{Luminescenza}</p></td><td><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplDarkness00]{Oscurità}</p></td></tr></tbody></table><section class=\"secret\" id=\"secret-9CEnkbCgcLTJ03JL\"><p><strong>Nota per Foundry</strong></p><p>Le caratteristiche e gli incantesimi pertinenti verranno assegnati automaticamente quando selezioni la specie e man mano che il personaggio sale di livello.</p></section>"
+      "description": "<p>Come parte di un lignaggio, il personaggio è dotato di abilità soprannaturali.</p><p>Quando raggiunge i livelli 3 e 5, apprende un incantesimo di livello superiore, come mostrato nella tabella. Tale incantesimo è sempre considerato come preparato. Può lanciarlo una volta senza consumare uno slot incantesimo e ne recupera l’utilizzo in questo modo dopo aver completato un riposo lungo. Può anche lanciarlo usando gli slot incantesimo a sua disposizione del livello appropriato. La caratteristica da incantatore del personaggio può essere Intelligenza, Saggezza o Carisma per gli incantesimi lanciati con questo tratto (decidi l’abilità quando scegli il lignaggio).</p><h3>Lignaggio Drow</h3><table><thead><tr><td><p>Livello 1</p></td><td><p>Livello 3</p></td><td><p>Livello 5</p></td></tr></thead><tbody><tr><td><p>La portata della scurovisione aumenta fino a 36 metri. Inoltre, il personaggio conosce il trucchetto @UUID[Compendium.dnd5e.spells24.Item.phbsplDancingLig]{Luci danzanti}.</p></td><td><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplFaerieFire]{Luminescenza}</p></td><td><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplDarkness00]{Oscurità}</p></td></tr></tbody></table><section class=\"secret\" id=\"secret-9CEnkbCgcLTJ03JL\"><p><strong>Nota per Foundry</strong></p><p>Le caratteristiche e gli incantesimi pertinenti verranno assegnati automaticamente quando selezioni la specie e man mano che il personaggio sale di livello.</p></section>",
+      "requirements": "Elfo"
     },
     "phbsptDwarvenRes": {
       "name": "Resilienza nanica",
-      "description": "<p>Il personaggio possiede resistenza ai danni da veleno. Inoltre, dispone di vantaggio sui tiri salvezza eseguiti per evitare o terminare la condizione Avvelenato su se stesso.</p><section id=\"secret-EDaMIgklKLK2il2D\" class=\"secret\"><p><strong>Nota per Foundry</strong></p><p>La resistenza ai danni da veleno viene assegnata automaticamente, mentre il vantaggio ai tiri salvezza contro la condizione Avvelenato non viene applicato automaticamente.</p></section>"
+      "description": "<p>Il personaggio possiede resistenza ai danni da veleno. Inoltre, dispone di vantaggio sui tiri salvezza eseguiti per evitare o terminare la condizione Avvelenato su se stesso.</p><section id=\"secret-EDaMIgklKLK2il2D\" class=\"secret\"><p><strong>Nota per Foundry</strong></p><p>La resistenza ai danni da veleno viene assegnata automaticamente, mentre il vantaggio ai tiri salvezza contro la condizione Avvelenato non viene applicato automaticamente.</p></section>",
+      "requirements": "Nano"
     },
     "phbsptDwarvenTou": {
       "name": "Robustezza nanica",
-      "description": "<p>I punti ferita massimi del personaggio aumentano di 1 e aumentano di nuovo di 1 ogni volta che acquisisce un livello.</p><section class=\"secret\" id=\"secret-FK9DFLudP5EzEss9\"><p><strong>Nota per Foundry</strong></p><p>L’aumento dei punti ferita massimi viene gestito automaticamente a ogni livello.</p></section>"
+      "description": "<p>I punti ferita massimi del personaggio aumentano di 1 e aumentano di nuovo di 1 ogni volta che acquisisce un livello.</p><section class=\"secret\" id=\"secret-FK9DFLudP5EzEss9\"><p><strong>Nota per Foundry</strong></p><p>L’aumento dei punti ferita massimi viene gestito automaticamente a ogni livello.</p></section>",
+      "requirements": "Nano",
+      "effects": {
+        "Na7W3p67eT9YqW87": {
+          "name": "Robustezza Nanica"
+        }
+      }
     },
     "phbsptFeyAncestr": {
       "name": "Retaggio fatato",
-      "description": "<p>Il personaggio dispone di vantaggio ai tiri salvezza eseguiti per evitare o terminare la condizione Affascinato.</p>"
+      "description": "<p>Il personaggio dispone di vantaggio ai tiri salvezza eseguiti per evitare o terminare la condizione Affascinato.</p>",
+      "requirements": "Elfo"
     },
     "phbsptFiresBurn0": {
       "name": "Fuoco bruciante",
@@ -140,11 +173,25 @@
     },
     "phbsptForestGnom": {
       "name": "Lignaggio gnomesco, Foreste",
-      "description": "<p>Il personaggio conosce il trucchetto @UUID[Compendium.dnd5e.spells24.Item.phbsplMinorIllus]{Illusione minore}. Inoltre, l’incantesimo @UUID[Compendium.dnd5e.spells24.Item.phbsplSpeakwithA]{Parlare con gli animali} è sempre considerato come preparato. Può lanciarlo senza consumare uno slot incantesimo un numero di volte pari al suo bonus di competenza e riacquista tutti gli usi spesi al termine di un riposo lungo. Può anche lanciare l’incantesimo usando uno qualsiasi degli slot incantesimo a sua disposizione.</p><section id=\"secret-CwVBuqSGI27gl6R9\" class=\"secret\"><p><strong>Nota per Foundry</strong></p><p>Gli utilizzi gratuiti dell’incantesimo sono già inclusi nella voce dell’incantesimo.</p></section>"
+      "description": "<p>Il personaggio conosce il trucchetto @UUID[Compendium.dnd5e.spells24.Item.phbsplMinorIllus]{Illusione minore}. Inoltre, l’incantesimo @UUID[Compendium.dnd5e.spells24.Item.phbsplSpeakwithA]{Parlare con gli animali} è sempre considerato come preparato. Può lanciarlo senza consumare uno slot incantesimo un numero di volte pari al suo bonus di competenza e riacquista tutti gli usi spesi al termine di un riposo lungo. Può anche lanciare l’incantesimo usando uno qualsiasi degli slot incantesimo a sua disposizione.</p><section id=\"secret-CwVBuqSGI27gl6R9\" class=\"secret\"><p><strong>Nota per Foundry</strong></p><p>Gli utilizzi gratuiti dell’incantesimo sono già inclusi nella voce dell’incantesimo.</p></section>",
+      "requirements": "Gnomo",
+      "advancement": {
+        "5ENIyYfAxcpuh426": {
+          "name": "Trucchetto"
+        },
+        "KIOe7GcuEGboouMQ": {
+          "name": "Incantesimo"
+        }
+      }
     },
     "phbsptFrostsChil": {
       "name": "Brivido gelante",
-      "description": "<p>Quando il personaggio colpisce un bersaglio con un tiro per colpire e gli infligge dei danni, può anche infliggergli 1d6 danni da freddo e ridurne la velocità di 3 metri fino all’inizio del proprio turno successivo.</p><section id=\"secret-jxuUuY0r33aiP0zL\" class=\"secret\"><p><strong>Nota per Foundry</strong></p><p>Questa caratteristica include un Active Effect che può essere utilizzato per il tracciamento e riduce la velocità del bersaglio di 3 metri.</p></section>"
+      "description": "<p>Quando il personaggio colpisce un bersaglio con un tiro per colpire e gli infligge dei danni, può anche infliggergli 1d6 danni da freddo e ridurne la velocità di 3 metri fino all’inizio del proprio turno successivo.</p><section id=\"secret-jxuUuY0r33aiP0zL\" class=\"secret\"><p><strong>Nota per Foundry</strong></p><p>Questa caratteristica include un Active Effect che può essere utilizzato per il tracciamento e riduce la velocità del bersaglio di 3 metri.</p></section>",
+      "effects": {
+        "YHKgdj2KIbQRBZWW": {
+          "name": "Raffreddato"
+        }
+      }
     },
     "phbsptGiantAnces": {
       "name": "Discendenza gigantica",
@@ -152,7 +199,8 @@
     },
     "phbsptGnomishCun": {
       "name": "Astuzia gnomesca",
-      "description": "<p>Il personaggio dispone di vantaggio ai tiri salvezza su Intelligenza, Saggezza e Carisma.</p>"
+      "description": "<p>Il personaggio dispone di vantaggio ai tiri salvezza su Intelligenza, Saggezza e Carisma.</p>",
+      "requirements": "Gnomo"
     },
     "phbsptHalflingNi": {
       "name": "Agilità halfling",
@@ -160,7 +208,8 @@
     },
     "phbsptHighElfLin": {
       "name": "Lignaggio elfico, Elfo Alto",
-      "description": "<p>Come parte di un lignaggio, il personaggio è dotato di abilità soprannaturali.</p><p>Quando raggiunge i livelli 3 e 5, apprende un incantesimo di livello superiore, come mostrato nella tabella. Tale incantesimo è sempre considerato come preparato. Può lanciarlo una volta senza consumare uno slot incantesimo e ne recupera l’utilizzo in questo modo dopo aver completato un riposo lungo. Può anche lanciarlo usando gli slot incantesimo a sua disposizione del livello appropriato. La caratteristica da incantatore del personaggio può essere Intelligenza, Saggezza o Carisma per gli incantesimi lanciati con questo tratto (decidi l’abilità quando scegli il lignaggio).</p><table><caption>Lignaggio Elfo Alto</caption><thead><tr><td>Livello 1</td><td>Livello 3</td><td>Livello 5</td></tr></thead><tbody><tr><td>Il personaggio conosce il trucchetto @UUID[Compendium.dnd5e.spells24.Item.phbsplPrestidigi]{Prestidigitazione}. Ogni volta che completa un riposo lungo, può sostituirlo con un altro trucchetto dalla lista degli incantesimi del mago.</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplDetectMagi]{Individuazione del magico}</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplMistyStep0]{Passo velato}</td></tr></tbody></table><section class=\"secret\" id=\"secret-9CEnkbCgcLTJ03JL\"><p><strong>Nota per Foundry</strong></p><p>Le caratteristiche e gli incantesimi pertinenti verranno assegnati automaticamente quando selezioni la specie e man mano che il personaggio sale di livello.</p></section>"
+      "description": "<p>Come parte di un lignaggio, il personaggio è dotato di abilità soprannaturali.</p><p>Quando raggiunge i livelli 3 e 5, apprende un incantesimo di livello superiore, come mostrato nella tabella. Tale incantesimo è sempre considerato come preparato. Può lanciarlo una volta senza consumare uno slot incantesimo e ne recupera l’utilizzo in questo modo dopo aver completato un riposo lungo. Può anche lanciarlo usando gli slot incantesimo a sua disposizione del livello appropriato. La caratteristica da incantatore del personaggio può essere Intelligenza, Saggezza o Carisma per gli incantesimi lanciati con questo tratto (decidi l’abilità quando scegli il lignaggio).</p><table><caption>Lignaggio Elfo Alto</caption><thead><tr><td>Livello 1</td><td>Livello 3</td><td>Livello 5</td></tr></thead><tbody><tr><td>Il personaggio conosce il trucchetto @UUID[Compendium.dnd5e.spells24.Item.phbsplPrestidigi]{Prestidigitazione}. Ogni volta che completa un riposo lungo, può sostituirlo con un altro trucchetto dalla lista degli incantesimi del mago.</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplDetectMagi]{Individuazione del magico}</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplMistyStep0]{Passo velato}</td></tr></tbody></table><section class=\"secret\" id=\"secret-9CEnkbCgcLTJ03JL\"><p><strong>Nota per Foundry</strong></p><p>Le caratteristiche e gli incantesimi pertinenti verranno assegnati automaticamente quando selezioni la specie e man mano che il personaggio sale di livello.</p></section>",
+      "requirements": "Elfo"
     },
     "phbsptHillsTumbl": {
       "name": "Forza della collina",
@@ -172,15 +221,26 @@
     },
     "phbsptKeenSenses": {
       "name": "Sensi acuti",
-      "description": "<p>Il personaggio ha competenza nelle abilità Intuizione, Percezione o Sopravvivenza.</p><section id=\"secret-Tecxufp7EFDVqTEY\" class=\"secret\"><p><strong>Nota per Foundry</strong></p><p>La scelta dell’abilità verrà richiesta dopo aver selezionato questa specie.</p></section>"
+      "description": "<p>Il personaggio ha competenza nelle abilità Intuizione, Percezione o Sopravvivenza.</p><section id=\"secret-Tecxufp7EFDVqTEY\" class=\"secret\"><p><strong>Nota per Foundry</strong></p><p>La scelta dell’abilità verrà richiesta dopo aver selezionato questa specie.</p></section>",
+      "requirements": "Elfo"
     },
     "phbsptLargeForm0": {
       "name": "Forma Grande",
-      "description": "<p>A partire dal 5º livello, il personaggio può cambiare la propria taglia in Grande come azione bonus, purché si trovi in uno spazio sufficientemente ampio. La trasformazione dura 10 minuti o finché non la interrompe (nessuna azione richiesta). Per tutta la durata, dispone di vantaggio alle prove di Forza e la sua velocità aumenta di 3 metri. Dopo aver utilizzato questo tratto, non può riutilizzarlo prima di aver completato un riposo lungo.</p><section class=\"secret\" id=\"secret-MnS2QCGjgh6nXxEa\"><p><strong>Nota per Foundry</strong></p><p>Questa caratteristica include un Active Effect che automatizza l’aumento della velocità e il vantaggio alle prove di Forza.</p></section>"
+      "description": "<p>A partire dal 5º livello, il personaggio può cambiare la propria taglia in Grande come azione bonus, purché si trovi in uno spazio sufficientemente ampio. La trasformazione dura 10 minuti o finché non la interrompe (nessuna azione richiesta). Per tutta la durata, dispone di vantaggio alle prove di Forza e la sua velocità aumenta di 3 metri. Dopo aver utilizzato questo tratto, non può riutilizzarlo prima di aver completato un riposo lungo.</p><section class=\"secret\" id=\"secret-MnS2QCGjgh6nXxEa\"><p><strong>Nota per Foundry</strong></p><p>Questa caratteristica include un Active Effect che automatizza l’aumento della velocità e il vantaggio alle prove di Forza.</p></section>",
+      "activities": {
+        "5jJ0wfYo2b4k26Em": {
+          "name": "Ingrandire"
+        }
+      }
     },
     "phbsptLuck000000": {
       "name": "Fortuna",
-      "description": "<p>Quando il personaggio tira un 1 sul d20 di una prova con d20, può ritirare il dado e deve utilizzare il nuovo risultato.</p>"
+      "description": "<p>Quando il personaggio tira un 1 sul d20 di una prova con d20, può ritirare il dado e deve utilizzare il nuovo risultato.</p>",
+      "effects": {
+        "k1FDpZEBCHzRsFSA": {
+          "name": "Fortuna"
+        }
+      }
     },
     "phbsptNaturallyS": {
       "name": "Furtività innata",
@@ -188,7 +248,12 @@
     },
     "phbsptOtherworld": {
       "name": "Presenza ultraterrena",
-      "description": "<p>Il personaggio conosce il trucchetto @UUID[Compendium.dnd5e.spells24.Item.phbsplThaumaturg]{Taumaturgia}. Quando lo lancia sfruttando questo tratto, l’incantesimo utilizza la stessa caratteristica da incantatore impiegata per il tratto Retaggio immondo.</p><section id=\"secret-i3PjM9HLuO2Xcae7\" class=\"secret\"><p><strong>Nota per Foundry</strong></p><p>Quando questo incantesimo viene assegnato, sarà possibile scegliere la caratteristica da incantatore.</p></section>"
+      "description": "<p>Il personaggio conosce il trucchetto @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplThaumaturg]{Taumaturgia}. Quando lo lancia sfruttando questo tratto, l’incantesimo utilizza la stessa caratteristica da incantatore impiegata per il tratto Retaggio immondo.<em>Nota per Foundry</em>Quando questo incantesimo viene assegnato, sarà possibile scegliere la caratteristica da incantatore.</p>",
+      "advancement": {
+        "YENpPevreTnGrRVK": {
+          "name": "Trucchetto"
+        }
+      }
     },
     "phbsptPowerfulBu": {
       "name": "Costituzione robusta",
@@ -196,23 +261,43 @@
     },
     "phbsptRelentless": {
       "name": "Resistenza implacabile",
-      "description": "<p>Quando il personaggio viene ridotto a 0 punti ferita ma non ucciso sul colpo, può scegliere di scendere a 1 punto ferita invece. Dopo aver utilizzato questo tratto, non può riutilizzarlo prima di aver completato un riposo lungo.</p>"
+      "description": "<p>Quando il personaggio viene ridotto a 0 punti ferita ma non ucciso sul colpo, può scegliere di scendere a 1 punto ferita invece. Dopo aver utilizzato questo tratto, non può riutilizzarlo prima di aver completato un riposo lungo.</p>",
+      "requirements": "Orco"
     },
     "phbsptResourcefu": {
       "name": "Intraprendente",
-      "description": "<p>Il personaggio ottiene Ispirazione eroica ogni volta che completa un riposo lungo.</p>"
+      "description": "<p>Il personaggio ottiene Ispirazione eroica ogni volta che completa un riposo lungo.</p>",
+      "requirements": "Umano"
     },
     "phbsptRockGnomeL": {
       "name": "Lignaggio gnomesco, Rocce",
-      "description": "<p>Il personaggio conosce i trucchetti @UUID[Compendium.dnd5e.spells24.Item.phbsplMending000]{Riparare} e @UUID[Compendium.dnd5e.spells24.Item.phbsplPrestidigi]{Prestidigitazione}. Inoltre, può impiegare 10 minuti di lancio di <em>Prestidigitazione</em> per creare un minuscolo congegno meccanico (CA 5, 1 PF), come un giocattolo, un accendifuoco o un carillon. Quando crea il dispositivo, ne determina la funzione scegliendo uno degli effetti di <em>Prestidigitazione</em>; il congegno produce tale effetto ogni volta che il personaggio o un’altra creatura utilizza un’azione bonus per attivarlo a contatto. Se l’effetto selezionato presenta ulteriori opzioni, il personaggio ne sceglie una al momento della creazione del congegno. Per esempio, se seleziona l’effetto di accensione-spegnimento, decide se il dispositivo accende o spegne il fuoco; il congegno non può eseguire entrambe le funzioni. Il personaggio può avere contemporaneamente fino a tre dispositivi di questo tipo. Ciascuno si smantella 8 ore dopo la sua creazione o quando il personaggio lo smantella con un’azione di Contatto o Utilizzo.</p>"
+      "description": "<p>Il personaggio conosce i trucchetti @UUID[Compendium.dnd5e.spells24.Item.phbsplMending000]{Riparare} e @UUID[Compendium.dnd5e.spells24.Item.phbsplPrestidigi]{Prestidigitazione}. Inoltre, può impiegare 10 minuti di lancio di <em>Prestidigitazione</em> per creare un minuscolo congegno meccanico (CA 5, 1 PF), come un giocattolo, un accendifuoco o un carillon. Quando crea il dispositivo, ne determina la funzione scegliendo uno degli effetti di <em>Prestidigitazione</em>; il congegno produce tale effetto ogni volta che il personaggio o un’altra creatura utilizza un’azione bonus per attivarlo a contatto. Se l’effetto selezionato presenta ulteriori opzioni, il personaggio ne sceglie una al momento della creazione del congegno. Per esempio, se seleziona l’effetto di accensione-spegnimento, decide se il dispositivo accende o spegne il fuoco; il congegno non può eseguire entrambe le funzioni. Il personaggio può avere contemporaneamente fino a tre dispositivi di questo tipo. Ciascuno si smantella 8 ore dopo la sua creazione o quando il personaggio lo smantella con un’azione di Contatto o Utilizzo.</p>",
+      "requirements": "Gnomo",
+      "advancement": {
+        "RNvJhB97kaJrZTfU": {
+          "name": "Trucchetti"
+        }
+      }
     },
     "phbsptSkillful00": {
       "name": "Pluriabilità",
-      "description": "<p>Il personaggio acquisisce competenza in un’abilità a sua scelta.</p><section id=\"secret-lvP62g2xTxkz2VN3\" class=\"secret\"><p><strong>Nota per Foundry</strong></p><p>La scelta dell’abilità verrà richiesta quando si seleziona questa specie.</p></section>"
+      "description": "<p>Il personaggio acquisisce competenza in un’abilità a sua scelta.</p><section id=\"secret-lvP62g2xTxkz2VN3\" class=\"secret\"><p><strong>Nota per Foundry</strong></p><p>La scelta dell’abilità verrà richiesta quando si seleziona questa specie.</p></section>",
+      "requirements": "Umano"
     },
     "phbsptStonecunni": {
       "name": "Esperto minatore",
-      "description": "<p>Come azione bonus, il personaggio ottiene percezione tellurica con un raggio di 18 metri per 10 minuti. Per poterla utilizzare deve trovarsi su una superficie di pietra o toccarla; la pietra può essere naturale o lavorata. Il personaggio può utilizzare questa azione bonus un numero di volte pari al valore del suo bonus di competenza, recuperando tutti gli utilizzi spesi quando completa un riposo lungo.</p><section class=\"secret\" id=\"secret-7BtT80083mC3Eavg\"><p><strong>Nota per Foundry</strong></p><p>Questa caratteristica include gli utilizzi limitati e un Active Effect che conferisce percezione tellurica con un raggio di 18 metri. Non aggiorna automaticamente le impostazioni di visione del Token.</p></section>"
+      "description": "<p>Come azione bonus, il personaggio ottiene percezione tellurica con un raggio di 18 metri per 10 minuti. Per poterla utilizzare deve trovarsi su una superficie di pietra o toccarla; la pietra può essere naturale o lavorata. Il personaggio può utilizzare questa azione bonus un numero di volte pari al valore del suo bonus di competenza, recuperando tutti gli utilizzi spesi quando completa un riposo lungo.</p><section class=\"secret\" id=\"secret-7BtT80083mC3Eavg\"><p><strong>Nota per Foundry</strong></p><p>Questa caratteristica include gli utilizzi limitati e un Active Effect che conferisce percezione tellurica con un raggio di 18 metri. Non aggiorna automaticamente le impostazioni di visione del Token.</p></section>",
+      "requirements": "Nano",
+      "activities": {
+        "NTjnXm1AYqdOUJOB": {
+          "name": "Esperto minatore"
+        }
+      },
+      "effects": {
+        "SAbuNo2AO3XXtkdv": {
+          "name": "Esperto minatore"
+        }
+      }
     },
     "phbsptStonesEndu": {
       "name": "Resistenza della pietra",
@@ -224,15 +309,78 @@
     },
     "phbsptTrance0000": {
       "name": "Trance",
-      "description": "<p>Il personaggio non ha bisogno di dormire e la magia non può farlo addormentare. Può completare un riposo lungo in 4 ore rimanendo in uno stato di trance meditativa, durante il quale resta cosciente.</p>"
+      "description": "<p>Il personaggio non ha bisogno di dormire e la magia non può farlo addormentare. Può completare un riposo lungo in 4 ore rimanendo in uno stato di trance meditativa, durante il quale resta cosciente.</p>",
+      "requirements": "Elfo"
     },
     "phbsptVersatile0": {
       "name": "Versatile",
-      "description": "<p>Il personaggio ottiene un @UUID[Compendium.dnd5e.content24.JournalEntry.phbFeats00000000.JournalEntryPage.otAeQs0TLHYIBNuj]{talento Origini} a sua scelta. @UUID[Compendium.dnd5e.feats24.Item.phbftSkilled0000]{Abile} è consigliato.</p><section id=\"secret-9E1yve6WHohyBage\" class=\"secret\"><p><strong>Nota per Foundry</strong></p><p>La scelta del talento verrà richiesta quando si seleziona questa specie.</p></section>"
+      "description": "<p>Il personaggio ottiene un @UUID[Compendium.dnd5e.content24.JournalEntry.phbFeats00000000.JournalEntryPage.otAeQs0TLHYIBNuj]{talento Origini} a sua scelta. @UUID[Compendium.dnd5e.feats24.Item.phbftSkilled0000]{Abile} è consigliato.</p><section id=\"secret-9E1yve6WHohyBage\" class=\"secret\"><p><strong>Nota per Foundry</strong></p><p>La scelta del talento verrà richiesta quando si seleziona questa specie.</p></section>",
+      "requirements": "Umano"
     },
     "phbsptWoodElfLin": {
       "name": "Lignaggio elfico, Elfo dei Boschi",
-      "description": "<p>Come parte di un lignaggio, il personaggio è dotato di abilità soprannaturali.</p><p>Quando raggiunge i livelli 3 e 5, apprende un incantesimo di livello superiore, come mostrato nella tabella. Tale incantesimo è sempre considerato come preparato. Può lanciarlo una volta senza consumare uno slot incantesimo e ne recupera l’utilizzo in questo modo dopo aver completato un riposo lungo. Può anche lanciarlo usando gli slot incantesimo a sua disposizione del livello appropriato. La caratteristica da incantatore del personaggio può essere Intelligenza, Saggezza o Carisma per gli incantesimi lanciati con questo tratto (decidi l’abilità quando scegli il lignaggio).</p><table><caption>Lignaggio Elfo dei Boschi</caption><thead><tr><td>Livello 1</td><td>Livello 3</td><td>Livello 5</td></tr></thead><tbody><tr><td>La velocità del personaggio aumenta a 10,5 metri. Inoltre, conosce il trucchetto @UUID[Compendium.dnd5e.spells24.Item.phbsplDruidcraft]{Artificio druidico}.</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplLongstride]{Passo veloce}</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplPasswithou]{Passare senza tracce}</td></tr></tbody></table><section class=\"secret\" id=\"secret-9CEnkbCgcLTJ03JL\"><p><strong>Nota per Foundry</strong></p><p>Le caratteristiche e gli incantesimi pertinenti verranno assegnati automaticamente quando selezioni la specie e man mano che il personaggio sale di livello.</p></section>"
+      "description": "<p>Come parte di un lignaggio, il personaggio è dotato di abilità soprannaturali.</p><p>Quando raggiunge i livelli 3 e 5, apprende un incantesimo di livello superiore, come mostrato nella tabella. Tale incantesimo è sempre considerato come preparato. Può lanciarlo una volta senza consumare uno slot incantesimo e ne recupera l’utilizzo in questo modo dopo aver completato un riposo lungo. Può anche lanciarlo usando gli slot incantesimo a sua disposizione del livello appropriato. La caratteristica da incantatore del personaggio può essere Intelligenza, Saggezza o Carisma per gli incantesimi lanciati con questo tratto (decidi l’abilità quando scegli il lignaggio).</p><table><caption>Lignaggio Elfo dei Boschi</caption><thead><tr><td>Livello 1</td><td>Livello 3</td><td>Livello 5</td></tr></thead><tbody><tr><td>La velocità del personaggio aumenta a 10,5 metri. Inoltre, conosce il trucchetto @UUID[Compendium.dnd5e.spells24.Item.phbsplDruidcraft]{Artificio druidico}.</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplLongstride]{Passo veloce}</td><td>@UUID[Compendium.dnd5e.spells24.Item.phbsplPasswithou]{Passare senza tracce}</td></tr></tbody></table><section class=\"secret\" id=\"secret-9CEnkbCgcLTJ03JL\"><p><strong>Nota per Foundry</strong></p><p>Le caratteristiche e gli incantesimi pertinenti verranno assegnati automaticamente quando selezioni la specie e man mano che il personaggio sale di livello.</p></section>",
+      "requirements": "Elfo"
+    },
+    "phbspElf00000000": {
+      "_id": "phbspElf00000000",
+      "name": "Elfo"
+    },
+    "phbspGnome000000": {
+      "_id": "phbspGnome000000",
+      "name": "Gnomo"
+    },
+    "phbsptDrgAncBlac": {
+      "_id": "phbsptDrgAncBlac",
+      "requirements": "Dragonide"
+    },
+    "phbsptDrgAncBlue": {
+      "_id": "phbsptDrgAncBlue",
+      "requirements": "Dragonide"
+    },
+    "phbsptDrgAncBras": {
+      "_id": "phbsptDrgAncBras",
+      "requirements": "Dragonide"
+    },
+    "phbsptDrgAncBron": {
+      "_id": "phbsptDrgAncBron",
+      "requirements": "Dragonide"
+    },
+    "phbsptDrgAncCopp": {
+      "_id": "phbsptDrgAncCopp",
+      "requirements": "Dragonide"
+    },
+    "phbsptDraconiAnc": {
+      "_id": "phbsptDraconiAnc",
+      "name": "Discendenza Draconica"
+    },
+    "phbsptDrgAncGold": {
+      "_id": "phbsptDrgAncGold",
+      "requirements": "Dragonide"
+    },
+    "phbsptDrgAncGree": {
+      "_id": "phbsptDrgAncGree",
+      "requirements": "Dragonide"
+    },
+    "phbsptDrgAncRed0": {
+      "_id": "phbsptDrgAncRed0",
+      "requirements": "Dragonide"
+    },
+    "phbsptDrgAncSilv": {
+      "_id": "phbsptDrgAncSilv",
+      "requirements": "Dragonide"
+    },
+    "phbsptDrgAncWhit": {
+      "_id": "phbsptDrgAncWhit",
+      "requirements": "Dragonide"
+    },
+    "phbsptElvenLinea": {
+      "_id": "phbsptElvenLinea",
+      "requirements": "Elfo"
+    },
+    "phbsptGnomishLin": {
+      "_id": "phbsptGnomishLin",
+      "requirements": "Gnomo"
     }
   }
 }
