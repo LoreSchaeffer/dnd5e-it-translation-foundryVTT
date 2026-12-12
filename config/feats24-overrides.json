@@ -1,0 +1,36 @@
+{
+  "feats24": {
+    "phbBoonofFate000": {
+      "system.activities.BSFYZ98EvNknWsaE.name": "Migliora il Fato",
+      "system.activities.BSFYZ98EvNknWsaE.roll.name": "Bonus/Penalità"
+    },
+    "phbBoonofSpellRe": {
+      "system.description.value": "<p>Il personaggio ottiene i seguenti benefici.</p><p><strong>Incremento dei punteggi di caratteristica.</strong> Il suo punteggio di Intelligenza, Saggezza o Carisma aumenta di 1, fino a un massimo di 30.</p><p><strong>Lancio libero.</strong> Quando lancia un incantesimo con uno slot incantesimo di livello 1–4, tira [[/r 1d4]]. Se il risultato corrisponde al livello dello slot, questo non viene consumato.</p><section class=\"secret\" id=\"secret-KMAFFZCOzi6Cuemh\"><p><strong>Nota Foundry</strong></p><p>Se il risultato corrisponde, deseleziona l'opzione di Consumo quando utilizzi l'incantesimo.</p></section>",
+      "system.activities.mN72GMXgdNXQJhJN.name": "Tiro Lancio Libero",
+      "system.activities.mN72GMXgdNXQJhJN.roll.name": "Tiro"
+    },
+    "phbBoonoftheNigh": {
+      "system.description.value": "<p>Il personaggio ottiene i seguenti benefici.</p><p><strong>Incremento dei punteggi di caratteristica.</strong> Il punteggio di una sua caratteristica a scelta aumenta di 1, fino a un massimo di 30.</p><p><strong>Fusione con le ombre.</strong> Finché si trova in un'area di luce fioca o oscurità, può conferire a se stesso la condizione &amp;Reference[Invisible] come azione bonus. La condizione termina immediatamente dopo che il personaggio effettua un'azione, un'azione bonus o una reazione.</p><p><strong>Forma d'ombra.</strong> Finché si trova in un'area di luce fioca o oscurità, ha resistenza a tutti i danni, tranne quelli psichici e radiosi.</p><section id=\"secret-fpWHPSTNYUeGtg0w\" class=\"secret\"><p><strong>Nota Foundry</strong></p><p>L'Effetto Attivo <strong>Dono dello Spirito Notturno</strong> di questo talento include le resistenze, ma deve essere attivato/disattivato nella scheda Effetti della scheda personaggio.</p><p>L'attività <strong>Fusione con le ombre</strong> include un Effetto Attivo che applica la condizione Invisibile.</p></section>",
+      "system.activities.z2BNb47xtdCmqViA.name": "Fusione con le Ombre",
+      "effects[f6JofmGpxquX9bqb].name": "Dono dello Spirito Notturno",
+      "effects[Zusz9sywPycPxb1N].name": "Fuso con le Ombre"
+    },
+    "phbBoonofTruesig": {
+      "effects[IY36CpEENqnz03c5].name": "Dono della Vista Pura"
+    },
+    "phbfstArchery000": {
+      "effects[kigkIjyf2OGWqdVU].name": "Stile di Tiro"
+    },
+    "phbftGrappler000": {
+      "system.description.value": "<p>Il personaggio ottiene i seguenti benefici.</p><p><strong>Incremento dei punteggi di caratteristica.</strong> Il suo punteggio di Forza o Destrezza aumenta di 1, fino a un massimo di 20.</p><p><strong>Colpisci e afferra.</strong> Quando il personaggio colpisce una creatura con un colpo senz'armi come parte dell'azione di Attacco nel proprio turno, può usare sia l'opzione Danni sia l'opzione Presa. Può usare questo beneficio solo una volta per turno.</p><p><strong>Attacco con vantaggio.</strong> Il personaggio dispone di vantaggio ai tiri per colpire contro una creatura &amp;Reference[Grappled] da lui.</p><p><strong>Lottatore rapido.</strong> Il personaggio non deve spendere movimento extra per spostare una creatura da lui afferrata se questa è della sua stessa taglia o inferiore.</p><section class=\"secret\" id=\"secret-LAjjGo55LPacAy8v\"><p><strong>Nota Foundry</strong></p><p>Il vantaggio non è automatizzato.</p></section>",
+      "system.requirements": "Forza o Destrezza 13+"
+    },
+    "phbftAlert000000": {
+      "effects[uvZy4Zzi0oPd54qs].name": "Allerta"
+    },
+    "phbftMagicInitia": {
+      "system.advancement[ElkyDafWSUXOkPdJ].title": "Due Trucchetti",
+      "system.advancement[ZbKHs2FVCkJVNW8p].title": "Incantesimo di 1° Livello"
+    }
+  }
+}
