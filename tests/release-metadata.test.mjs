@@ -6,13 +6,13 @@ import test from "node:test";
 const ROOT = path.resolve(import.meta.dirname, "..");
 const REPOSITORY_URL = "https://github.com/LoreSchaeffer/dnd5e-it-translation-foundryVTT";
 const MANIFEST_URL = `${REPOSITORY_URL}/releases/latest/download/module.json`;
-const DOWNLOAD_URL = `${REPOSITORY_URL}/releases/download/v3.1.0/module.zip`;
+const DOWNLOAD_URL = `${REPOSITORY_URL}/releases/download/v3.1.1/module.zip`;
 const OLD_MANIFEST_URL = "https://github.com/LuckyFrico/dnd5e-it-translation-foundryVTT/releases/latest/download/module.json";
 
-test("manifest publishes version 3.1.0 from the LoreSchaeffer fork", async () => {
+test("manifest publishes version 3.1.1 from the LoreSchaeffer fork", async () => {
   const manifest = JSON.parse(await readFile(path.join(ROOT, "module.json"), "utf8"));
 
-  assert.equal(manifest.version, "3.1.0");
+  assert.equal(manifest.version, "3.1.1");
   assert.equal(manifest.url, REPOSITORY_URL);
   assert.equal(manifest.manifest, MANIFEST_URL);
   assert.equal(manifest.download, DOWNLOAD_URL);
