@@ -1,6 +1,6 @@
 const DISTANCE_FIELDS = Object.freeze(["burrow", "climb", "fly", "swim", "walk"]);
 const SENSE_FIELDS = Object.freeze(["blindsight", "darkvision", "tremorsense", "truesight"]);
-const TEMPLATE_FIELDS = Object.freeze(["size", "width"]);
+const TEMPLATE_FIELDS = Object.freeze(["size", "width", "height"]);
 
 function roundToTwoDecimals(value) {
   return Math.round((value + Number.EPSILON) * 100) / 100;
@@ -34,21 +34,39 @@ function distanceConverter(units) {
   return null;
 }
 
-function convertFields(value, fields, sourceUnits, includeUnits) {
+function convertFields(value, fields, sourceUnits, includeUnits, formulas = false) {
   if (!value || typeof value !== "object" || Array.isArray(value)) return value;
   const conversion = distanceConverter(sourceUnits);
   if (!conversion) return value;
 
+  if (formulas && fields.some(field => {
+    const original = value[field];
+    if (typeof original !== "string" || !original.trim()) return false;
+    const references = original.match(/@[\w.]+/g) ?? [];
+    if (references.some(reference => !["@item.level", "@scaling", "@scaling.increase"].includes(reference))) {
+      return true;
+    }
+    if (Number.isFinite(Number(original))) return false;
+    return !/^(?=.*[+*/@()\-])[\w\s.@+*/(),\-]+$/.test(original);
+  })) return value;
+
   const converted = { ...value };
   for (const field of fields) {
-    if (Object.hasOwn(value, field)) converted[field] = conversion.convert(value[field]);
+    if (!Object.hasOwn(value, field)) continue;
+    const original = value[field];
+    const result = conversion.convert(original);
+    if (formulas && typeof original === "string" && original.trim() && result === original
+      && /^(?=.*[+*/@()\-])[\w\s.@+*/(),\-]+$/.test(original)) {
+      const factor = sourceUnits === "ft" ? 0.3 : 1.5;
+      converted[field] = `(${original}) * ${factor}`;
+    } else converted[field] = result;
   }
   if (includeUnits) converted.units = conversion.units;
   return converted;
 }
 
 export function convertRange(range) {
-  return convertFields(range, ["value", "long"], range?.units, true);
+  return convertFields(range, ["value", "long"], range?.units, true, true);
 }
 
 export function convertMovement(movement) {
@@ -61,7 +79,7 @@ export function convertSenses(senses, fallbackUnits) {
 }
 
 export function convertTemplate(template) {
-  return convertFields(template, TEMPLATE_FIELDS, template?.units, true);
+  return convertFields(template, TEMPLATE_FIELDS, template?.units, true, true);
 }
 
 function readFlag(document, scope, key) {
@@ -114,15 +132,57 @@ export function buildItemMetricUpdate(item) {
   if (!item || blocksConversion(item)) return null;
 
   const updates = {};
-  const range = item.system?.range;
+  const system = item._source?.system ?? item.system;
+  const range = system?.range;
   const convertedRange = convertRange(range);
   if (convertedRange !== range) updates["system.range"] = convertedRange;
 
-  const template = item.system?.target?.template;
+  const template = system?.target?.template;
   const convertedTemplate = convertTemplate(template);
   if (convertedTemplate !== template) updates["system.target.template"] = convertedTemplate;
 
+  const activities = system?.activities;
+  if (activities && typeof activities === "object" && !Array.isArray(activities)) {
+    for (const [id, activity] of Object.entries(activities)) {
+      const range = activity.range;
+      const convertedRange = convertRange(range);
+      if (convertedRange !== range) updates[`system.activities.${id}.range`] = convertedRange;
+
+      const template = activity.target?.template;
+      const convertedTemplate = convertTemplate(template);
+      if (convertedTemplate !== template) updates[`system.activities.${id}.target.template`] = convertedTemplate;
+    }
+  }
+
   return Object.keys(updates).length ? updates : null;
+}
+
+/** Apply metric dimensions to Babele's translation payload before it is merged. */
+export function convertBabeleItemDimensions(source, translated) {
+  if (!source?.system || !translated || typeof translated !== "object") return false;
+  const system = foundry.utils.mergeObject(source.system, translated.system ?? {}, { inplace: false });
+  const updates = buildItemMetricUpdate({ system });
+  if (!updates) return false;
+
+  for (const [path, value] of Object.entries(updates)) {
+    foundry.utils.setProperty(translated, path, value);
+  }
+  return true;
+}
+
+export function convertBabeleDocumentDimensions({ metadata, source, translated }) {
+  if (metadata?.type === "Item") return convertBabeleItemDimensions(source, translated);
+  if (metadata?.type !== "Actor" || !Array.isArray(source?.items)) return false;
+
+  const items = Array.isArray(translated.items) ? translated.items : structuredClone(source.items);
+  const originals = new Map(source.items.map(item => [item._id, item]));
+  let changed = false;
+  for (const item of items) {
+    const original = originals.get(item._id);
+    if (original && convertBabeleItemDimensions(original, item)) changed = true;
+  }
+  if (changed) translated.items = items;
+  return changed;
 }
 
 export function buildSceneMetricUpdate(scene) {
@@ -136,12 +196,26 @@ export function buildSceneMetricUpdate(scene) {
   };
 }
 
+function itemHasUnresolvedDimensions(item) {
+  const system = item._source?.system ?? item.system;
+  const activities = system?.activities;
+  const objects = [system, ...(activities && typeof activities === "object" ? Object.values(activities) : [])];
+  return objects.some(object => {
+    const range = object?.range;
+    const template = object?.target?.template;
+    return (distanceConverter(range?.units) && convertRange(range) === range)
+      || (distanceConverter(template?.units) && convertTemplate(template) === template);
+  });
+}
+
 async function applyMetricUpdate(document, buildUpdate) {
   const updates = buildUpdate(document);
   if (!updates) return false;
 
   await document.update(updates);
-  await document.setFlag("dnd5e-it-translation", "converted", true);
+  if (buildUpdate !== buildItemMetricUpdate || !itemHasUnresolvedDimensions(document)) {
+    await document.setFlag("dnd5e-it-translation", "converted", true);
+  }
   return true;
 }
 

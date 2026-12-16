@@ -1,0 +1,58 @@
+{
+  "classes24": {
+    "phbrgrDeftExplor": {
+      "system.description.value": "<p>Grazie ai propri viaggi, il personaggio ottiene i benefici seguenti.</p><p><em><strong>Maestria.</strong></em> Il personaggio sceglie una delle abilità in cui è competente e in cui non possiede Maestria. Ottiene Maestria in quell'abilità.</p><p><em><strong>Lingue.</strong></em> Il personaggio conosce due lingue a sua scelta tra quelle delle tabelle delle lingue nel capitolo 2.</p>"
+    },
+    "phbrgrExpertise0": {
+      "system.description.value": "<p>Il personaggio sceglie due abilità in cui è competente e in cui non possiede Maestria. Ottiene Maestria in quelle abilità.</p>"
+    },
+    "phbrgrFavoredEne": {
+      "system.description.value": "<p>Il personaggio ha sempre preparato l'incantesimo @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplHuntersMar]{Marchio del Cacciatore}. Può lanciarlo due volte senza spendere uno slot incantesimo e recupera tutti gli utilizzi spesi di questa capacità al termine di un riposo lungo.</p><p>Il numero di volte in cui può lanciare l'incantesimo senza uno slot aumenta quando raggiunge determinati livelli da ranger, come indicato nella colonna Nemico Prescelto della tabella dei privilegi del ranger.</p>"
+    },
+    "phbrgrFeralSense": {
+      "system.description.value": "<p>Il legame del personaggio con le forze della natura gli conferisce &amp;Reference[Blindsight] entro un raggio di 9 metri.</p>"
+    },
+    "phbrgrFightingSt": {
+      "system.description.value": "<p>Il personaggio ottiene un talento Stile di Combattimento a sua scelta. Anziché scegliere uno di quei talenti, può scegliere l'opzione seguente.</p><p>@Embed[Compendium.dnd5e.classes24.Item.phbfstDruidicWar caption=false nameStyle=inline]</p>"
+    },
+    "phbrgrNaturesVei": {
+      "system.description.value": "<p>Il personaggio invoca gli spiriti della natura per nascondersi magicamente. Come azione bonus, può conferire a se stesso la condizione &amp;Reference[Invisible apply=false] fino alla fine del proprio turno successivo.</p><p>Può usare questo privilegio un numero di volte pari al proprio modificatore di Saggezza (minimo una volta) e recupera tutti gli utilizzi spesi al termine di un riposo lungo.</p>"
+    },
+    "phbrgrRoving0000": {
+      "system.description.value": "<p>La velocità del personaggio aumenta di 3 metri mentre non indossa un'armatura pesante. Ottiene inoltre una velocità di scalata e una velocità di nuoto pari alla propria velocità.</p><section class=\"secret\" id=\"secret-XnQYiG0fJWJSHkQw\"><p><strong>Nota per Foundry</strong></p><p>Questo privilegio include un Effetto Attivo che può essere disattivato quando il personaggio indossa un'armatura pesante.</p></section>"
+    },
+    "phbrgrTireless00": {
+      "system.description.value": "<p>Le forze primordiali sostengono ora il personaggio nei suoi viaggi, conferendogli i seguenti benefici.</p><p>@Embed[Compendium.dnd5e.classes24.Item.phbrgrTireless00.Activity.T17ZXCxvxeDwPoz5 caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd5e.classes24.Item.phbrgrTireless00.Activity.y2cSZJxteG7Yew0u caption=false cite=false nameStyle=inline]</p>"
+    },
+    "phbrgrHunter0000": {
+      "system.description.value": "<div class=\"item-entry-details\"><p class=\"item-entry-tag\">Proteggere la Natura e le Persone dalla Distruzione</p></div><p>Il personaggio insegue le prede nelle terre selvagge e altrove, usando le proprie capacità di Cacciatore per proteggere ovunque la natura e le persone dalle forze che vorrebbero distruggerle.</p><p class=\"hide-in-embed\"><em>@UUID[Compendium.dnd5e.content24.JournalEntry.phbRanger0000000.JournalEntryPage.80h94evzbL3MwLk1]{Dettagli della Sottoclasse}</em></p>"
+    },
+    "phbrgrDefensiveT": {
+      "system.description.value": "<p>Il personaggio ottiene una delle seguenti opzioni di privilegio a sua scelta. Ogni volta che completa un riposo breve o lungo, può sostituire l'opzione scelta con l'altra.</p><p><em><strong>Fuggire all'Orda.</strong></em> Gli attacchi di opportunità contro il personaggio subiscono svantaggio.</p><p>@Embed[Compendium.dnd5e.classes24.Item.phbrgrDefensiveT.Activity.ioagLQG0o1axCBtr caption=false cite=false nameStyle=inline]</p><section id=\"secret-5BXeADNIjwRdwzBf\" class=\"secret\"><p><strong>Nota per Foundry</strong></p><p>Questo privilegio include un'attività <strong>Difesa dal Multiattacco</strong> con un Effetto Attivo che permette di tenere traccia di una creatura che subisce svantaggio contro il personaggio, ma non automatizza l'effetto.</p></section>"
+    },
+    "phbrgrSuperiorDe": {
+      "system.description.value": "<p>Quando subisce danni, il personaggio può usare una reazione per conferire a se stesso resistenza a quei danni e a qualsiasi altro danno dello stesso tipo fino alla fine del turno attuale.</p>"
+    },
+    "phbscrInnateSorc": {
+      "system.description.value": "<p>Un evento nel passato del personaggio ha lasciato su di lui un segno indelebile, infondendogli una magia fremente. Come azione bonus, può sprigionare quella magia per 1 minuto, durante il quale ottiene i seguenti benefici:</p><ul><li><p>La CD dei tiri salvezza contro i suoi incantesimi da stregone aumenta di 1.</p></li><li><p>Dispone di vantaggio ai tiri per colpire degli incantesimi da stregone che lancia.</p></li></ul><p>Può usare questo privilegio due volte e recupera tutti gli utilizzi spesi al termine di un riposo lungo.</p>"
+    },
+    "phbscrMetamagic0": {
+      "system.description.value": "<p>Poiché la sua magia scaturisce dall'interno, il personaggio può alterare gli incantesimi per adattarli alle proprie esigenze. Ottiene due opzioni di Metamagia a sua scelta tra le «Opzioni di Metamagia». Usa le opzioni scelte per modificare temporaneamente gli incantesimi che lancia. Per usare un'opzione deve spendere il numero di punti stregoneria indicato dal suo costo.</p><p>Quando lancia un incantesimo, può applicarvi una sola opzione di Metamagia, salvo indicazione diversa in una di esse.</p><p>Ogni volta che acquisisce un livello da stregone, può sostituire una delle proprie opzioni di Metamagia con una che non conosce. Ottiene altre due opzioni al livello 10 da stregone e altre due al livello 17.</p>"
+    },
+    "phbscrSorcerousR": {
+      "system.description.value": "<p>Quando completa un riposo breve, il personaggio può recuperare punti stregoneria spesi, fino a un numero massimo pari a metà del proprio livello da stregone (arrotondato per difetto). Una volta usato questo privilegio, non può farlo di nuovo fino al termine di un riposo lungo.</p>"
+    },
+    "phbscrSorceryInc": {
+      "system.description.value": "<p>Se ha esaurito gli utilizzi di Stregoneria Innata, il personaggio può usarla spendendo 2 punti stregoneria quando effettua l'azione bonus per attivarla.</p><p>Inoltre, mentre il privilegio Stregoneria Innata è attivo, può usare fino a due opzioni di Metamagia su ciascun incantesimo che lancia.</p>"
+    },
+    "phbscrDraconicSo": {
+      "system.description.value": "<div class=\"item-entry-details\"><p class=\"item-entry-tag\">Respirare la Magia dei Draghi</p></div><p>La magia innata del personaggio proviene dal dono di un drago. Forse un drago antico in punto di morte ha trasmesso parte del proprio potere magico al personaggio o a un suo antenato. Potrebbe aver assorbito magia in un luogo permeato dal potere dei draghi oppure aver maneggiato un tesoro sottratto a un'orda draconica e intriso di potere draconico. Potrebbe anche avere un drago tra i propri antenati.</p><p class=\"hide-in-embed\"><em>@UUID[Compendium.dnd5e.content24.JournalEntry.phbSorcerer00000.JournalEntryPage.h9Qhn4HyJyAnK5b9]{Dettagli della Sottoclasse}</em></p>"
+    },
+    "phbscrDraconicRe": {
+      "system.description.value": "<p>La magia nel corpo del personaggio manifesta i tratti fisici del suo dono draconico. Il suo massimo di punti ferita aumenta di 3 e aumenta di 1 ogni volta che acquisisce un altro livello da stregone.</p><p>Alcune parti del corpo sono inoltre ricoperte di scaglie simili a quelle di un drago. Finché non indossa un'armatura, la sua Classe Armatura base è pari a 10 più i modificatori di Destrezza e Carisma.</p>"
+    },
+    "phbscrDragonWing": {
+      "system.description.value": "<p>Come azione bonus, il personaggio può far comparire sulla propria schiena ali draconiche. Le ali durano 1 ora o finché non le congeda, senza bisogno di un'azione. Per la durata, il personaggio ha una velocità di volo di 18 metri.</p><p>Una volta usato questo privilegio, non può usarlo di nuovo fino al termine di un riposo lungo, a meno che non spenda 3 punti stregoneria, senza bisogno di un'azione, per recuperarne l'utilizzo.</p>"
+    }
+  }
+}

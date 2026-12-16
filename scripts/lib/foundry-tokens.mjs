@@ -5,8 +5,8 @@ function matches(text, expression, mapper = match => match[0]) {
 export function scanFoundryTokens(text) {
   const references = matches(
     text,
-    /@(UUID|Compendium|Embed|Check|Save|Damage|Template|Condition)\[([^\]]*)\](?:\{[^{}]*\})?/gi,
-    match => `@${match[1]}[${match[2]}]`
+    /(@(?:UUID|Compendium|Embed|Check|Save|Damage|Template|Condition)|&(?:amp;)?Reference)\[([^\]]*)\](?:\{[^{}]*\})?/gi,
+    match => `${match[1]}[${match[2]}]`
   );
   const inlineRolls = matches(text, /\[\[[\s\S]*?\]\]/g);
   const commands = matches(

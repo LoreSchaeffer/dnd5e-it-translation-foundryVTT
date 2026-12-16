@@ -1,0 +1,21 @@
+{
+  "actors24": {
+    "mmDarkmantle0000": {
+      "name": "Mantoscuro",
+      "prototypeToken.name": "Mantoscuro",
+      "items[mmCrush000000000].name": "Schiacciare",
+      "items[mmCrush000000000].system.description.value": "<p class=\"feature\">[[/attack extended]]. [[/damage average extended]] e il [[lookup @name lowercase]]{mostro} si attacca al bersaglio. Se il bersaglio è una creatura di taglia Media o inferiore e il [[lookup @name lowercase]]{mostro} disponeva di vantaggio al tiro per colpire, lo ricopre. Il bersaglio subisce la condizione &amp;Reference[Blinded apply=false] e sta &amp;Reference[suffocating apply=false]{soffocando} mentre il [[lookup @name lowercase]]{mostro} è attaccato in questo modo.</p><p class=\"feature\">Mentre è attaccato a un bersaglio, il [[lookup @name lowercase]]{mostro} può attaccare soltanto quel bersaglio ma dispone di vantaggio ai suoi tiri per colpire. La sua velocità diventa 0, non può beneficiare di alcun bonus alla velocità e si muove insieme al bersaglio.</p><p class=\"feature\">Una creatura può usare un'azione per cercare di staccare il [[lookup @name lowercase]]{mostro} da sé, riuscendoci se supera una prova [[/check format=long]]. Nel proprio turno, il [[lookup @name lowercase]]{mostro} può staccarsi spendendo 1,5 metri di movimento.</p>",
+      "items[mmCrush000000000].effects[xoOyjbkZSz44HMbD].name": "Accecato e Soffocante",
+      "items[mmCrush000000000].effects[xoOyjbkZSz44HMbD].description": "<p>Il bersaglio subisce la condizione &amp;Reference[Blinded apply=false] e sta &amp;Reference[suffocating apply=false]{soffocando} finché la creatura attaccante è attaccata a lui.</p>",
+      "items[mmCrush000000000].effects[ca1RtYs4i9JuL9sV].name": "Sé: Vantaggio agli Attacchi e Velocità 0",
+      "items[mmCrush000000000].effects[ca1RtYs4i9JuL9sV].description": "<p>Mentre è attaccato a un bersaglio, il [[lookup @name lowercase]]{mostro} può attaccare soltanto quel bersaglio ma dispone di vantaggio ai suoi tiri per colpire. La sua velocità diventa 0, non può beneficiare di alcun bonus alla velocità e si muove insieme al bersaglio.</p>"
+    },
+    "mmGrick000000000": {
+      "items[mmMultiattack000].system.activities.Ms63W7e3Mv2Margn.name": "Usa",
+      "items[mmMultiattack000].system.description.value": "<p>Il [[lookup @name lowercase]]{mostro} effettua un attacco [[/item Beak]] e un attacco [[/item Tentacles]].</p>",
+      "items[mmTentacles00000].name": "Tentacoli",
+      "items[mmTentacles00000].system.description.value": "<p class=\"feature\">[[/attack extended]]. [[/damage average extended]]. Se il bersaglio è una creatura di taglia Media o inferiore, subisce la condizione &amp;Reference[Grappled apply=false] (CD [[lookup @skills.ath.passive]] per liberarsi) da tutti e quattro i tentacoli.</p>",
+      "items[mmTentacles00000].effects[GyZrmzBP0NB8oRZI].description": "<p>Se il bersaglio è una creatura di taglia Media o inferiore, subisce la condizione &amp;Reference[Grappled apply=false] (CD della prova [[/check ability=str skill=ath format=long]] per liberarsi, vedi l'oggetto sorgente per la CD).</p>"
+    }
+  }
+}

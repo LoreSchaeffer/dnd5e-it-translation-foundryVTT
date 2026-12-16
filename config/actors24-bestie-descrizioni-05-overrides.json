@@ -1,0 +1,50 @@
+{
+  "actors24": {
+    "mmOctopus0000000": {
+      "name": "Piovra",
+      "items[phbaoiInkCloud1D].system.description.value": "<p><em>Innesco:</em> Una creatura termina il proprio turno entro 1,5 metri dalla piovra mentre questa è sott'acqua. <em>Risposta:</em> La piovra rilascia inchiostro che riempie un Cubo di 1,5 metri centrato su se stessa e si muove fino alla sua Velocità di Nuotare. Il Cubo è &amp;Reference[heavilyobscured] per 1 minuto o finché una forte corrente o un effetto simile non disperde l'inchiostro.</p>",
+      "items[phbaoiInkCloud1D].system.activities.dnd5eactivity000.name": "Oscurare Area",
+      "items[mmWaterBreathing].system.description.value": "<p>Il [[lookup @name lowercase]] può respirare soltanto sott'acqua.</p>",
+      "items[mmTentacles00000].effects[ALFBGlQz2ndsPVr1].description": "<p>Se il bersaglio è una creatura di taglia Media o inferiore, subisce la condizione &amp;Reference[Grappled apply=false] da tutti e quattro i tentacoli (CD per sfuggire [[/check ability=str skill=ath format=long]], vedi CD nell'elemento di origine).</p>"
+    },
+    "mmPiranha0000000": {
+      "prototypeToken.name": "Piranha",
+      "items[mmWaterBreathing].system.description.value": "<p>Il [[lookup @name lowercase]] può respirare soltanto sott'acqua.</p>",
+      "items[mmBite0000000000].system.description.value": "<p><em>Tiro per Colpire in Mischia:</em> [[/attack]] ([[lookup @activation.condition activity=xWlMeXFjELfSUWX9]]), portata [[lookup @range.value activity=xWlMeXFjELfSUWX9]] [[lookup @range.units activity=xWlMeXFjELfSUWX9]]. [[/damage average extended]].</p>"
+    },
+    "mmReefShark00000": {
+      "name": "Squalo di Scogliera",
+      "items[mmWaterBreathing].system.description.value": "<p>Il [[lookup @name lowercase]] può respirare soltanto sott'acqua.</p>",
+      "items[mmBite0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]].</p>"
+    },
+    "mmRhinoceros0000": {
+      "name": "Rinoceronte",
+      "items[mmGore0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage extended average]]. Se il bersaglio è una creatura [[lookup @target.affects.special activity=iBenqFiBu40bUxkH]] e il [[lookup @name lowercase]] si è mosso di almeno 6 metri in linea retta verso di esso immediatamente prima di colpirlo, il bersaglio subisce [[/damage 2d8 average type=piercing]] danni aggiuntivi e la condizione &amp;Reference[Prone apply=false].</p>"
+    },
+    "mmSabertoothedTi": {
+      "name": "Tigre dai Denti a Sciabola",
+      "items[mmMultiattack000].system.description.value": "<p>Il [[lookup @name lowercase]] effettua due attacchi [[/item .mmRend0000000000]].</p>",
+      "items[mmRend0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]].</p>"
+    },
+    "mmSeahorse000000": {
+      "name": "Cavalluccio Marino",
+      "prototypeToken.name": "Cavalluccio Marino",
+      "items[mmWaterBreathing].system.description.value": "<p>Il [[lookup @name lowercase]] può respirare soltanto sott'acqua. </p>"
+    },
+    "mmVenomousSnake0": {
+      "name": "Serpente Velenoso",
+      "prototypeToken.name": "Serpente Velenoso",
+      "items[mmBite0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]].</p>"
+    },
+    "mmVulture0000000": {
+      "name": "Avvoltoio",
+      "items[mmBeak0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]].</p>"
+    },
+    "mmGiantGoat00000": {
+      "items[mmRam00000000000].system.description.value": "<p class=\"feature\">[[/attack extended]]. [[/damage average extended]]. Se il bersaglio è una creatura [[lookup @target.affects.special activity=z58sUDUmqxECJgT3]] e il [[lookup @name lowercase]] si è mosso di almeno 6 metri in linea retta verso di esso immediatamente prima di colpirlo, il bersaglio subisce [[/damage 2d4 bludgeoning average]] danni aggiuntivi e la condizione &amp;Reference[Prone apply=false].</p>"
+    },
+    "mmGoat0000000000": {
+      "items[mmRam00000000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]], oppure [[/damage average activity=kJRbpcMr4MaYs4JL]] danni se la capra si è mossa di almeno 6 metri in linea retta verso il bersaglio immediatamente prima di colpirlo.</p>"
+    }
+  }
+}

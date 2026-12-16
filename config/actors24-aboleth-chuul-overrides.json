@@ -1,0 +1,40 @@
+{
+  "actors24": {
+    "mmChuul000000000": {
+      "items[mmSenseMagic0000].name": "Percepire la Magia",
+      "items[mmSenseMagic0000].system.description.value": "<p class=\"feature\">Il [[lookup @name lowercase]]{mostro} percepisce la magia entro 36 metri da sé. Per il resto, questo tratto funziona come l'incantesimo <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplDetectMagi]{Individuazione del Magico}</em>, ma non è di per sé magico.</p>",
+      "items[mmMultiattack000].system.activities.Ms63W7e3Mv2Margn.name": "Usa",
+      "items[mmMultiattack000].system.description.value": "<p>Il [[lookup @name lowercase]]{mostro} effettua 2 attacchi [[/item Pincer]] e usa [[/item Paralyzing Tentacles]].</p>",
+      "items[mmParalyzingTent].name": "Tentacoli Paralizzanti",
+      "items[mmParalyzingTent].system.activities.p157Iqz8s0M0VilW.name": "Tiro Salvezza",
+      "items[mmParalyzingTent].system.description.value": "<p class=\"feature\"><em>Tiro Salvezza su Costituzione:</em> CD [[lookup @save.dc.value activity=p157Iqz8s0M0VilW]], una [[lookup @target.affects.type activity=p157Iqz8s0M0VilW]] afferrata dal [[lookup @name lowercase]]{mostro}.</p><p><em>Fallimento:</em> Il bersaglio subisce la condizione &amp;Reference[Poisoned apply=false] e ripete il tiro salvezza alla fine di ogni suo turno, terminando l'effetto su se stesso se lo supera. Dopo 1 minuto, lo supera automaticamente. Finché è avvelenato, il bersaglio subisce la condizione &amp;Reference[Paralyzed apply=false].</p>",
+      "items[mmParalyzingTent].effects[5ReKSrBu11ume7GP].description": "<p>Il bersaglio subisce la condizione &amp;Reference[Poisoned apply=false] e ripete il tiro salvezza alla fine di ogni suo turno, terminando l'effetto su se stesso se lo supera.</p><p>Finché è avvelenato, il bersaglio subisce la condizione &amp;Reference[Paralyzed apply=false].</p>",
+      "items[mmPincer00000000].name": "Chela",
+      "items[mmPincer00000000].system.description.value": "<p class=\"feature\">[[/attack extended]]. [[/damage average extended]]. Se il bersaglio è una creatura di taglia Grande o inferiore, subisce la condizione &amp;Reference[Grappled apply=false] (CD [[lookup @skills.ath.passive]] per liberarsi) da una delle due chele.</p>",
+      "items[mmPincer00000000].effects[GCED8YlF6qXTgEkd].description": "<p>Se il bersaglio è una creatura di taglia Grande o inferiore, subisce la condizione &amp;Reference[Grappled apply=false] (CD [[lookup @skills.ath.passive]] per liberarsi).</p>"
+    },
+    "mmAboleth0000000": {
+      "system.traits.languages.custom": "telepatia 36 m",
+      "items[mmEldritchRestor].system.activities.YwxhTLYeVaKwKIRT.roll.name": "Giorni: Nuovo Corpo",
+      "items[mmEldritchRestor].system.activities.YwxhTLYeVaKwKIRT.name": "Giorni: Nuovo Corpo",
+      "items[mmEldritchRestor].system.description.value": "<p class=\"feature\">Se viene distrutto, il [[lookup @name lowercase]]{mostro} ottiene un nuovo corpo dopo [[/r 5d10]] giorni, tornando in vita con tutti i suoi punti ferita nel Reame Remoto o in un altro luogo scelto dal DM.</p>",
+      "items[mmMucusCloud0000].system.activities.JrxCVyCOsBAMVZS7.description.chatFlavor": "Danni: ogni 10 minuti se la pelle non viene bagnata.",
+      "items[mmMucusCloud0000].system.activities.JrxCVyCOsBAMVZS7.name": "Danni: Fuori dall'Acqua",
+      "items[mmMucusCloud0000].system.description.value": "<p class=\"feature\">Mentre è sott'acqua, il [[lookup @name lowercase]]{mostro} è circondato dal muco.</p><p class=\"feature\"><em>Tiro Salvezza su Costituzione:</em> CD 14, ogni [[lookup @target.affects.type activity=clFFG8uDBSFzxIo8]] in un'emanazione di [[lookup @target.template.size activity=clFFG8uDBSFzxIo8]] [[lookup @target.template.units activity=clFFG8uDBSFzxIo8]] originata dal [[lookup @name lowercase]]{mostro} alla fine del turno del [[lookup @name lowercase]]{mostro}.</p><p><em>Fallimento:</em> Il bersaglio è maledetto. Finché la maledizione non termina, la sua pelle diventa viscida, il bersaglio può respirare aria e acqua e non può recuperare punti ferita a meno che non sia sott'acqua.</p><p class=\"feature\">Mentre la creatura maledetta si trova fuori da uno specchio d'acqua, subisce [[/damage average activity=JrxCVyCOsBAMVZS7]] danni alla fine di ogni intervallo di 10 minuti, a meno che la sua pelle non venga inumidita prima che l'intervallo trascorra.</p>",
+      "items[mmMucusCloud0000].effects[VesaHwtQEHKpxdAB].description": "<p>Mentre si trova fuori da uno specchio d'acqua, la creatura maledetta subisce [[/damage 1d12 Acid average]] danni alla fine di ogni intervallo di 10 minuti, a meno che la sua pelle non venga inumidita prima che l'intervallo trascorra.</p>",
+      "items[mmProbingTelepat].system.description.value": "<p class=\"feature\">Se una creatura che il [[lookup @name lowercase]]{mostro} può vedere comunica telepaticamente con il [[lookup @name lowercase]]{mostro}, il [[lookup @name lowercase]]{mostro} apprende i più grandi desideri della creatura.</p>",
+      "items[mmTentacle000000].name": "Tentacolo",
+      "items[mmTentacle000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]]. Se il bersaglio è una creatura di taglia Grande o inferiore, subisce la condizione &amp;Reference[Grappled apply=false] (CD [[lookup @skills.ath.passive]] per liberarsi) da uno dei quattro tentacoli.</p>",
+      "items[mmTentacle000000].effects[KxcWsIHohpNmagLJ].description": "<p><strong>Prove per liberarsi (la CD è indicata nell'oggetto d'origine)</strong></p><p>[[/check skill=ath ability=str]]</p><p>[[/check skill=acr ability=dex]]</p>",
+      "items[mmMultiattack000].system.activities.Ms63W7e3Mv2Margn.name": "Usa",
+      "items[mmMultiattack000].system.description.value": "<p>Il [[lookup @name lowercase]]{mostro} effettua due attacchi [[/item .mmTentacle000000]] e usa [[/item .7gP0oX3L1RKRaBGH]] oppure [[/item .yiiKNaJ2svcUWqLi]], se disponibile.</p>",
+      "items[7gP0oX3L1RKRaBGH].name": "Consumare Ricordi",
+      "items[7gP0oX3L1RKRaBGH].system.activities.uI3HDQ1grN123Or3.name": "Tiro Salvezza su Intelligenza",
+      "items[7gP0oX3L1RKRaBGH].system.description.value": "<p class=\"feature\"><em>Tiro Salvezza su Intelligenza:</em> CD [[lookup @save.dc.value activity=uI3HDQ1grN123Or3]], [[lookup @target.affects.labels.statblock activity=uI3HDQ1grN123Or3]] entro [[lookup @range.value activity=uI3HDQ1grN123Or3]] metri. [[lookup @target.affects.special activity=uI3HDQ1grN123Or3]] dal [[lookup @name lowercase]]{mostro}.</p><p><em>Fallimento:</em> [[/damage average]] danni.</p><p><em>Successo:</em> [[lookup @damage.onSave capitalize activity=uI3HDQ1grN123Or3]] danni.</p><p><em>Fallimento o Successo:</em> Il [[lookup @name lowercase]]{mostro} ottiene i ricordi del bersaglio se questo è un umanoide e viene ridotto a 0 punti ferita da questa azione.</p>",
+      "items[ko31Vae4lE8qo5Ez].name": "Sferzata",
+      "items[ko31Vae4lE8qo5Ez].system.description.value": "<p class=\"feature\">Il [[lookup @name lowercase]]{mostro} effettua un attacco con Tentacolo.</p>",
+      "items[K4jKE3RzUp4lUv6z].name": "Risucchio Psichico",
+      "items[K4jKE3RzUp4lUv6z].system.description.value": "<p class=\"feature\">Se il [[lookup @name lowercase]]{mostro} ha almeno una creatura affascinata o afferrata, usa [[/item .7gP0oX3L1RKRaBGH]] e recupera [[/healing average]].</p>"
+    }
+  }
+}

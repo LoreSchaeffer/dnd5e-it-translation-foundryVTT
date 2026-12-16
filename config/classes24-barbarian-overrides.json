@@ -1,0 +1,30 @@
+{
+  "classes24": {
+    "phbbrbDangerSens": {
+      "system.description.value": "<p>Il personaggio percepisce in modo prodigioso quando qualcosa non è come dovrebbe essere, ottenendo un vantaggio nell'evitare i pericoli. Dispone di vantaggio ai tiri salvezza su Destrezza, a meno che non abbia la condizione &amp;Reference[Incapacitated apply=false].</p>",
+      "effects[lTOwmIJoE8GLm1oy].description": "<p>Il personaggio dispone di vantaggio ai tiri salvezza su Destrezza, a meno che non abbia la condizione &amp;Reference[Incapacitated].</p>"
+    },
+    "phbbrbImp2Brutal": {
+      "system.description.value": "<p>I danni extra del Colpo Brutale aumentano a 2d10. Inoltre, ogni volta che il personaggio usa il privilegio Colpo Brutale, può usare due diversi effetti di Colpo Brutale.</p>"
+    },
+    "phbbrbImpBrutalS": {
+      "system.description.value": "<p>Il personaggio ha affinato nuovi modi per attaccare con ferocia. I seguenti effetti si aggiungono alle opzioni di Colpo Brutale.</p><p>@Embed[Compendium.dnd5e.classes24.Item.phbbrbBrutalStri.Activity.vcAdrcmUKQWA68QT caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd5e.classes24.Item.phbbrbBrutalStri.Activity.MP1qQsApCj19F2M5 caption=false cite=false nameStyle=inline]</p>"
+    },
+    "phbbrbPersistent": {
+      "system.description.value": "<p>Quando tira per l'iniziativa, il personaggio può recuperare tutti gli utilizzi di Ira spesi. Dopo averli recuperati in questo modo, non può farlo di nuovo fino al termine di un riposo lungo.</p><p>Inoltre, la sua Ira è così feroce che ora dura 10 minuti senza che debba fare nulla per prolungarla da un round all'altro. L'Ira termina anticipatamente se il personaggio ha la condizione &amp;Reference[Unconscious apply=false] (non solo la condizione &amp;Reference[Incapacitated apply=false]) o indossa un'armatura pesante.</p>"
+    },
+    "phbbrbRelentless": {
+      "system.description.value": "<p>L'Ira permette al personaggio di continuare a combattere nonostante le gravi ferite. Se scende a 0 punti ferita mentre la sua Ira è attiva e non muore sul colpo, può effettuare un tiro salvezza su Costituzione con CD 10. Se lo supera, i suoi punti ferita diventano invece pari al doppio del suo livello da barbaro.</p><p>Ogni volta che usa questo privilegio dopo la prima, la CD aumenta di 5. Quando completa un riposo breve o lungo, la CD torna a 10.</p>"
+    },
+    "phbbrbBrutalStri": {
+      "system.activities.nN5gsB6AcSQ4uQPN.description.value": "<p>Se usa [[/item Reckless Attack]], il personaggio può rinunciare al vantaggio su un tiro per colpire basato su Forza a sua scelta durante il proprio turno. Il tiro per colpire scelto non deve avere svantaggio. Se colpisce, il bersaglio subisce [[lookup @scale.brutal-strike.damage]]{1d10} danni extra dello stesso tipo inflitto dall’arma o dal colpo senz’armi.</p>",
+      "system.activities.WKgVJp5AQRLqOlDh.description.value": "<p>Il bersaglio viene spinto di 4,5 metri direttamente lontano dal personaggio. Questi può poi muoversi direttamente verso il bersaglio fino a metà della propria &amp;Reference[Speed] senza provocare &amp;Reference[Opportunity Attacks].</p>",
+      "system.activities.l33Ty0yfpOXRiLve.description.value": "<p>La &amp;Reference[Speed] del bersaglio è ridotta di 4,5 metri fino all’inizio del turno successivo del personaggio. Un bersaglio può subire un solo Colpo ai Tendini alla volta, il più recente.</p>",
+      "system.activities.vcAdrcmUKQWA68QT.description.value": "<p>Il bersaglio subisce svantaggio al prossimo tiro salvezza che effettua e non può effettuare &amp;Reference[Opportunity Attacks] fino all’inizio del turno successivo del personaggio.</p>",
+      "system.activities.MP1qQsApCj19F2M5.description.value": "<p>Prima dell’inizio del turno successivo del personaggio, il prossimo tiro per colpire effettuato da un’altra creatura contro il bersaglio ottiene un bonus di +5. Un tiro per colpire può ottenere un solo bonus da Colpo Devastante.</p>",
+      "effects[bg9jWpPRIJ0Q2vPY].description": "<p>Colpito ai tendini, questo personaggio ha la Velocità ridotta di 4,5 metri fino all’inizio del turno successivo dell’attaccante.</p>",
+      "effects[uacly0JAXLVwAS6y].description": "<p>Colpito da un colpo stordente, questo personaggio subisce svantaggio al prossimo tiro salvezza che effettua e non può effettuare attacchi di opportunità fino all’inizio del turno successivo dell’attaccante.</p>",
+      "effects[Q0ou16II1WEcCdyW].description": "<p>Colpito da un colpo devastante, questo personaggio subisce un bonus di +5 al prossimo tiro per colpire effettuato contro di lui da un’altra creatura.</p>"
+    }
+  }
+}

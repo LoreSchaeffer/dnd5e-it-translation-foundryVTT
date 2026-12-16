@@ -1,0 +1,46 @@
+{
+  "actors24": {
+    "mmApe00000000000": {
+      "items[mmMultiattack000].system.description.value": "<p>Il [[lookup @name lowercase]] effettua due attacchi [[/item .mmFist0000000000]].</p>",
+      "items[mmFist0000000000].system.description.value": "<p class=\"feature\">[[/attack extended]]. [[/damage average extended]].</p>",
+      "items[mmRock0000000000].system.description.value": "<p class=\"feature\">[[/attack extended]]. [[/damage average extended]].</p>"
+    },
+    "mmBlackBear00000": {
+      "items[mmMultiattack000].system.description.value": "<p>Il [[lookup @name lowercase]] effettua due attacchi [[/item .mmRend0000000000]].</p>",
+      "items[mmRend0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]].</p>"
+    },
+    "mmBoar0000000000": {
+      "items[mmGore0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage extended average]]. Se il bersaglio è una creatura [[lookup @target.affects.special activity=iBenqFiBu40bUxkH]] e il [[lookup @name lowercase]] [[lookup @activation.condition activity=iBenqFiBu40bUxkH]] in linea retta verso di esso immediatamente prima di colpirlo, il bersaglio subisce [[/damage 2d8 average type=piercing]] danni aggiuntivi<span style=\"font-family:'Roboto Condensed', sans-serif\"> </span>e la condizione &amp;Reference[Prone apply=false].</p>"
+    },
+    "mmConstrictorSna": {
+      "items[mmBite0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]].</p>",
+      "items[mmConstrict00000].system.description.value": "<p><em>Tiro Salvezza su Forza:</em><span class=\"Heading-4\"> </span>CD [[lookup @save.dc.value activity=IgOMjRxAt7UISkJq]], una creatura [[lookup @target.affects.special activity=IgOMjRxAt7UISkJq]] che il [[lookup @name lowercase]] può vedere entro [[lookup @range.value activity=IgOMjRxAt7UISkJq]] metri.</p><p><em>Fallimento:</em> [[/damage average]] danni e il bersaglio subisce la condizione &amp;Reference[Grappled apply=false] (CD [[lookup @skills.ath.passive]] per sfuggire).</p>",
+      "items[mmConstrict00000].effects[Hd0Gy3wJtPfObERq].description": "<p>Il bersaglio subisce la condizione Afferrato. Prove per sfuggire (vedi CD nell'elemento di origine):</p><p>[[/check skill=ath ability=str]]</p><p>[[/check skill=acr ability=dex]]</p>"
+    },
+    "mmCrocodile00000": {
+      "items[mmBite0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]]. Se il bersaglio è una creatura di taglia Media o inferiore, subisce la condizione &amp;Reference[Grappled apply=false] (CD [[lookup @skills.ath.passive]] per sfuggire). Finché è Afferrato, il bersaglio subisce la condizione &amp;Reference[Restrained apply=false].</p>",
+      "items[mmBite0000000000].effects[DmAM7moVZNE5wb5i].description": "<p>Se il bersaglio è una creatura di taglia Media o inferiore, subisce la condizione &amp;Reference[Grappled apply=false] (CD per sfuggire [[/check ability=str skill=ath format=long]], vedi CD nell'elemento di origine). Finché è Afferrato, il bersaglio subisce la condizione &amp;Reference[Restrained apply=false].</p><p><strong>Prove per Sfuggire (vedi CD nell'elemento di origine)</strong></p><p>[[/check skill=ath ability=str]]</p><p>[[/check skill=acr ability=dex]]</p>"
+    },
+    "mmElk00000000000": {
+      "items[mmRam00000000000].system.description.value": "<p class=\"feature\">[[/attack extended]]. [[/damage average extended]]. Se il bersaglio è una creatura [[lookup @target.affects.special activity=z58sUDUmqxECJgT3]] e il [[lookup @name lowercase]] si è mosso di almeno 6 metri in linea retta verso di esso immediatamente prima di colpirlo, il bersaglio subisce [[/damage 1d6 bludgeoning average]] danni aggiuntivi e la condizione &amp;Reference[Prone apply=false].</p>",
+      "items[mmRam00000000000].effects[GF5aJ8BZ8yVEuVJp].description": "<p>Il bersaglio subisce la condizione &amp;Reference[Prone apply=false].</p>"
+    },
+    "mmGiantBoar00000": {
+      "items[mmGore0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage extended average]]. Se il bersaglio è una creatura [[lookup @target.affects.special activity=iBenqFiBu40bUxkH]] e il [[lookup @name lowercase]] si è mosso di almeno 6 metri in linea retta verso di esso immediatamente prima di colpirlo, il bersaglio subisce [[/damage 2d6 average type=piercing]] danni aggiuntivi e la condizione &amp;Reference[Prone apply=false].</p>"
+    },
+    "mmGiantFireBeetl": {
+      "items[mmBite0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]].</p>",
+      "items[mmIllumination00].system.description.value": "<p>Il [[lookup @name lowercase]] emana Luce Intensa in un raggio di 3 metri e Luce Fioca per ulteriori 3 metri.</p>"
+    },
+    "mmGiantHyena0000": {
+      "items[mmBite0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]].</p>",
+      "items[mmRampage0000000].system.description.value": "<p class=\"feature\">Subito dopo aver inflitto danni a una creatura già &amp;Reference[Bloodied], il [[lookup @name lowercase]] si muove fino a metà della sua Velocità ed effettua un attacco [[/item .mmBite0000000000]].</p>"
+    },
+    "mmGiantSeahorse0": {
+      "items[mmRam00000000000].system.description.value": "<p class=\"feature\">[[/attack extended]]. [[/damage average extended]], oppure [[/damage average activity=YI7aqJ7iiFSYAT7z]] danni se il cavalluccio marino si è mosso di almeno 6 metri in linea retta verso il bersaglio immediatamente prima di colpirlo.</p>",
+      "items[mmBubbleDash0000].system.activities.ftrbPqT29lnHwzHG.name": "Consuma Uso",
+      "items[mmBubbleDash0000].system.description.value": "<p>Sott'acqua, il [[lookup @name lowercase]] si muove fino a metà della sua Velocità di Nuotare senza provocare &amp;Reference[Opportunity Attacks].</p>",
+      "items[mmWaterBreathing].system.description.value": "<p>Il [[lookup @name lowercase]] può respirare soltanto sott'acqua.</p>"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "actors24": {
+    "mmCloaker0000000": {
+      "items[mmMultiattack000].system.activities.Ms63W7e3Mv2Margn.name": "Usa",
+      "items[mmMultiattack000].system.description.value": "<p>Il [[lookup @name lowercase]]{mostro} effettua un attacco [[/item Attach]] e due attacchi [[/item Tail]].</p>",
+      "items[mmAttach00000000].system.activities.6iLqAufAeEqDOlGs.name": "Tentativo di Distacco",
+      "items[mmAttach00000000].effects[m1rBdxxAM8FGk5gI].name": "Attaccato: Accecato",
+      "items[mmAttach00000000].effects[m1rBdxxAM8FGk5gI].description": "<p>Finché il mostro è attaccato, il bersaglio subisce la condizione &amp;Reference[Blinded apply=false].</p>",
+      "items[jluXgJ7dG39ONk0R].effects[dnd5espellchange].name": "Modifiche Incantesimo",
+      "items[mmMoan0000000000].system.activities.Mng39fcFDc4I1AzY.name": "Tiro Salvezza",
+      "items[mmMoan0000000000].system.description.value": "<p class=\"feature\"><em>Tiro Salvezza su Saggezza:</em> CD [[lookup @save.dc.value activity=Mng39fcFDc4I1AzY]], ogni [[lookup @target.affects.type activity=Mng39fcFDc4I1AzY]] in un'emanazione di [[lookup @target.template.size activity=Mng39fcFDc4I1AzY]] [[lookup @target.template.units activity=Mng39fcFDc4I1AzY]] originata dal [[lookup @name lowercase]]{mostro}.</p><p><em>Fallimento:</em> Il bersaglio subisce la condizione &amp;Reference[Frightened apply=false] fino alla fine del turno successivo del [[lookup @name lowercase]]{mostro}.</p><p><em>Successo:</em> Il bersaglio è immune al Lamento di questo [[lookup @name lowercase]]{mostro} per le prossime 24 ore.</p>",
+      "items[mmMoan0000000000].effects[ozk8flGDR2kAITEI].description": "<p>Il bersaglio subisce la condizione &amp;Reference[Frightened apply=false] fino alla fine del turno successivo della creatura attaccante.</p>"
+    },
+    "mmGibberingMouth": {
+      "items[mmAberrantGround].system.activities.zVznqPXgYjETqpQz.name": "Posiziona l'Emanazione",
+      "items[mmGibbering00000].system.activities.Lglj71bNvgqazuFB.roll.name": "Tira d8",
+      "items[mmGibbering00000].system.activities.Lglj71bNvgqazuFB.name": "Tira d8",
+      "items[mmBite0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]]. Se il bersaglio è una creatura di taglia Media o inferiore, subisce la condizione &amp;Reference[Prone apply=false]. Il bersaglio muore se questo attacco lo riduce a 0 punti ferita. Il suo corpo viene poi assorbito dal [[lookup @name]]{mostro}, lasciando soltanto l'equipaggiamento.</p>",
+      "items[mmBite0000000000].system.unidentified.name": "Arma non Identificata",
+      "items[mmBite0000000000].effects[curEfZRyYfOUrImr].description": "<p>Se il bersaglio è una creatura di taglia Media o inferiore, subisce la condizione &amp;Reference[Prone].</p>",
+      "items[mmBlindingSpittl].effects[ZsONDi9D0HnUuZKa].description": "<p>Il bersaglio subisce la condizione &amp;Reference[Blinded apply=false] fino alla fine del turno successivo di chi ha usato la capacità.</p>"
+    }
+  }
+}

@@ -20,10 +20,13 @@ Hooks.once("init", () => {
 import "./scripts/section-parser.js";
 import "./scripts/statblock-parser.js";
 import "./scripts/dnd-journal-styles.js";
+import { translateAdvancement } from "./scripts/advancement-translation.mjs";
+import { journalPageMapping, translateJournalPageText } from "./scripts/journal-page-translation.mjs";
 import {
   applyActorMetricConversion,
   applyItemMetricConversion,
   applySceneMetricConversion,
+  convertBabeleDocumentDimensions,
   convertMovement,
   convertRange,
   feetToMetres,
@@ -345,6 +348,8 @@ Hooks.once('init', () => {
 Hooks.once('init', () => {
   if (typeof Babele !== 'undefined') {
     Babele.get().registerConverters({
+      "italianAdvancement": translateAdvancement,
+      "italianJournalPageText": translateJournalPageText,
       "weight": (value) => convertEnabled() ? poundsToKilograms(value) : value,
       "range": (range) => convertEnabled() ? convertRange(range) : range,
       "movement": (movement) => convertEnabled() ? convertMovement(movement) : movement,
@@ -356,10 +361,15 @@ Hooks.once('init', () => {
         return converted;
       }
     });
+    Babele.get().registerMapping(journalPageMapping);
   }
 });
 
 Hooks.once('ready', () => { setEncumbranceData(); });
+
+Hooks.on("babele.translateDocumentData", (context) => {
+  if (convertEnabled()) convertBabeleDocumentDimensions(context);
+});
 
 // Conversione automatica nuove scene
 Hooks.on('createScene', async (scene) => {

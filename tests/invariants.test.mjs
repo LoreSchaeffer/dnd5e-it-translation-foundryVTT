@@ -53,6 +53,23 @@ test("reports removed or reordered Foundry references", () => {
   assert.ok(codes(source, reordered).includes("foundry-references"));
 });
 
+test("preserves raw and HTML-escaped Reference targets and options", () => {
+  for (const prefix of ["&Reference", "&amp;Reference"]) {
+    const source = `${prefix}[Prone apply=false]{prone}`;
+    assert.deepEqual(compareInvariants(source, `${prefix}[Prone apply=false]{prono}`), []);
+    assert.ok(codes(source, `${prefix}[Stunned apply=false]{prono}`).includes("foundry-references"));
+    assert.ok(codes(source, `${prefix}[Prone]{prono}`).includes("foundry-references"));
+    assert.ok(codes(source, "prono").includes("foundry-reference-count"));
+  }
+  assert.ok(codes("&amp;Reference[Prone]", "&Reference[Prone]").includes("foundry-references"));
+});
+
+test("detects reordering Reference tokens among other Foundry links", () => {
+  const source = "&amp;Reference[Prone] @UUID[Compendium.dnd5e.items.Item.abc]{Sword}";
+  const translation = "@UUID[Compendium.dnd5e.items.Item.abc]{Spada} &amp;Reference[Prone]";
+  assert.ok(codes(source, translation).includes("foundry-references"));
+});
+
 test("reports changed inline rolls and slash commands", () => {
   assert.ok(codes("Roll [[1d20 + @mod]].", "Tira [[1d20 + 2]].").includes("foundry-inline-rolls"));
   assert.ok(codes("/damage 2d6 fire", "/damage 2d8 fire").includes("foundry-commands"));

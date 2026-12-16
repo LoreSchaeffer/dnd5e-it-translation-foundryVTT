@@ -1,1692 +1,2187 @@
 {
   "schemaVersion": 1,
-  "mode": "apply",
-  "pack": "monsters",
+  "mode": "dry-run",
+  "pack": "actors24",
   "actors": [
     {
-      "id": "shhHtE7b92PefCWB",
+      "id": "mmAboleth0000000",
       "name": "Aboleth",
-      "fields": 9
+      "fields": 31
     },
     {
-      "id": "P6qC8jB3pnEH0tIE",
+      "id": "mmChuul000000000",
       "name": "Chuul",
-      "fields": 5
+      "fields": 14
     },
     {
-      "id": "HPUO3weiwRQnql0d",
+      "id": "mmCloaker0000000",
       "name": "Cloaker",
+      "fields": 20
+    },
+    {
+      "id": "mmDarkmantle0000",
+      "name": "Darkmantle",
+      "fields": 6
+    },
+    {
+      "id": "mmGibberingMouth",
+      "name": "Gibbering Mouther",
+      "fields": 11
+    },
+    {
+      "id": "mmGrick000000000",
+      "name": "Grick",
       "fields": 8
     },
     {
-      "id": "8pX2JhWUpTNNRBVx",
-      "name": "Gibbering Mouther",
-      "fields": 4
-    },
-    {
-      "id": "jcZblJ6lqtW0ePxe",
-      "name": "Otyugh",
-      "fields": 4
-    },
-    {
-      "id": "K5cKmPoFkpuOotis",
-      "name": "Ape",
-      "fields": 1
-    },
-    {
-      "id": "SXXvwaLBNuzBymp3",
-      "name": "Axe Beak",
-      "fields": 0
-    },
-    {
-      "id": "JW8bXggOMBx1S6tF",
-      "name": "Baboon",
+      "id": "mmGrimlock000000",
+      "name": "Grimlock",
       "fields": 2
     },
     {
-      "id": "oQvORD924obyPdCc",
-      "name": "Badger",
-      "fields": 1
+      "id": "mmOtyugh00000000",
+      "name": "Otyugh",
+      "fields": 12
     },
     {
-      "id": "qav2dvMIUiMQCCsy",
+      "id": "mmRoper000000000",
+      "name": "Roper",
+      "fields": 12
+    },
+    {
+      "id": "mmAllosaurus0000",
+      "name": "Allosaurus",
+      "fields": 4
+    },
+    {
+      "id": "mmAnkylosaurus00",
+      "name": "Ankylosaurus",
+      "fields": 4
+    },
+    {
+      "id": "mmApe00000000000",
+      "name": "Ape",
+      "fields": 5
+    },
+    {
+      "id": "mmArchelon000000",
+      "name": "Archelon",
+      "fields": 6
+    },
+    {
+      "id": "mmBaboon00000000",
+      "name": "Baboon",
+      "fields": 6
+    },
+    {
+      "id": "mmBadger00000000",
+      "name": "Badger",
+      "fields": 3
+    },
+    {
+      "id": "mmBat00000000000",
       "name": "Bat",
       "fields": 3
     },
     {
-      "id": "D5WjGwKskeUT8HXa",
+      "id": "mmBlackBear00000",
       "name": "Black Bear",
-      "fields": 2
+      "fields": 3
     },
     {
-      "id": "AJiJW7K957aJJCN6",
+      "id": "mmBloodHawk00000",
       "name": "Blood Hawk",
-      "fields": 1
+      "fields": 4
     },
     {
-      "id": "lZR4lhNmYSf89s4Q",
+      "id": "mmBoar0000000000",
       "name": "Boar",
-      "fields": 2
+      "fields": 8
     },
     {
-      "id": "omcDpBoB69esCXeM",
+      "id": "mmBrownBear00000",
       "name": "Brown Bear",
-      "fields": 2
+      "fields": 5
     },
     {
-      "id": "FQMFuzzSh73d0Nrd",
+      "id": "mmCamel000000000",
       "name": "Camel",
-      "fields": 1
+      "fields": 3
     },
     {
-      "id": "hIf83RD3ZVW4Egfi",
+      "id": "mmCat00000000000",
       "name": "Cat",
-      "fields": 0
+      "fields": 4
     },
     {
-      "id": "UTuKdTah1DKfPwWe",
+      "id": "mmConstrictorSna",
       "name": "Constrictor Snake",
-      "fields": 1
+      "fields": 5
     },
     {
-      "id": "8RgUhb31VvjUNZU1",
+      "id": "mmCrab0000000000",
       "name": "Crab",
-      "fields": 2
+      "fields": 4
     },
     {
-      "id": "8aCTKP5qaBPFOqxM",
+      "id": "mmCrocodile00000",
       "name": "Crocodile",
-      "fields": 2
+      "fields": 3
     },
     {
-      "id": "4EODJbmPlpnNGVR7",
+      "id": "mmDeer0000000000",
       "name": "Deer",
-      "fields": 1
+      "fields": 5
     },
     {
-      "id": "EYiQZ3rFL25fEJY5",
+      "id": "mmDireWolf000000",
       "name": "Dire Wolf",
+      "fields": 5
+    },
+    {
+      "id": "mmDraftHorse0000",
+      "name": "Draft Horse",
       "fields": 2
     },
     {
-      "id": "Bupo3E9X5Ptx6XeT",
-      "name": "Draft Horse",
-      "fields": 1
-    },
-    {
-      "id": "EI8w6XjzCZICkox9",
+      "id": "mmEagle000000000",
       "name": "Eagle",
-      "fields": 0
+      "fields": 2
     },
     {
-      "id": "jLPhaBnMtAbB5dp1",
+      "id": "mmElephant000000",
       "name": "Elephant",
-      "fields": 1
+      "fields": 8
     },
     {
-      "id": "55PkbskG5iBZGrgR",
+      "id": "mmElk00000000000",
       "name": "Elk",
       "fields": 2
     },
     {
-      "id": "SMfgOsfPgf6rb01k",
-      "name": "Flying Snake",
-      "fields": 2
+      "id": "mmFrog0000000000",
+      "name": "Frog",
+      "fields": 7
     },
     {
-      "id": "EZgiprHXA2D7Uyb3",
-      "name": "Frog",
+      "id": "mmGiantApe000000",
+      "name": "Giant Ape",
+      "fields": 8
+    },
+    {
+      "id": "mmGiantBadger000",
+      "name": "Giant Badger",
       "fields": 3
     },
     {
-      "id": "8MuL8xisavJW9bnw",
-      "name": "Giant Ape",
-      "fields": 1
-    },
-    {
-      "id": "cJGY1ZywUOo6heNR",
-      "name": "Giant Badger",
-      "fields": 2
-    },
-    {
-      "id": "SoK7l5zJQKxTVgLL",
+      "id": "mmGiantBat000000",
       "name": "Giant Bat",
       "fields": 3
     },
     {
-      "id": "SsuCaF2fIEoDdFA3",
+      "id": "mmGiantBoar00000",
       "name": "Giant Boar",
-      "fields": 2
+      "fields": 8
     },
     {
-      "id": "Hn8FFLEzscgT7azz",
+      "id": "mmGiantCentipede",
       "name": "Giant Centipede",
-      "fields": 1
+      "fields": 2
     },
     {
-      "id": "NpvwE1feOHyEqAbP",
+      "id": "mmGiantConstrict",
       "name": "Giant Constrictor Snake",
-      "fields": 1
-    },
-    {
-      "id": "AOJvmk1IchxNxQzP",
-      "name": "Giant Crab",
-      "fields": 2
-    },
-    {
-      "id": "3YwmvDupMwycWNCO",
-      "name": "Giant Crocodile",
-      "fields": 3
-    },
-    {
-      "id": "9bHoR8k5D2DKHaF3",
-      "name": "Giant Eagle",
-      "fields": 1
-    },
-    {
-      "id": "hQt3qIahnB1Odb40",
-      "name": "Giant Elk",
-      "fields": 2
-    },
-    {
-      "id": "Z0GiAv3bJxTjUfjM",
-      "name": "Giant Fire Beetle",
-      "fields": 2
-    },
-    {
-      "id": "rLl22hYeAH3ljhdI",
-      "name": "Giant Fly",
-      "fields": 0
-    },
-    {
-      "id": "kSAi2KRonL4G4JpO",
-      "name": "Giant Frog",
-      "fields": 5
-    },
-    {
-      "id": "rjqk7ToMD8sGr3n4",
-      "name": "Giant Goat",
-      "fields": 2
-    },
-    {
-      "id": "aAqfEHPiVbhMwZ6j",
-      "name": "Giant Hyena",
-      "fields": 2
-    },
-    {
-      "id": "pLzSh4dA517Tn73E",
-      "name": "Giant Lizard",
-      "fields": 1
-    },
-    {
-      "id": "p9Xnr820UAZBOIVN",
-      "name": "Giant Octopus",
-      "fields": 4
-    },
-    {
-      "id": "VVXly3ue0i3YgGrB",
-      "name": "Giant Owl",
-      "fields": 1
-    },
-    {
-      "id": "ZW39DE2zI3TXVYC9",
-      "name": "Giant Poisonous Snake",
-      "fields": 1
-    },
-    {
-      "id": "z0zvgcIugizwcuxJ",
-      "name": "Giant Rat (Diseased)",
-      "fields": 2
-    },
-    {
-      "id": "q1YJIeIt6rK8fCKn",
-      "name": "Giant Rat",
-      "fields": 2
-    },
-    {
-      "id": "GxgIVRX5GbVTifiF",
-      "name": "Giant Scorpion",
-      "fields": 1
-    },
-    {
-      "id": "c9XDGsTJRy9HUaxQ",
-      "name": "Giant Sea Horse",
-      "fields": 1
-    },
-    {
-      "id": "MWlwLlKXh8jUUxOL",
-      "name": "Giant Shark",
-      "fields": 2
-    },
-    {
-      "id": "v99wOosUJjUgcUNF",
-      "name": "Giant Spider",
       "fields": 6
     },
     {
-      "id": "Ixo5shumxy4I9qyD",
-      "name": "Giant Toad",
+      "id": "mmGiantCrab00000",
+      "name": "Giant Crab",
+      "fields": 3
+    },
+    {
+      "id": "mmGiantCrocodile",
+      "name": "Giant Crocodile",
+      "fields": 7
+    },
+    {
+      "id": "mmGiantFireBeetl",
+      "name": "Giant Fire Beetle",
+      "fields": 4
+    },
+    {
+      "id": "mmGiantFrog00000",
+      "name": "Giant Frog",
+      "fields": 12
+    },
+    {
+      "id": "mmGiantGoat00000",
+      "name": "Giant Goat",
+      "fields": 3
+    },
+    {
+      "id": "mmGiantHyena0000",
+      "name": "Giant Hyena",
       "fields": 5
     },
     {
-      "id": "4ZlUHt4xmB7GdPfk",
-      "name": "Giant Vulture",
-      "fields": 2
+      "id": "mmGiantLizard000",
+      "name": "Giant Lizard",
+      "fields": 5
     },
     {
-      "id": "4tl0s2SnaLjkoDiI",
+      "id": "mmGiantOctopus00",
+      "name": "Giant Octopus",
+      "fields": 5
+    },
+    {
+      "id": "mmGiantRat000000",
+      "name": "Giant Rat",
+      "fields": 6
+    },
+    {
+      "id": "mmGiantScorpion0",
+      "name": "Giant Scorpion",
+      "fields": 4
+    },
+    {
+      "id": "mmGiantSeahorse0",
+      "name": "Giant Seahorse",
+      "fields": 4
+    },
+    {
+      "id": "mmGiantShark0000",
+      "name": "Giant Shark",
+      "fields": 6
+    },
+    {
+      "id": "mmGiantSpider000",
+      "name": "Giant Spider",
+      "fields": 12
+    },
+    {
+      "id": "mmGiantToad00000",
+      "name": "Giant Toad",
+      "fields": 12
+    },
+    {
+      "id": "mmGiantVenomousS",
+      "name": "Giant Venomous Snake",
+      "fields": 3
+    },
+    {
+      "id": "mmGiantWasp00000",
       "name": "Giant Wasp",
-      "fields": 0
+      "fields": 5
     },
     {
-      "id": "8VXxqeBvN54rPh81",
+      "id": "mmGiantWeasel000",
       "name": "Giant Weasel",
-      "fields": 1
+      "fields": 3
     },
     {
-      "id": "f9JbhBfWucrY2eDA",
+      "id": "mmGiantWolfSpide",
       "name": "Giant Wolf Spider",
       "fields": 5
     },
     {
-      "id": "y8sRU8Ks2lcrGsaf",
+      "id": "mmGoat0000000000",
       "name": "Goat",
-      "fields": 2
+      "fields": 1
     },
     {
-      "id": "fnkPNfIpS62LqOu4",
+      "id": "mmHawk0000000000",
       "name": "Hawk",
-      "fields": 0
+      "fields": 2
     },
     {
-      "id": "siBUEAj4UVdaiH6p",
+      "id": "mmHippopotamus00",
+      "name": "Hippopotamus",
+      "fields": 6
+    },
+    {
+      "id": "mmHunterShark000",
       "name": "Hunter Shark",
-      "fields": 2
+      "fields": 3
     },
     {
-      "id": "cDr1JtzEV26bP5Ym",
+      "id": "mmHyena000000000",
       "name": "Hyena",
-      "fields": 2
+      "fields": 6
     },
     {
-      "id": "MZYCPIVoBs918qGZ",
+      "id": "mmJackal00000000",
       "name": "Jackal",
-      "fields": 2
+      "fields": 3
     },
     {
-      "id": "ciLSItjCpwT7nMmk",
+      "id": "mmKillerWhale000",
       "name": "Killer Whale",
       "fields": 4
     },
     {
-      "id": "hjhERRzafCiFFVLA",
+      "id": "mmLion0000000000",
       "name": "Lion",
-      "fields": 4
+      "fields": 15
     },
     {
-      "id": "I2x01hzOjVN4NUjf",
+      "id": "mmLizard00000000",
       "name": "Lizard",
-      "fields": 1
+      "fields": 5
     },
     {
-      "id": "MiYRAIHwm9It1in8",
+      "id": "mmMammoth0000000",
       "name": "Mammoth",
-      "fields": 1
+      "fields": 9
     },
     {
-      "id": "YTpL2c3NO4sOn2UA",
+      "id": "mmMastiff0000000",
       "name": "Mastiff",
-      "fields": 1
+      "fields": 2
     },
     {
-      "id": "Vk7uHVkJ5b26gaTh",
+      "id": "mmMule0000000000",
       "name": "Mule",
-      "fields": 4
+      "fields": 5
     },
     {
-      "id": "3UUNbGiG2Yf1ZPxM",
+      "id": "mmOctopus0000000",
       "name": "Octopus",
+      "fields": 7
+    },
+    {
+      "id": "mmOwl00000000000",
+      "name": "Owl",
+      "fields": 5
+    },
+    {
+      "id": "mmPanther0000000",
+      "name": "Panther",
+      "fields": 6
+    },
+    {
+      "id": "mmPiranha0000000",
+      "name": "Piranha",
+      "fields": 3
+    },
+    {
+      "id": "mmPlesiosaurus00",
+      "name": "Plesiosaurus",
       "fields": 4
     },
     {
-      "id": "d0prpsGSAorDadec",
-      "name": "Owl",
-      "fields": 1
-    },
-    {
-      "id": "AijNdqMurWxDxUSl",
-      "name": "Panther",
-      "fields": 2
-    },
-    {
-      "id": "4OeZZguYgJcsZoM9",
-      "name": "Plesiosaurus",
-      "fields": 2
-    },
-    {
-      "id": "D5rwVIxmfFrdyyxT",
-      "name": "Poisonous Snake",
-      "fields": 1
-    },
-    {
-      "id": "hb6pjvdCNYmLLp8V",
+      "id": "mmPolarBear00000",
       "name": "Polar Bear",
-      "fields": 2
+      "fields": 4
     },
     {
-      "id": "PHO4J98zK2p4KNyc",
+      "id": "mmPony0000000000",
       "name": "Pony",
-      "fields": 1
-    },
-    {
-      "id": "nkyCGJ9wXeAZkyyz",
-      "name": "Quipper",
       "fields": 2
     },
     {
-      "id": "pozQUPTnLZW8epox",
+      "id": "mmPteranodon0000",
+      "name": "Pteranodon",
+      "fields": 6
+    },
+    {
+      "id": "mmRat00000000000",
       "name": "Rat",
-      "fields": 1
+      "fields": 5
     },
     {
-      "id": "LPdX5YLlwci0NDZx",
+      "id": "mmRaven000000000",
       "name": "Raven",
-      "fields": 1
+      "fields": 4
     },
     {
-      "id": "F0yILX4xKKt4dxKY",
+      "id": "mmReefShark00000",
       "name": "Reef Shark",
-      "fields": 2
+      "fields": 7
     },
     {
-      "id": "SBCe2BSa6opTS5M4",
+      "id": "mmRhinoceros0000",
       "name": "Rhinoceros",
-      "fields": 1
+      "fields": 5
     },
     {
-      "id": "rz8UTUnFT87BsAFR",
+      "id": "mmRidingHorse000",
       "name": "Riding Horse",
-      "fields": 1
+      "fields": 2
     },
     {
-      "id": "tYYoifu9teGLetVI",
+      "id": "mmSabertoothedTi",
       "name": "Saber-Toothed Tiger",
-      "fields": 2
+      "fields": 10
     },
     {
-      "id": "Y0vxQVF7w2P38FK2",
+      "id": "mmScorpion000000",
       "name": "Scorpion",
-      "fields": 0
-    },
-    {
-      "id": "FWSDiq9SZsdiBAa8",
-      "name": "Sea Horse",
       "fields": 2
     },
     {
-      "id": "28gU50HtG8Kp7uIz",
+      "id": "mmSeahorse000000",
+      "name": "Seahorse",
+      "fields": 4
+    },
+    {
+      "id": "mmSpider00000000",
       "name": "Spider",
       "fields": 7
     },
     {
-      "id": "gKRtiMNAjZiCVfwz",
-      "name": "Stirge",
-      "fields": 0
+      "id": "mmTiger000000000",
+      "name": "Tiger",
+      "fields": 5
     },
     {
-      "id": "PcZ0QjIG6bHpffp9",
-      "name": "Swarm of Bats",
-      "fields": 2
+      "id": "mmTriceratops000",
+      "name": "Triceratops",
+      "fields": 7
     },
     {
-      "id": "dZZFmG8LiBlgWi76",
-      "name": "Swarm of Beetles",
-      "fields": 1
+      "id": "mmTyrannosaurusR",
+      "name": "Tyrannosaurus Rex",
+      "fields": 7
     },
     {
-      "id": "KC4tYOolARhajP18",
-      "name": "Swarm of Centipedes",
-      "fields": 1
-    },
-    {
-      "id": "S0zDrv6lbnwWaz9E",
-      "name": "Swarm of Insects",
-      "fields": 1
-    },
-    {
-      "id": "XfQMBoTh892XSnCX",
-      "name": "Swarm of Poisonous Snakes",
-      "fields": 1
-    },
-    {
-      "id": "KXG5XLIwKhn1V0Y5",
-      "name": "Swarm of Quippers",
-      "fields": 2
-    },
-    {
-      "id": "8ihbbjkaOFTPbI73",
-      "name": "Swarm of Rats",
-      "fields": 1
-    },
-    {
-      "id": "g40zN6xMye6bSS94",
-      "name": "Swarm of Ravens",
-      "fields": 1
-    },
-    {
-      "id": "4udpeEneFSZK9NTB",
-      "name": "Swarm of Spiders",
+      "id": "mmVenomousSnake0",
+      "name": "Venomous Snake",
       "fields": 3
     },
     {
-      "id": "YUaprnengdFDNG8P",
-      "name": "Swarm of Wasps",
-      "fields": 1
-    },
-    {
-      "id": "FayqbnjBMszO6Pat",
-      "name": "Tiger",
-      "fields": 2
-    },
-    {
-      "id": "e5IQxSJO7ySEDdSH",
-      "name": "Triceratops",
-      "fields": 1
-    },
-    {
-      "id": "HlddcPm4cWptj3ka",
-      "name": "Tyrannosaurus Rex",
-      "fields": 2
-    },
-    {
-      "id": "fkJ8Z8zi2JtlcHh9",
+      "id": "mmVulture0000000",
       "name": "Vulture",
-      "fields": 1
+      "fields": 5
     },
     {
-      "id": "T1xZTDCGuvMBSq8d",
+      "id": "mmWarhorse000000",
       "name": "Warhorse",
-      "fields": 2
-    },
-    {
-      "id": "WOdeacKCYVhgLDuN",
-      "name": "Weasel",
       "fields": 1
     },
     {
-      "id": "yawTeS8u2FCfzzZH",
+      "id": "mmWeasel00000000",
+      "name": "Weasel",
+      "fields": 3
+    },
+    {
+      "id": "mmWolf0000000000",
       "name": "Wolf",
-      "fields": 2
+      "fields": 5
     },
     {
-      "id": "ZaP1H91t4FzbRqR5",
+      "id": "mmCouatl00000000",
       "name": "Couatl",
-      "fields": 38
+      "fields": 49
     },
     {
-      "id": "m4H3hjamBNMH09S9",
+      "id": "mmDeva0000000000",
       "name": "Deva",
+      "fields": 36
+    },
+    {
+      "id": "mmGiantEagle0000",
+      "name": "Giant Eagle",
+      "fields": 4
+    },
+    {
+      "id": "mmGiantElk000000",
+      "name": "Giant Elk",
+      "fields": 3
+    },
+    {
+      "id": "mmGiantOwl000000",
+      "name": "Giant Owl",
       "fields": 15
     },
     {
-      "id": "EIgAW1dWVPpyWLUh",
-      "name": "Pegasus",
-      "fields": 1
-    },
-    {
-      "id": "XEByBLeOkDgL3mrr",
-      "name": "Planetar",
-      "fields": 29
-    },
-    {
-      "id": "lOYt73eaJojBDxAV",
-      "name": "Solar",
+      "id": "mmGuardianNaga00",
+      "name": "Guardian Naga",
       "fields": 31
     },
     {
-      "id": "G9PENY6nw0xRxCJW",
+      "id": "mmPegasus0000000",
+      "name": "Pegasus",
+      "fields": 2
+    },
+    {
+      "id": "mmPlanetar000000",
+      "name": "Planetar",
+      "fields": 69
+    },
+    {
+      "id": "mmSolar000000000",
+      "name": "Solar",
+      "fields": 64
+    },
+    {
+      "id": "mmSphinxOfLore00",
+      "name": "Sphinx of Lore",
+      "fields": 57
+    },
+    {
+      "id": "mmSphinxOfValor0",
+      "name": "Sphinx of Valor",
+      "fields": 54
+    },
+    {
+      "id": "mmSphinxOfWonder",
+      "name": "Sphinx of Wonder",
+      "fields": 6
+    },
+    {
+      "id": "mmUnicorn0000000",
       "name": "Unicorn",
-      "fields": 27
+      "fields": 58
     },
     {
-      "id": "eORmAXuV5v3nWsQL",
-      "name": "Animated Armor",
-      "fields": 4
-    },
-    {
-      "id": "YOqhbf8WsX0jH9Fu",
-      "name": "Clay Golem",
-      "fields": 9
-    },
-    {
-      "id": "Hm4o2FgPZsdbXjLq",
-      "name": "Flesh Golem",
-      "fields": 9
-    },
-    {
-      "id": "EqJUA3Z3181RSSFU",
-      "name": "Flying Sword",
-      "fields": 3
-    },
-    {
-      "id": "ZQTCZfTV9ZoTjNCU",
-      "name": "Homunculus",
-      "fields": 3
-    },
-    {
-      "id": "h98AuPfomEPcCibP",
-      "name": "Iron Golem",
-      "fields": 8
-    },
-    {
-      "id": "f6HaKROPIcBRmSd1",
-      "name": "Rug of Smothering",
-      "fields": 3
-    },
-    {
-      "id": "z85EsGS2GVWj46qE",
-      "name": "Shield Guardian",
-      "fields": 6
-    },
-    {
-      "id": "z3gSIXHHWYaHjfBT",
-      "name": "Stone Golem",
-      "fields": 6
-    },
-    {
-      "id": "M4eX4Mu5IHCr3TMf",
-      "name": "Adult Black Dragon",
-      "fields": 8
-    },
-    {
-      "id": "cGM3iVYTtCsYXjzO",
-      "name": "Adult Blue Dragon",
-      "fields": 6
-    },
-    {
-      "id": "7vswgicsiMfS4ZTS",
-      "name": "Adult Brass Dragon",
-      "fields": 6
-    },
-    {
-      "id": "VCuG0Z3MrO8kfDU0",
-      "name": "Adult Bronze Dragon",
-      "fields": 9
-    },
-    {
-      "id": "irz834sqAxRihtSG",
-      "name": "Adult Copper Dragon",
-      "fields": 6
-    },
-    {
-      "id": "MO382D2sxtAIuUC5",
-      "name": "Adult Gold Dragon",
-      "fields": 9
-    },
-    {
-      "id": "GP8JMSDugRxuLOD2",
-      "name": "Adult Green Dragon",
-      "fields": 8
-    },
-    {
-      "id": "ZyIBOoZZD0nDaO2s",
-      "name": "Adult Red Dragon",
-      "fields": 6
-    },
-    {
-      "id": "geM2F7HvVGhtk3h4",
-      "name": "Adult Silver Dragon",
-      "fields": 7
-    },
-    {
-      "id": "3uIursokd3KdZrW3",
-      "name": "Adult White Dragon",
-      "fields": 7
-    },
-    {
-      "id": "qNdFhY3JOkCfhG3d",
-      "name": "Ancient Black Dragon",
-      "fields": 8
-    },
-    {
-      "id": "SNT0JNVSngUTsj4m",
-      "name": "Ancient Blue Dragon",
-      "fields": 6
-    },
-    {
-      "id": "pAuiNDr7nvpsW9nG",
-      "name": "Ancient Brass Dragon",
-      "fields": 7
-    },
-    {
-      "id": "35Y64PEFFdvQS0ra",
-      "name": "Ancient Bronze Dragon",
-      "fields": 9
-    },
-    {
-      "id": "u0FWdplSOMTXGnN1",
-      "name": "Ancient Copper Dragon",
-      "fields": 7
-    },
-    {
-      "id": "ckOF3vQrnjFnZIDU",
-      "name": "Ancient Gold Dragon",
-      "fields": 9
-    },
-    {
-      "id": "zjqjcRWKDMc59Tnx",
-      "name": "Ancient Green Dragon",
-      "fields": 8
-    },
-    {
-      "id": "vFeFRlF2FOgf2HIL",
-      "name": "Ancient Red Dragon",
-      "fields": 6
-    },
-    {
-      "id": "gf9QbHdMAfvFtxcv",
-      "name": "Ancient Silver Dragon",
-      "fields": 7
-    },
-    {
-      "id": "aTITHYYxthuZBPBn",
-      "name": "Ancient White Dragon",
-      "fields": 7
-    },
-    {
-      "id": "IZMbiAHqQpzPo0CX",
-      "name": "Black Dragon Wyrmling",
-      "fields": 4
-    },
-    {
-      "id": "najtPRiHLR6buSWe",
-      "name": "Blue Dragon Wyrmling",
-      "fields": 2
-    },
-    {
-      "id": "azCbLQt5LAYwTI7U",
-      "name": "Brass Dragon Wyrmling",
-      "fields": 2
-    },
-    {
-      "id": "hY9ptpO5Xl2tfkcj",
-      "name": "Bronze Dragon Wyrmling",
-      "fields": 4
-    },
-    {
-      "id": "AyvniEKtyroOe83p",
-      "name": "Copper Dragon Wyrmling",
-      "fields": 2
-    },
-    {
-      "id": "ijsfYEDqSuwQXwNN",
-      "name": "Dragon Turtle",
-      "fields": 5
-    },
-    {
-      "id": "naSoHU9KbkgeNIwB",
-      "name": "Gold Dragon Wyrmling",
-      "fields": 4
-    },
-    {
-      "id": "KH6ZrUiUOKQCOlRH",
-      "name": "Green Dragon Wyrmling",
-      "fields": 4
-    },
-    {
-      "id": "fkCNtbvPOMd7mipF",
-      "name": "Pseudodragon",
-      "fields": 4
-    },
-    {
-      "id": "zgWkII3VoE4AHCND",
-      "name": "Red Dragon Wyrmling",
-      "fields": 2
-    },
-    {
-      "id": "J1QVPd8POvcPaqx4",
-      "name": "Silver Dragon Wyrmling",
-      "fields": 2
-    },
-    {
-      "id": "vc2TAgIuq4yInjbf",
-      "name": "White Dragon Wyrmling",
-      "fields": 2
-    },
-    {
-      "id": "7198siHjPJf8g0cG",
-      "name": "Wyvern",
-      "fields": 2
-    },
-    {
-      "id": "bcapsJdIhY5WktpT",
-      "name": "Young Black Dragon",
-      "fields": 5
-    },
-    {
-      "id": "mNijwXPMhwR7yYfc",
-      "name": "Young Blue Dragon",
-      "fields": 3
-    },
-    {
-      "id": "FzvZ6xl3U9GoL9ju",
-      "name": "Young Brass Dragon",
-      "fields": 3
-    },
-    {
-      "id": "NmQLj0zv4FmfuSan",
-      "name": "Young Bronze Dragon",
-      "fields": 5
-    },
-    {
-      "id": "qW8cBwg7ghCA4Cw6",
-      "name": "Young Copper Dragon",
-      "fields": 3
-    },
-    {
-      "id": "QSytPah5WKoFJ1zt",
-      "name": "Young Gold Dragon",
-      "fields": 5
-    },
-    {
-      "id": "85ahD1jEo9B3POaQ",
-      "name": "Young Green Dragon",
-      "fields": 5
-    },
-    {
-      "id": "qrasJNDC7SGj7xzG",
-      "name": "Young Red Dragon",
-      "fields": 3
-    },
-    {
-      "id": "eykRfV85DQJoCkmc",
-      "name": "Young Silver Dragon",
-      "fields": 3
-    },
-    {
-      "id": "u1UQfHutP5eEKkjM",
-      "name": "Young White Dragon",
-      "fields": 4
-    },
-    {
-      "id": "banHjKDMCegbUwYE",
-      "name": "Air Elemental",
-      "fields": 3
-    },
-    {
-      "id": "IiEDPMWqBlzkggYD",
-      "name": "Azer",
-      "fields": 5
-    },
-    {
-      "id": "5P1VGAZQwOilwZQf",
-      "name": "Djinni",
-      "fields": 35
-    },
-    {
-      "id": "BUCfQ7ihaXX75Vai",
-      "name": "Dust Mephit",
-      "fields": 6
-    },
-    {
-      "id": "sApYLZj9PTZ40wJr",
-      "name": "Earth Elemental",
-      "fields": 3
-    },
-    {
-      "id": "LTomFUTBrkRi0Pj5",
-      "name": "Efreeti",
-      "fields": 27
-    },
-    {
-      "id": "8SMQl75HLjhuSeau",
-      "name": "Fire Elemental",
-      "fields": 4
-    },
-    {
-      "id": "0m8QyDN52qw9zzOM",
-      "name": "Gargoyle",
-      "fields": 3
-    },
-    {
-      "id": "ESEm3fGUfSKjzVUc",
-      "name": "Ice Mephit",
-      "fields": 6
-    },
-    {
-      "id": "oDspGxRQFBhE74L2",
-      "name": "Invisible Stalker",
-      "fields": 3
-    },
-    {
-      "id": "oJCOB9X2BPsBkWW5",
-      "name": "Magma Mephit",
-      "fields": 7
-    },
-    {
-      "id": "8MD1vRBTcgSXXk3u",
-      "name": "Magmin",
-      "fields": 2
-    },
-    {
-      "id": "yVNPVJIBpQ2Mp3Xa",
-      "name": "Salamander",
-      "fields": 4
-    },
-    {
-      "id": "UthHOT7QfZfEIUue",
-      "name": "Steam Mephit",
-      "fields": 5
-    },
-    {
-      "id": "namJz755U1EhvEJa",
-      "name": "Water Elemental",
-      "fields": 4
-    },
-    {
-      "id": "2MZNHeOZweXAYbv1",
-      "name": "Xorn",
-      "fields": 5
-    },
-    {
-      "id": "jOANE6M0My6UJF4e",
-      "name": "Blink Dog",
-      "fields": 2
-    },
-    {
-      "id": "KOHVWl5RU9XBR8Jb",
-      "name": "Dryad",
-      "fields": 23
-    },
-    {
-      "id": "saq6WM959pKHuaqP",
-      "name": "Green Hag",
-      "fields": 13
-    },
-    {
-      "id": "8xhuJXYMnlQD7LF6",
-      "name": "Satyr",
-      "fields": 5
-    },
-    {
-      "id": "OQqybZoMeDFn5AFD",
-      "name": "Sea Hag",
-      "fields": 5
-    },
-    {
-      "id": "MUpBNDoJEr09bLaO",
-      "name": "Sprite",
-      "fields": 4
-    },
-    {
-      "id": "uZ8NrRenwYZ4qNf6",
-      "name": "Balor",
-      "fields": 9
-    },
-    {
-      "id": "sLdpiuaZF8lujJQy",
-      "name": "Barbed Devil",
-      "fields": 5
-    },
-    {
-      "id": "9ggQBmAKXraOtz7S",
-      "name": "Bearded Devil",
-      "fields": 6
-    },
-    {
-      "id": "AnseLn7HwuP97grf",
-      "name": "Bone Devil",
-      "fields": 4
-    },
-    {
-      "id": "KtM6IV9I5l1MWUDk",
-      "name": "Chain Devil",
-      "fields": 6
-    },
-    {
-      "id": "kz2fW9xb5CcvXLX4",
-      "name": "Dretch",
-      "fields": 3
-    },
-    {
-      "id": "3o2rQBqpzjIHmrBW",
-      "name": "Erinyes",
-      "fields": 8
-    },
-    {
-      "id": "OGPHF4sCVOAi87TU",
-      "name": "Glabrezu",
-      "fields": 17
-    },
-    {
-      "id": "iSCL4Q82ivnYelzc",
-      "name": "Hell Hound",
-      "fields": 3
-    },
-    {
-      "id": "ec3lhsNv1ZRu7Qaq",
-      "name": "Hezrou",
-      "fields": 4
-    },
-    {
-      "id": "MADGs8pWMVyyFOf1",
-      "name": "Horned Devil",
-      "fields": 4
-    },
-    {
-      "id": "1zzRQps9jZdLZGqI",
-      "name": "Ice Devil",
-      "fields": 6
-    },
-    {
-      "id": "dLQiESMsfsXijD5c",
-      "name": "Imp",
-      "fields": 4
-    },
-    {
-      "id": "tubcO7kaQ4w0soxS",
-      "name": "Lemure",
-      "fields": 3
-    },
-    {
-      "id": "egsSDYbqoLCelb0J",
-      "name": "Marilith",
-      "fields": 10
-    },
-    {
-      "id": "rUg5JMnKNnZNBAq9",
-      "name": "Nalfeshnee",
-      "fields": 4
-    },
-    {
-      "id": "xvh2UOKv1bh03Gih",
-      "name": "Night Hag",
-      "fields": 15
-    },
-    {
-      "id": "5SgVGhQBswgWRwsF",
-      "name": "Nightmare",
-      "fields": 5
-    },
-    {
-      "id": "RCv5y7iWlfNxkinx",
-      "name": "Pit Fiend",
-      "fields": 19
-    },
-    {
-      "id": "bwtkdzavdNHISgp4",
-      "name": "Quasit",
-      "fields": 4
-    },
-    {
-      "id": "qXzMsRTHEodqO8l2",
-      "name": "Rakshasa",
-      "fields": 37
-    },
-    {
-      "id": "VmdyZDjqAc8vdncY",
-      "name": "Succubus/Incubus",
-      "fields": 5
-    },
-    {
-      "id": "6oc29m5uzzzb0pk3",
-      "name": "Vrock",
-      "fields": 4
-    },
-    {
-      "id": "Aw2wmqGIatxe2ImI",
-      "name": "Cloud Giant",
-      "fields": 25
-    },
-    {
-      "id": "KLCkHep28HBfdsky",
-      "name": "Ettin",
-      "fields": 6
-    },
-    {
-      "id": "45Z5kogZEhawX1Ey",
-      "name": "Fire Giant",
-      "fields": 4
-    },
-    {
-      "id": "Buxe6dDK5Mw7kxe6",
-      "name": "Frost Giant",
-      "fields": 2
-    },
-    {
-      "id": "9g4N9sjyh8Ql46to",
-      "name": "Hill Giant",
-      "fields": 2
-    },
-    {
-      "id": "eIGowKTkEBC9gUzx",
-      "name": "Ogre",
-      "fields": 4
-    },
-    {
-      "id": "L1w8yBkInMscfJ3F",
-      "name": "Oni",
-      "fields": 26
-    },
-    {
-      "id": "SOin81NWijHRvXFK",
-      "name": "Stone Giant",
-      "fields": 4
-    },
-    {
-      "id": "68bAMIpe4jvDeR9G",
-      "name": "Storm Giant",
-      "fields": 23
-    },
-    {
-      "id": "ZHAFrnCwCz17dmLc",
-      "name": "Troll",
-      "fields": 3
-    },
-    {
-      "id": "CHEUjiYrVM9X0vIT",
-      "name": "Acolyte",
-      "fields": 17
-    },
-    {
-      "id": "B7lBOr1AahNZs4a6",
-      "name": "Archmage",
-      "fields": 71
-    },
-    {
-      "id": "EMvcuOpu7ABCmBWi",
-      "name": "Assassin",
-      "fields": 9
-    },
-    {
-      "id": "rb7OJt822wIO52qY",
-      "name": "Bandit Captain",
-      "fields": 7
-    },
-    {
-      "id": "n4TEv7inVUkyZviN",
-      "name": "Bandit",
-      "fields": 4
-    },
-    {
-      "id": "kz1t6xeXVwODpYb2",
-      "name": "Berserker",
-      "fields": 5
-    },
-    {
-      "id": "QtJairF0h18BRhEM",
-      "name": "Bugbear",
-      "fields": 8
-    },
-    {
-      "id": "SqZRuJ8lt2KGJBbq",
-      "name": "Commoner",
+      "id": "phbostCelestial0",
+      "name": "Celestial Steed",
       "fields": 1
     },
     {
-      "id": "tYfQIxCJT0WaaKmc",
-      "name": "Cult Fanatic",
-      "fields": 24
+      "id": "phbostFey0000000",
+      "name": "Fey Steed",
+      "fields": 0
     },
     {
-      "id": "qkLNA1lKMMJpxuWg",
-      "name": "Cultist",
-      "fields": 4
+      "id": "phbostFiend00000",
+      "name": "Fiend Steed",
+      "fields": 0
     },
     {
-      "id": "ZM1P6LoYSwMiIJN9",
-      "name": "Deep Gnome",
-      "fields": 15
-    },
-    {
-      "id": "1vaBSMUfOy6JPJ14",
-      "name": "Drow",
-      "fields": 13
-    },
-    {
-      "id": "K15Yl8JmB5iPircc",
-      "name": "Druid",
-      "fields": 25
-    },
-    {
-      "id": "iGBdQA3IuKsurcUy",
-      "name": "Duergar",
-      "fields": 9
-    },
-    {
-      "id": "fsPruAIDOg4tVrgb",
-      "name": "Gladiator",
-      "fields": 10
-    },
-    {
-      "id": "R2GPY9BhRmmwZwkh",
-      "name": "Gnoll",
-      "fields": 7
-    },
-    {
-      "id": "TjWQOgI3A4UAl7lC",
-      "name": "Goblin",
-      "fields": 7
-    },
-    {
-      "id": "GpeQYtlo8oGvGlkM",
-      "name": "Grimlock",
-      "fields": 3
-    },
-    {
-      "id": "E9CvDPDg5dFEpVjS",
-      "name": "Guard",
-      "fields": 4
-    },
-    {
-      "id": "5TmstVMURpVtmNR3",
-      "name": "Half-Red Dragon Veteran",
-      "fields": 7
-    },
-    {
-      "id": "6qnT52lZtZblgGw8",
-      "name": "Hobgoblin",
-      "fields": 6
-    },
-    {
-      "id": "D5UqYD1EnTrJaMTO",
-      "name": "Knight",
-      "fields": 8
-    },
-    {
-      "id": "5ngbctIMeEnuC1p1",
-      "name": "Kobold",
-      "fields": 4
-    },
-    {
-      "id": "57DofLgRQx16ARoc",
-      "name": "Lizardfolk",
-      "fields": 5
-    },
-    {
-      "id": "mQnsXanewsPiV7QE",
-      "name": "Mage",
-      "fields": 41
-    },
-    {
-      "id": "KUpbXdn1XmHEeOPk",
-      "name": "Merfolk",
-      "fields": 3
-    },
-    {
-      "id": "GlaCGcgIP6YjBjGc",
-      "name": "Noble",
-      "fields": 5
-    },
-    {
-      "id": "HB49mCOVBXwWeKWQ",
-      "name": "Orc",
-      "fields": 6
-    },
-    {
-      "id": "PVD5wRdyO7iCJPs1",
-      "name": "Priest",
-      "fields": 27
-    },
-    {
-      "id": "lyNBFmJdbh4NLRzz",
-      "name": "Sahuagin",
-      "fields": 6
-    },
-    {
-      "id": "O3ABqI55Ir1du1Xa",
-      "name": "Scout",
-      "fields": 5
-    },
-    {
-      "id": "13K3XK2A3wwxVKLD",
-      "name": "Spy",
-      "fields": 5
-    },
-    {
-      "id": "Cy3A0rsNMPLZozam",
-      "name": "Thug",
-      "fields": 6
-    },
-    {
-      "id": "nREPw9g94Bsb9sIl",
-      "name": "Tribal Warrior",
-      "fields": 4
-    },
-    {
-      "id": "J8xjoG4Dxb8WkHtV",
-      "name": "Veteran",
-      "fields": 6
-    },
-    {
-      "id": "oRBnO5OHoOZzlCOr",
-      "name": "Werebear",
-      "fields": 2
-    },
-    {
-      "id": "J9hgSaZODGjrNl9B",
-      "name": "Wereboar",
-      "fields": 2
-    },
-    {
-      "id": "CrnUJhTbkdZjCZsH",
-      "name": "Wererat",
+      "id": "phbmobOtherworld",
+      "name": "Otherworldly Steed",
       "fields": 1
     },
     {
-      "id": "zIr3NaNF0mWz5Ahq",
-      "name": "Weretiger",
+      "id": "phbhaoAnimatedOb",
+      "name": "Huge Animated Object",
       "fields": 1
     },
     {
-      "id": "7tRhrxuknTpHpYcA",
-      "name": "Werewolf",
+      "id": "phblaoAnimatedOb",
+      "name": "Large Animated Object",
       "fields": 1
     },
     {
-      "id": "nEC1BRwM8Lx9hLXW",
-      "name": "Androsphinx",
-      "fields": 44
-    },
-    {
-      "id": "Wcsjbl25uiUsyQwn",
-      "name": "Ankheg",
-      "fields": 2
-    },
-    {
-      "id": "hqj2yXtgwt64v3Lj",
-      "name": "Basilisk",
-      "fields": 2
-    },
-    {
-      "id": "x47ZnpHfYl0ptDM9",
-      "name": "Behir",
-      "fields": 4
-    },
-    {
-      "id": "1ES45ODWg3pCrkzv",
-      "name": "Bulette",
-      "fields": 3
-    },
-    {
-      "id": "5kZNNWzZ6HrfKuWf",
-      "name": "Centaur",
-      "fields": 5
-    },
-    {
-      "id": "kr6r8bhSehACPfZ8",
-      "name": "Chimera",
-      "fields": 3
-    },
-    {
-      "id": "EpYl7qifM5pq6W6B",
-      "name": "Cockatrice",
+      "id": "phbmaoAnimatedOb",
+      "name": "Medium Animated Object",
       "fields": 1
     },
     {
-      "id": "g7FSu2oU4YHPgWNA",
-      "name": "Darkmantle",
-      "fields": 4
-    },
-    {
-      "id": "PH78NBdvoaszAb61",
-      "name": "Death Dog",
-      "fields": 3
-    },
-    {
-      "id": "mWbrPhcKOz6oLXMV",
-      "name": "Doppelganger",
-      "fields": 5
-    },
-    {
-      "id": "1OQbxoZI5BtlB2ME",
-      "name": "Drider",
-      "fields": 14
-    },
-    {
-      "id": "aKt7vFAS1J0x3FQm",
-      "name": "Ettercap",
-      "fields": 6
-    },
-    {
-      "id": "nZthq6WHLhcdu3te",
-      "name": "Gorgon",
-      "fields": 3
-    },
-    {
-      "id": "tFJX45zj3QDc3Zli",
-      "name": "Grick",
-      "fields": 3
-    },
-    {
-      "id": "h052EIIUmRwJum65",
-      "name": "Griffon",
+      "id": "phbsaoAnimatedOb",
+      "name": "Small Animated Object",
       "fields": 1
     },
     {
-      "id": "8ExSFCar5Lbhdo7u",
-      "name": "Guardian Naga",
-      "fields": 39
-    },
-    {
-      "id": "6wbasdWWqtXeIAyD",
-      "name": "Gynosphinx",
-      "fields": 48
-    },
-    {
-      "id": "CqQ6pXQA5WXZNOm3",
-      "name": "Harpy",
-      "fields": 3
-    },
-    {
-      "id": "T2PExQE84ZcIbAXz",
-      "name": "Hippogriff",
+      "id": "phbtaoAnimatedOb",
+      "name": "Tiny Animated Object",
       "fields": 1
     },
     {
-      "id": "K4vsSlHqbBAHUDHY",
-      "name": "Hydra",
-      "fields": 6
-    },
-    {
-      "id": "kVg37NlPcACAzjCT",
-      "name": "Kraken",
-      "fields": 12
-    },
-    {
-      "id": "MnoL59nOOfYatAkQ",
-      "name": "Lamia",
-      "fields": 19
-    },
-    {
-      "id": "MAoCGF5VkQwhmgvI",
-      "name": "Manticore",
-      "fields": 4
-    },
-    {
-      "id": "eiifqZwYGi71r2Yl",
-      "name": "Medusa",
-      "fields": 4
-    },
-    {
-      "id": "1cwfYaACm5F0l4y3",
-      "name": "Merrow",
-      "fields": 4
-    },
-    {
-      "id": "hx240PG5r5qpRet3",
-      "name": "Mimic",
-      "fields": 3
-    },
-    {
-      "id": "pOPQU4UnR27zA0jf",
-      "name": "Minotaur",
-      "fields": 6
-    },
-    {
-      "id": "zY3W5MG7FjssENf6",
-      "name": "Owlbear",
-      "fields": 1
-    },
-    {
-      "id": "llSG0Hi4eGlRlQ4o",
-      "name": "Phase Spider",
-      "fields": 5
-    },
-    {
-      "id": "PtotS52HpHX596cZ",
-      "name": "Purple Worm",
-      "fields": 4
-    },
-    {
-      "id": "VBzqw2rOUvTuNOPI",
-      "name": "Remorhaz",
-      "fields": 3
-    },
-    {
-      "id": "p980augbCIdpK9ZX",
-      "name": "Roc",
-      "fields": 1
-    },
-    {
-      "id": "qZyLwdx7lj5d1wfD",
-      "name": "Roper",
-      "fields": 5
-    },
-    {
-      "id": "WJsxqbHU28D64lWT",
-      "name": "Rust Monster",
-      "fields": 4
-    },
-    {
-      "id": "BAT6ld8qJZetpycL",
-      "name": "Spirit Naga",
-      "fields": 35
-    },
-    {
-      "id": "KCvt4FdOVJbuZ3T0",
-      "name": "Tarrasque",
-      "fields": 11
-    },
-    {
-      "id": "yGTh874etxUckmAf",
-      "name": "Winter Wolf",
-      "fields": 4
-    },
-    {
-      "id": "VBkp2rGQKvMcCOus",
-      "name": "Worg",
-      "fields": 1
-    },
-    {
-      "id": "NwQpeeaMxAC3fRft",
-      "name": "Black Pudding",
-      "fields": 4
-    },
-    {
-      "id": "3fzQVYQhXxCXRa2o",
-      "name": "Gelatinous Cube",
-      "fields": 3
-    },
-    {
-      "id": "fqbFYtbtkrL53FOC",
-      "name": "Gray Ooze",
-      "fields": 4
-    },
-    {
-      "id": "xBhG7Dos3tkg9jWz",
-      "name": "Ochre Jelly",
-      "fields": 3
-    },
-    {
-      "id": "gaSTr7DFZJLmgI2J",
-      "name": "Awakened Shrub",
-      "fields": 1
-    },
-    {
-      "id": "UR2gWLFHmFwG7ReH",
-      "name": "Awakened Tree",
-      "fields": 1
-    },
-    {
-      "id": "gGeLeV411iQ5Yijs",
-      "name": "Shambling Mound",
-      "fields": 3
-    },
-    {
-      "id": "TaK6nQMGqZ0y8gt7",
-      "name": "Shrieker",
-      "fields": 2
-    },
-    {
-      "id": "NB6wUgVqeOQtsQKu",
-      "name": "Treant",
-      "fields": 4
-    },
-    {
-      "id": "7EmUVycEASn7SFL0",
-      "name": "Violet Fungus",
-      "fields": 2
-    },
-    {
-      "id": "tuHyePQ9GazMTyc0",
+      "id": "phbsplArcaneEye0",
       "name": "Arcane Eye",
       "fields": 0
     },
     {
-      "id": "iHj5Tkm6HRgXuaWP",
+      "id": "phbsplBigbysHand",
       "name": "Arcane Hand",
       "fields": 0
     },
     {
-      "id": "Tac7eq0AXJco0nml",
+      "id": "phbsplMordSword0",
       "name": "Arcane Sword",
       "fields": 0
     },
     {
-      "id": "JNmHqTwkWayvkH37",
-      "name": "Dancing Lights (medium)",
+      "id": "phbSpectralAnima",
+      "name": "Conjured Animals",
       "fields": 0
     },
     {
-      "id": "UrXp9O9N7DvdH9nL",
-      "name": "Dancing Lights (tiny)",
+      "id": "phbsplConjuredEl",
+      "name": "Conjured Air Elemental",
       "fields": 0
     },
     {
-      "id": "CoRG225xaZf4ewLF",
+      "id": "phbConjuredEarth",
+      "name": "Conjured Earth Elemental",
+      "fields": 0
+    },
+    {
+      "id": "phbConjuredFireE",
+      "name": "Conjured Fire Elemental",
+      "fields": 0
+    },
+    {
+      "id": "phbConjuredWater",
+      "name": "Conjured Water Elemental",
+      "fields": 0
+    },
+    {
+      "id": "phbsplConjuredFe",
+      "name": "Conjured Fey",
+      "fields": 0
+    },
+    {
+      "id": "phbsplMediumDanc",
+      "name": "Dancing Light (Medium)",
+      "fields": 0
+    },
+    {
+      "id": "phbsplTinyDancin",
+      "name": "Dancing Light (Tiny)",
+      "fields": 0
+    },
+    {
+      "id": "phbDuplicate0000",
+      "name": "Duplicate",
+      "fields": 0
+    },
+    {
+      "id": "phbmobFaithfulHo",
+      "name": "Faithful Hound",
+      "fields": 0
+    },
+    {
+      "id": "phbsplFlamingSph",
+      "name": "Flaming Sphere",
+      "fields": 1
+    },
+    {
+      "id": "phbsplFloatingDi",
+      "name": "Floating Disk",
+      "fields": 0
+    },
+    {
+      "id": "phbsplGuardianof",
       "name": "Guardian of Faith",
       "fields": 0
     },
     {
-      "id": "abG4qRbHQzehlVYz",
-      "name": "Huge Animated Object",
+      "id": "phbiluCreature00",
+      "name": "Illusory Creature",
       "fields": 0
     },
     {
-      "id": "cI49DUvHgcPFmnk3",
-      "name": "Large Animated Object",
+      "id": "phbiluObject0000",
+      "name": "Illusory Object",
       "fields": 0
     },
     {
-      "id": "zwT2WjWo7cTm2631",
+      "id": "phbiluSensory000",
+      "name": "Illusory Phenomenon",
+      "fields": 0
+    },
+    {
+      "id": "phbInvisibleSens",
+      "name": "Invisible Sensor",
+      "fields": 0
+    },
+    {
+      "id": "phbsplLight00000",
+      "name": "Light",
+      "fields": 0
+    },
+    {
+      "id": "phbsplMageHand00",
       "name": "Mage Hand",
       "fields": 0
     },
     {
-      "id": "BImoeCT97rI3nKmG",
-      "name": "Medium Animated Object",
+      "id": "phbsumPhantomSte",
+      "name": "Phantom Steed",
       "fields": 0
     },
     {
-      "id": "nvTVjot7vdzWxMt7",
-      "name": "Small Animated Object",
+      "id": "phbsplSecretChes",
+      "name": "Secret Chest",
       "fields": 0
     },
     {
-      "id": "oT08GcXHkvnKJTdA",
-      "name": "Tiny Animated Object",
+      "id": "phbsplSpiritualW",
+      "name": "Spiritual Weapon",
       "fields": 0
     },
     {
-      "id": "BTQz2q4JJVQn8W5W",
+      "id": "phbsplUnseenServ",
       "name": "Unseen Servant",
       "fields": 0
     },
     {
-      "id": "XiSWKZzAUxdmFOLL",
-      "name": "Avatar of Death",
+      "id": "mmAnimatedArmor0",
+      "name": "Animated Armor",
       "fields": 4
     },
     {
-      "id": "IyIybE5t2adMEVUM",
-      "name": "Ghast",
-      "fields": 3
+      "id": "mmAnimatedFlying",
+      "name": "Animated Flying Sword",
+      "fields": 2
     },
     {
-      "id": "qoFEjfrANBdrCP6m",
-      "name": "Ghost",
+      "id": "mmAnimatedRugOfS",
+      "name": "Animated Rug of Smothering",
+      "fields": 5
+    },
+    {
+      "id": "mmClayGolem00000",
+      "name": "Clay Golem",
+      "fields": 18
+    },
+    {
+      "id": "mmFleshGolem0000",
+      "name": "Flesh Golem",
+      "fields": 23
+    },
+    {
+      "id": "mmGorgon00000000",
+      "name": "Gorgon",
+      "fields": 12
+    },
+    {
+      "id": "mmHomunculus0000",
+      "name": "Homunculus",
+      "fields": 4
+    },
+    {
+      "id": "mmIronGolem00000",
+      "name": "Iron Golem",
+      "fields": 15
+    },
+    {
+      "id": "mmShieldGuardian",
+      "name": "Shield Guardian",
+      "fields": 15
+    },
+    {
+      "id": "mmStoneGolem0000",
+      "name": "Stone Golem",
+      "fields": 14
+    },
+    {
+      "id": "mmAdultBlackDrag",
+      "name": "Adult Black Dragon",
+      "fields": 47
+    },
+    {
+      "id": "mmAdultBlueDrago",
+      "name": "Adult Blue Dragon",
+      "fields": 48
+    },
+    {
+      "id": "mmAdultBrassDrag",
+      "name": "Adult Brass Dragon",
+      "fields": 50
+    },
+    {
+      "id": "mmAdultBronzeDra",
+      "name": "Adult Bronze Dragon",
+      "fields": 48
+    },
+    {
+      "id": "mmAdultCopperDra",
+      "name": "Adult Copper Dragon",
+      "fields": 48
+    },
+    {
+      "id": "mmAdultGoldDrago",
+      "name": "Adult Gold Dragon",
+      "fields": 43
+    },
+    {
+      "id": "mmAdultGreenDrag",
+      "name": "Adult Green Dragon",
+      "fields": 37
+    },
+    {
+      "id": "mmAdultRedDragon",
+      "name": "Adult Red Dragon",
+      "fields": 30
+    },
+    {
+      "id": "mmAdultSilverDra",
+      "name": "Adult Silver Dragon",
+      "fields": 50
+    },
+    {
+      "id": "mmAdultWhiteDrag",
+      "name": "Adult White Dragon",
+      "fields": 25
+    },
+    {
+      "id": "mmAncientBlackDr",
+      "name": "Ancient Black Dragon",
+      "fields": 53
+    },
+    {
+      "id": "mmAncientBlueDra",
+      "name": "Ancient Blue Dragon",
+      "fields": 52
+    },
+    {
+      "id": "mmAncientBrassDr",
+      "name": "Ancient Brass Dragon",
+      "fields": 57
+    },
+    {
+      "id": "mmAncientBronzeD",
+      "name": "Ancient Bronze Dragon",
+      "fields": 69
+    },
+    {
+      "id": "mmAncientCopperD",
+      "name": "Ancient Copper Dragon",
+      "fields": 46
+    },
+    {
+      "id": "mmAncientGoldDra",
+      "name": "Ancient Gold Dragon",
+      "fields": 48
+    },
+    {
+      "id": "mmAncientGreenDr",
+      "name": "Ancient Green Dragon",
+      "fields": 41
+    },
+    {
+      "id": "mmAncientRedDrag",
+      "name": "Ancient Red Dragon",
+      "fields": 41
+    },
+    {
+      "id": "mmAncientSilverD",
+      "name": "Ancient Silver Dragon",
+      "fields": 58
+    },
+    {
+      "id": "mmAncientWhiteDr",
+      "name": "Ancient White Dragon",
+      "fields": 25
+    },
+    {
+      "id": "mmBlackDragonWyr",
+      "name": "Black Dragon Wyrmling",
+      "fields": 8
+    },
+    {
+      "id": "mmBlueDragonWyrm",
+      "name": "Blue Dragon Wyrmling",
       "fields": 6
     },
     {
-      "id": "OBujQLLPSmlJiZnL",
+      "id": "mmBrassDragonWyr",
+      "name": "Brass Dragon Wyrmling",
+      "fields": 12
+    },
+    {
+      "id": "mmBronzeDragonWy",
+      "name": "Bronze Dragon Wyrmling",
+      "fields": 13
+    },
+    {
+      "id": "mmCopperDragonWy",
+      "name": "Copper Dragon Wyrmling",
+      "fields": 7
+    },
+    {
+      "id": "mmDragonTurtle00",
+      "name": "Dragon Turtle",
+      "fields": 13
+    },
+    {
+      "id": "mmGoldDragonWyrm",
+      "name": "Gold Dragon Wyrmling",
+      "fields": 12
+    },
+    {
+      "id": "mmGreenDragonWyr",
+      "name": "Green Dragon Wyrmling",
+      "fields": 9
+    },
+    {
+      "id": "mmHalfdragon0000",
+      "name": "Half-Dragon",
+      "fields": 17
+    },
+    {
+      "id": "mmKoboldWarrior0",
+      "name": "Kobold Warrior",
+      "fields": 7
+    },
+    {
+      "id": "mmPseudodragon00",
+      "name": "Pseudodragon",
+      "fields": 8
+    },
+    {
+      "id": "mmRedDragonWyrml",
+      "name": "Red Dragon Wyrmling",
+      "fields": 5
+    },
+    {
+      "id": "mmSilverDragonWy",
+      "name": "Silver Dragon Wyrmling",
+      "fields": 13
+    },
+    {
+      "id": "mmWhiteDragonWyr",
+      "name": "White Dragon Wyrmling",
+      "fields": 8
+    },
+    {
+      "id": "mmWyvern00000000",
+      "name": "Wyvern",
+      "fields": 6
+    },
+    {
+      "id": "mmYoungBlackDrag",
+      "name": "Young Black Dragon",
+      "fields": 8
+    },
+    {
+      "id": "mmYoungBlueDrago",
+      "name": "Young Blue Dragon",
+      "fields": 6
+    },
+    {
+      "id": "mmYoungBrassDrag",
+      "name": "Young Brass Dragon",
+      "fields": 14
+    },
+    {
+      "id": "mmYoungBronzeDra",
+      "name": "Young Bronze Dragon",
+      "fields": 12
+    },
+    {
+      "id": "mmYoungCopperDra",
+      "name": "Young Copper Dragon",
+      "fields": 9
+    },
+    {
+      "id": "mmYoungGoldDrago",
+      "name": "Young Gold Dragon",
+      "fields": 12
+    },
+    {
+      "id": "mmYoungGreenDrag",
+      "name": "Young Green Dragon",
+      "fields": 9
+    },
+    {
+      "id": "mmYoungRedDragon",
+      "name": "Young Red Dragon",
+      "fields": 5
+    },
+    {
+      "id": "mmYoungSilverDra",
+      "name": "Young Silver Dragon",
+      "fields": 13
+    },
+    {
+      "id": "mmYoungWhiteDrag",
+      "name": "Young White Dragon",
+      "fields": 8
+    },
+    {
+      "id": "mmAirElemental00",
+      "name": "Air Elemental",
+      "fields": 10
+    },
+    {
+      "id": "mmAzerSentinel00",
+      "name": "Azer Sentinel",
+      "fields": 4
+    },
+    {
+      "id": "mmDjinni00000000",
+      "name": "Djinni",
+      "fields": 66
+    },
+    {
+      "id": "mmDustMephit0000",
+      "name": "Dust Mephit",
+      "fields": 14
+    },
+    {
+      "id": "mmEarthElemental",
+      "name": "Earth Elemental",
+      "fields": 12
+    },
+    {
+      "id": "mmEfreeti0000000",
+      "name": "Efreeti",
+      "fields": 53
+    },
+    {
+      "id": "mmFireElemental0",
+      "name": "Fire Elemental",
+      "fields": 13
+    },
+    {
+      "id": "mmGargoyle000000",
+      "name": "Gargoyle",
+      "fields": 7
+    },
+    {
+      "id": "mmIceMephit00000",
+      "name": "Ice Mephit",
+      "fields": 10
+    },
+    {
+      "id": "mmInvisibleStalk",
+      "name": "Invisible Stalker",
+      "fields": 13
+    },
+    {
+      "id": "mmMagmaMephit000",
+      "name": "Magma Mephit",
+      "fields": 5
+    },
+    {
+      "id": "mmMagmin00000000",
+      "name": "Magmin",
+      "fields": 6
+    },
+    {
+      "id": "mmMerfolkSkirmis",
+      "name": "Merfolk Skirmisher",
+      "fields": 6
+    },
+    {
+      "id": "mmSalamander0000",
+      "name": "Salamander",
+      "fields": 10
+    },
+    {
+      "id": "mmSteamMephit000",
+      "name": "Steam Mephit",
+      "fields": 9
+    },
+    {
+      "id": "mmWaterElemental",
+      "name": "Water Elemental",
+      "fields": 17
+    },
+    {
+      "id": "mmXorn0000000000",
+      "name": "Xorn",
+      "fields": 12
+    },
+    {
+      "id": "mmBlinkDog000000",
+      "name": "Blink Dog",
+      "fields": 6
+    },
+    {
+      "id": "mmBugbearStalker",
+      "name": "Bugbear Stalker",
+      "fields": 11
+    },
+    {
+      "id": "mmBugbearWarrior",
+      "name": "Bugbear Warrior",
+      "fields": 9
+    },
+    {
+      "id": "mmCentaurTrooper",
+      "name": "Centaur Trooper",
+      "fields": 9
+    },
+    {
+      "id": "mmDryad000000000",
+      "name": "Dryad",
+      "fields": 33
+    },
+    {
+      "id": "mmGoblinBoss0000",
+      "name": "Goblin Boss",
+      "fields": 13
+    },
+    {
+      "id": "mmGoblinMinion00",
+      "name": "Goblin Minion",
+      "fields": 5
+    },
+    {
+      "id": "mmGoblinWarrior0",
+      "name": "Goblin Warrior",
+      "fields": 9
+    },
+    {
+      "id": "mmGreenHag000000",
+      "name": "Green Hag",
+      "fields": 59
+    },
+    {
+      "id": "mmHobgoblinCapta",
+      "name": "Hobgoblin Captain",
+      "fields": 8
+    },
+    {
+      "id": "mmHobgoblinWarri",
+      "name": "Hobgoblin Warrior",
+      "fields": 8
+    },
+    {
+      "id": "mmSatyr000000000",
+      "name": "Satyr",
+      "fields": 5
+    },
+    {
+      "id": "mmSeaHag00000000",
+      "name": "Sea Hag",
+      "fields": 48
+    },
+    {
+      "id": "mmSprite00000000",
+      "name": "Sprite",
+      "fields": 16
+    },
+    {
+      "id": "mmWorg0000000000",
+      "name": "Worg",
+      "fields": 2
+    },
+    {
+      "id": "mmBalor000000000",
+      "name": "Balor",
+      "fields": 19
+    },
+    {
+      "id": "mmBarbedDevil000",
+      "name": "Barbed Devil",
+      "fields": 13
+    },
+    {
+      "id": "mmBeardedDevil00",
+      "name": "Bearded Devil",
+      "fields": 10
+    },
+    {
+      "id": "mmBoneDevil00000",
+      "name": "Bone Devil",
+      "fields": 12
+    },
+    {
+      "id": "mmChainDevil0000",
+      "name": "Chain Devil",
+      "fields": 20
+    },
+    {
+      "id": "mmDretch00000000",
+      "name": "Dretch",
+      "fields": 6
+    },
+    {
+      "id": "mmErinyes0000000",
+      "name": "Erinyes",
+      "fields": 17
+    },
+    {
+      "id": "mmGlabrezu000000",
+      "name": "Glabrezu",
+      "fields": 36
+    },
+    {
+      "id": "mmGnollWarrior00",
+      "name": "Gnoll Warrior",
+      "fields": 4
+    },
+    {
+      "id": "mmHellHound00000",
+      "name": "Hell Hound",
+      "fields": 8
+    },
+    {
+      "id": "mmHezrou00000000",
+      "name": "Hezrou",
+      "fields": 14
+    },
+    {
+      "id": "mmHornedDevil000",
+      "name": "Horned Devil",
+      "fields": 15
+    },
+    {
+      "id": "mmIceDevil000000",
+      "name": "Ice Devil",
+      "fields": 19
+    },
+    {
+      "id": "mmImp00000000000",
+      "name": "Imp",
+      "fields": 12
+    },
+    {
+      "id": "mmIncubus0000000",
+      "name": "Incubus",
+      "fields": 31
+    },
+    {
+      "id": "mmLamia000000000",
+      "name": "Lamia",
+      "fields": 38
+    },
+    {
+      "id": "mmLemure00000000",
+      "name": "Lemure",
+      "fields": 6
+    },
+    {
+      "id": "mmMarilith000000",
+      "name": "Marilith",
+      "fields": 21
+    },
+    {
+      "id": "mmNalfeshnee0000",
+      "name": "Nalfeshnee",
+      "fields": 19
+    },
+    {
+      "id": "mmNightHag000000",
+      "name": "Night Hag",
+      "fields": 66
+    },
+    {
+      "id": "mmNightmare00000",
+      "name": "Nightmare",
+      "fields": 10
+    },
+    {
+      "id": "mmOni00000000000",
+      "name": "Oni",
+      "fields": 37
+    },
+    {
+      "id": "mmPitFiend000000",
+      "name": "Pit Fiend",
+      "fields": 33
+    },
+    {
+      "id": "mmQuasit00000000",
+      "name": "Quasit",
+      "fields": 15
+    },
+    {
+      "id": "mmRakshasa000000",
+      "name": "Rakshasa",
+      "fields": 51
+    },
+    {
+      "id": "mmSahuaginWarrio",
+      "name": "Sahuagin Warrior",
+      "fields": 12
+    },
+    {
+      "id": "mmSpiritNaga0000",
+      "name": "Spirit Naga",
+      "fields": 39
+    },
+    {
+      "id": "mmSuccubus000000",
+      "name": "Succubus",
+      "fields": 18
+    },
+    {
+      "id": "mmVrock000000000",
+      "name": "Vrock",
+      "fields": 18
+    },
+    {
+      "id": "mmCloudGiant0000",
+      "name": "Cloud Giant",
+      "fields": 32
+    },
+    {
+      "id": "mmEttin000000000",
+      "name": "Ettin",
+      "fields": 3
+    },
+    {
+      "id": "mmFireGiant00000",
+      "name": "Fire Giant",
+      "fields": 8
+    },
+    {
+      "id": "mmFrostGiant0000",
+      "name": "Frost Giant",
+      "fields": 11
+    },
+    {
+      "id": "mmHillGiant00000",
+      "name": "Hill Giant",
+      "fields": 9
+    },
+    {
+      "id": "mmOgre0000000000",
+      "name": "Ogre",
+      "fields": 2
+    },
+    {
+      "id": "mmStoneGiant0000",
+      "name": "Stone Giant",
+      "fields": 11
+    },
+    {
+      "id": "mmStormGiant0000",
+      "name": "Storm Giant",
+      "fields": 26
+    },
+    {
+      "id": "mmTrollLimb00000",
+      "name": "Troll Limb",
+      "fields": 8
+    },
+    {
+      "id": "mmTroll000000000",
+      "name": "Troll",
+      "fields": 24
+    },
+    {
+      "id": "mmArchmage000000",
+      "name": "Archmage",
+      "fields": 75
+    },
+    {
+      "id": "mmAssassin000000",
+      "name": "Assassin",
+      "fields": 9
+    },
+    {
+      "id": "mmBanditCaptain0",
+      "name": "Bandit Captain",
+      "fields": 8
+    },
+    {
+      "id": "mmBandit00000000",
+      "name": "Bandit",
+      "fields": 3
+    },
+    {
+      "id": "mmBerserker00000",
+      "name": "Berserker",
+      "fields": 5
+    },
+    {
+      "id": "mmCommoner000000",
+      "name": "Commoner",
+      "fields": 3
+    },
+    {
+      "id": "mmCultistFanatic",
+      "name": "Cultist Fanatic",
+      "fields": 19
+    },
+    {
+      "id": "mmCultist0000000",
+      "name": "Cultist",
+      "fields": 2
+    },
+    {
+      "id": "mmDruid000000000",
+      "name": "Druid",
+      "fields": 31
+    },
+    {
+      "id": "mmGladiator00000",
+      "name": "Gladiator",
+      "fields": 13
+    },
+    {
+      "id": "mmGuardCaptain00",
+      "name": "Guard Captain",
+      "fields": 6
+    },
+    {
+      "id": "mmGuard000000000",
+      "name": "Guard",
+      "fields": 4
+    },
+    {
+      "id": "mmKnight00000000",
+      "name": "Knight",
+      "fields": 8
+    },
+    {
+      "id": "mmMage0000000000",
+      "name": "Mage",
+      "fields": 45
+    },
+    {
+      "id": "mmNoble000000000",
+      "name": "Noble",
+      "fields": 6
+    },
+    {
+      "id": "mmPirateCaptain0",
+      "name": "Pirate Captain",
+      "fields": 12
+    },
+    {
+      "id": "mmPirate00000000",
+      "name": "Pirate",
+      "fields": 8
+    },
+    {
+      "id": "mmPriestAcolyte0",
+      "name": "Priest Acolyte",
+      "fields": 24
+    },
+    {
+      "id": "mmPriest00000000",
+      "name": "Priest",
+      "fields": 24
+    },
+    {
+      "id": "mmScout000000000",
+      "name": "Scout",
+      "fields": 4
+    },
+    {
+      "id": "mmSpy00000000000",
+      "name": "Spy",
+      "fields": 3
+    },
+    {
+      "id": "mmToughBoss00000",
+      "name": "Tough Boss",
+      "fields": 7
+    },
+    {
+      "id": "mmTough000000000",
+      "name": "Tough",
+      "fields": 6
+    },
+    {
+      "id": "mmVampireFamilia",
+      "name": "Vampire Familiar",
+      "fields": 10
+    },
+    {
+      "id": "mmWarriorInfantr",
+      "name": "Warrior Infantry",
+      "fields": 3
+    },
+    {
+      "id": "mmWarriorVeteran",
+      "name": "Warrior Veteran",
+      "fields": 8
+    },
+    {
+      "id": "dmgApparatusofKw",
+      "name": "Apparatus of the Crab",
+      "fields": 1
+    },
+    {
+      "id": "dmgAvatarofDeath",
+      "name": "Avatar of Death",
+      "fields": 1
+    },
+    {
+      "id": "dmg3x5CarpetofFl",
+      "name": "Carpet of Flying (3 by 5 ft.)",
+      "fields": 0
+    },
+    {
+      "id": "dmg4x6CarpetofFl",
+      "name": "Carpet of Flying (4 by 6 ft.)",
+      "fields": 0
+    },
+    {
+      "id": "dmg5x7CarpetofFl",
+      "name": "Carpet of Flying (5 by 7 ft.)",
+      "fields": 0
+    },
+    {
+      "id": "dmg6x9CarpetofFl",
+      "name": "Carpet of Flying (6 by 9 ft.)",
+      "fields": 0
+    },
+    {
+      "id": "dmggwsDancingSwo",
+      "name": "Dancing Sword",
+      "fields": 5
+    },
+    {
+      "id": "dmgqftFloatingWh",
+      "name": "Floating Whip",
+      "fields": 0
+    },
+    {
+      "id": "dmgGiantFly00000",
+      "name": "Giant Fly",
+      "fields": 0
+    },
+    {
+      "id": "dmgGoatofTraveli",
+      "name": "Goat of Traveling",
+      "fields": 0
+    },
+    {
+      "id": "dmgIllusoryCreat",
+      "name": "Illusory Creature",
+      "fields": 0
+    },
+    {
+      "id": "mmAnkheg00000000",
+      "name": "Ankheg",
+      "fields": 5
+    },
+    {
+      "id": "mmAxeBeak0000000",
+      "name": "Axe Beak",
+      "fields": 2
+    },
+    {
+      "id": "mmBasilisk000000",
+      "name": "Basilisk",
+      "fields": 11
+    },
+    {
+      "id": "mmBehir000000000",
+      "name": "Behir",
+      "fields": 18
+    },
+    {
+      "id": "mmBulette0000000",
+      "name": "Bulette",
+      "fields": 12
+    },
+    {
+      "id": "mmChimera0000000",
+      "name": "Chimera",
+      "fields": 9
+    },
+    {
+      "id": "mmCockatrice0000",
+      "name": "Cockatrice",
+      "fields": 8
+    },
+    {
+      "id": "mmDeathDog000000",
+      "name": "Death Dog",
+      "fields": 3
+    },
+    {
+      "id": "mmDoppelganger00",
+      "name": "Doppelganger",
+      "fields": 16
+    },
+    {
+      "id": "mmDrider00000000",
+      "name": "Drider",
+      "fields": 24
+    },
+    {
+      "id": "mmEttercap000000",
+      "name": "Ettercap",
+      "fields": 15
+    },
+    {
+      "id": "mmFlyingSnake000",
+      "name": "Flying Snake",
+      "fields": 6
+    },
+    {
+      "id": "mmGiantVulture00",
+      "name": "Giant Vulture",
+      "fields": 7
+    },
+    {
+      "id": "mmGriffon0000000",
+      "name": "Griffon",
+      "fields": 2
+    },
+    {
+      "id": "mmHarpy000000000",
+      "name": "Harpy",
+      "fields": 7
+    },
+    {
+      "id": "mmHippogriff0000",
+      "name": "Hippogriff",
+      "fields": 6
+    },
+    {
+      "id": "mmHydra000000000",
+      "name": "Hydra",
+      "fields": 9
+    },
+    {
+      "id": "mmKraken00000000",
+      "name": "Kraken",
+      "fields": 31
+    },
+    {
+      "id": "mmManticore00000",
+      "name": "Manticore",
+      "fields": 5
+    },
+    {
+      "id": "mmMedusa00000000",
+      "name": "Medusa",
+      "fields": 15
+    },
+    {
+      "id": "mmMerrow00000000",
+      "name": "Merrow",
+      "fields": 10
+    },
+    {
+      "id": "mmMimic000000000",
+      "name": "Mimic",
+      "fields": 12
+    },
+    {
+      "id": "mmMinotaurOfBaph",
+      "name": "Minotaur of Baphomet",
+      "fields": 7
+    },
+    {
+      "id": "mmOwlbear0000000",
+      "name": "Owlbear",
+      "fields": 3
+    },
+    {
+      "id": "mmPhaseSpider000",
+      "name": "Phase Spider",
+      "fields": 12
+    },
+    {
+      "id": "mmPurpleWorm0000",
+      "name": "Purple Worm",
+      "fields": 14
+    },
+    {
+      "id": "mmRemorhaz000000",
+      "name": "Remorhaz",
+      "fields": 12
+    },
+    {
+      "id": "mmRoc00000000000",
+      "name": "Roc",
+      "fields": 7
+    },
+    {
+      "id": "mmRustMonster000",
+      "name": "Rust Monster",
+      "fields": 15
+    },
+    {
+      "id": "mmStirge00000000",
+      "name": "Stirge",
+      "fields": 1
+    },
+    {
+      "id": "mmTarrasque00000",
+      "name": "Tarrasque",
+      "fields": 36
+    },
+    {
+      "id": "mmWerebear000000",
+      "name": "Werebear",
+      "fields": 5
+    },
+    {
+      "id": "mmWereboar000000",
+      "name": "Wereboar",
+      "fields": 4
+    },
+    {
+      "id": "mmWererat0000000",
+      "name": "Wererat",
+      "fields": 6
+    },
+    {
+      "id": "mmWeretiger00000",
+      "name": "Weretiger",
+      "fields": 9
+    },
+    {
+      "id": "mmWerewolf000000",
+      "name": "Werewolf",
+      "fields": 10
+    },
+    {
+      "id": "mmWinterWolf0000",
+      "name": "Winter Wolf",
+      "fields": 7
+    },
+    {
+      "id": "mmBlackPudding00",
+      "name": "Black Pudding",
+      "fields": 15
+    },
+    {
+      "id": "mmGelatinousCube",
+      "name": "Gelatinous Cube",
+      "fields": 14
+    },
+    {
+      "id": "mmGrayOoze000000",
+      "name": "Gray Ooze",
+      "fields": 6
+    },
+    {
+      "id": "mmOchreJelly0000",
+      "name": "Ochre Jelly",
+      "fields": 9
+    },
+    {
+      "id": "mmAwakenedShrub0",
+      "name": "Awakened Shrub",
+      "fields": 2
+    },
+    {
+      "id": "mmAwakenedTree00",
+      "name": "Awakened Tree",
+      "fields": 2
+    },
+    {
+      "id": "mmShamblingMound",
+      "name": "Shambling Mound",
+      "fields": 10
+    },
+    {
+      "id": "mmShriekerFungus",
+      "name": "Shrieker Fungus",
+      "fields": 3
+    },
+    {
+      "id": "mmTreant00000000",
+      "name": "Treant",
+      "fields": 8
+    },
+    {
+      "id": "mmVioletFungus00",
+      "name": "Violet Fungus",
+      "fields": 4
+    },
+    {
+      "id": "AkraLv0100000000",
+      "name": "Akra",
+      "fields": 116
+    },
+    {
+      "id": "AothLv0100000000",
+      "name": "Aoth",
+      "fields": 88
+    },
+    {
+      "id": "BeiroLv010000000",
+      "name": "Beiro",
+      "fields": 99
+    },
+    {
+      "id": "KruskLv010000000",
+      "name": "Krusk",
+      "fields": 58
+    },
+    {
+      "id": "MerricLv01000000",
+      "name": "Merric",
+      "fields": 59
+    },
+    {
+      "id": "MorthosLv0100000",
+      "name": "Morthos",
+      "fields": 87
+    },
+    {
+      "id": "PerrinLv01000000",
+      "name": "Perrin",
+      "fields": 96
+    },
+    {
+      "id": "QuillatheLv01000",
+      "name": "Quillathe",
+      "fields": 84
+    },
+    {
+      "id": "RandalLv01000000",
+      "name": "Randal",
+      "fields": 72
+    },
+    {
+      "id": "RiswynnLv0100000",
+      "name": "Riswynn",
+      "fields": 75
+    },
+    {
+      "id": "SefrisLv01000000",
+      "name": "Sefris",
+      "fields": 91
+    },
+    {
+      "id": "ZannaLv010000000",
+      "name": "Zanna",
+      "fields": 101
+    },
+    {
+      "id": "AkraLv1100000000",
+      "name": "Akra",
+      "fields": 298
+    },
+    {
+      "id": "AothLv1100000000",
+      "name": "Aoth",
+      "fields": 257
+    },
+    {
+      "id": "BeiroLv110000000",
+      "name": "Beiro",
+      "fields": 249
+    },
+    {
+      "id": "KruskLv110000000",
+      "name": "Krusk",
+      "fields": 199
+    },
+    {
+      "id": "MerricLv11000000",
+      "name": "Merric",
+      "fields": 139
+    },
+    {
+      "id": "MorthosLv1100000",
+      "name": "Morthos",
+      "fields": 245
+    },
+    {
+      "id": "PerrinLv11000000",
+      "name": "Perrin",
+      "fields": 161
+    },
+    {
+      "id": "QuillatheLv11000",
+      "name": "Quillathe",
+      "fields": 190
+    },
+    {
+      "id": "RandalLv11000000",
+      "name": "Randal",
+      "fields": 121
+    },
+    {
+      "id": "RiswynnLv1100000",
+      "name": "Riswynn",
+      "fields": 158
+    },
+    {
+      "id": "SefrisLv11000000",
+      "name": "Sefris",
+      "fields": 315
+    },
+    {
+      "id": "ZannaLv110000000",
+      "name": "Zanna",
+      "fields": 258
+    },
+    {
+      "id": "AkraLv1700000000",
+      "name": "Akra",
+      "fields": 331
+    },
+    {
+      "id": "AothLv1700000000",
+      "name": "Aoth",
+      "fields": 297
+    },
+    {
+      "id": "BeiroLv170000000",
+      "name": "Beiro",
+      "fields": 281
+    },
+    {
+      "id": "KruskLv170000000",
+      "name": "Krusk",
+      "fields": 248
+    },
+    {
+      "id": "MerricLv17000000",
+      "name": "Merric",
+      "fields": 164
+    },
+    {
+      "id": "MorthosLv1700000",
+      "name": "Morthos",
+      "fields": 322
+    },
+    {
+      "id": "PerrinLv17000000",
+      "name": "Perrin",
+      "fields": 193
+    },
+    {
+      "id": "QuillatheLv17000",
+      "name": "Quillathe",
+      "fields": 230
+    },
+    {
+      "id": "RandalLv17000000",
+      "name": "Randal",
+      "fields": 145
+    },
+    {
+      "id": "RiswynnLv1700000",
+      "name": "Riswynn",
+      "fields": 324
+    },
+    {
+      "id": "SefrisLv17000000",
+      "name": "Sefris",
+      "fields": 376
+    },
+    {
+      "id": "ZannaLv170000000",
+      "name": "Zanna",
+      "fields": 367
+    },
+    {
+      "id": "AkraLv0500000000",
+      "name": "Akra",
+      "fields": 205
+    },
+    {
+      "id": "AothLv0500000000",
+      "name": "Aoth",
+      "fields": 202
+    },
+    {
+      "id": "BeiroLv050000000",
+      "name": "Beiro",
+      "fields": 173
+    },
+    {
+      "id": "KruskLv050000000",
+      "name": "Krusk",
+      "fields": 146
+    },
+    {
+      "id": "MerricLv05000000",
+      "name": "Merric",
+      "fields": 95
+    },
+    {
+      "id": "MorthosLv0500000",
+      "name": "Morthos",
+      "fields": 174
+    },
+    {
+      "id": "PerrinLv05000000",
+      "name": "Perrin",
+      "fields": 139
+    },
+    {
+      "id": "QuillatheLv05000",
+      "name": "Quillathe",
+      "fields": 153
+    },
+    {
+      "id": "RandalLv05000000",
+      "name": "Randal",
+      "fields": 93
+    },
+    {
+      "id": "RiswynnLv0500000",
+      "name": "Riswynn",
+      "fields": 122
+    },
+    {
+      "id": "SefrisLv05000000",
+      "name": "Sefris",
+      "fields": 214
+    },
+    {
+      "id": "ZannaLv050000000",
+      "name": "Zanna",
+      "fields": 162
+    },
+    {
+      "id": "phbmobDraconicSp",
+      "name": "Draconic Spirit",
+      "fields": 2
+    },
+    {
+      "id": "phbginGiantCenti",
+      "name": "Giant Centipede",
+      "fields": 0
+    },
+    {
+      "id": "phbginGiantSpide",
+      "name": "Giant Spider",
+      "fields": 0
+    },
+    {
+      "id": "phbginGiantWasp0",
+      "name": "Giant Wasp",
+      "fields": 0
+    },
+    {
+      "id": "phbmobGiantInsec",
+      "name": "Giant Insect",
+      "fields": 0
+    },
+    {
+      "id": "mmSwarmOfBats000",
+      "name": "Swarm of Bats",
+      "fields": 4
+    },
+    {
+      "id": "mmSwarmOfCrawlin",
+      "name": "Swarm of Crawling Claws",
+      "fields": 5
+    },
+    {
+      "id": "mmSwarmOfInsects",
+      "name": "Swarm of Insects",
+      "fields": 6
+    },
+    {
+      "id": "mmSwarmOfPiranha",
+      "name": "Swarm of Piranhas",
+      "fields": 4
+    },
+    {
+      "id": "mmSwarmOfRats000",
+      "name": "Swarm of Rats",
+      "fields": 4
+    },
+    {
+      "id": "mmSwarmOfRavens0",
+      "name": "Swarm of Ravens",
+      "fields": 7
+    },
+    {
+      "id": "mmSwarmOfVenomou",
+      "name": "Swarm of Venomous Snakes",
+      "fields": 4
+    },
+    {
+      "id": "mmGhast000000000",
+      "name": "Ghast",
+      "fields": 1
+    },
+    {
+      "id": "mmGhost000000000",
+      "name": "Ghost",
+      "fields": 12
+    },
+    {
+      "id": "mmGhoul000000000",
       "name": "Ghoul",
       "fields": 1
     },
     {
-      "id": "bfh29vIEoGzI240e",
+      "id": "mmLich0000000000",
       "name": "Lich",
-      "fields": 68
+      "fields": 84
     },
     {
-      "id": "xple5bvGj42uGgdd",
+      "id": "mmMinotaurSkelet",
       "name": "Minotaur Skeleton",
-      "fields": 2
+      "fields": 7
     },
     {
-      "id": "UFW8M3JHzHkxUEGM",
+      "id": "mmMummyLord00000",
       "name": "Mummy Lord",
-      "fields": 45
+      "fields": 38
     },
     {
-      "id": "t8WYD7ak07X7xpx8",
+      "id": "mmMummy000000000",
       "name": "Mummy",
-      "fields": 2
+      "fields": 11
     },
     {
-      "id": "RenLfmDT2XlbCF4x",
+      "id": "mmOgreZombie0000",
       "name": "Ogre Zombie",
-      "fields": 2
-    },
-    {
-      "id": "QGcQYZbVl4bWzi4E",
-      "name": "Shadow",
       "fields": 4
     },
     {
-      "id": "nU8GN8La8DCt8SDb",
+      "id": "mmShadow00000000",
+      "name": "Shadow",
+      "fields": 15
+    },
+    {
+      "id": "mmSkeleton000000",
       "name": "Skeleton",
       "fields": 2
     },
     {
-      "id": "PuPo4H4Dcxigf0fY",
+      "id": "mmSpecter0000000",
       "name": "Specter",
-      "fields": 2
+      "fields": 7
     },
     {
-      "id": "zpaZb7I8alY32vWV",
+      "id": "mmVampireSpawn00",
       "name": "Vampire Spawn",
-      "fields": 4
+      "fields": 19
     },
     {
-      "id": "DDO9lDCDtNHkfShP",
+      "id": "mmVampire0000000",
       "name": "Vampire",
-      "fields": 10
+      "fields": 33
     },
     {
-      "id": "7KJ5vjnp0FJrdu6T",
+      "id": "mmWarhorseSkelet",
       "name": "Warhorse Skeleton",
       "fields": 1
     },
     {
-      "id": "rbyp54px2D0ql4QK",
+      "id": "mmWight000000000",
       "name": "Wight",
-      "fields": 6
+      "fields": 11
     },
     {
-      "id": "8KSVpQZyzius93ko",
+      "id": "mmWillowisp00000",
       "name": "Will-o'-Wisp",
-      "fields": 6
+      "fields": 12
     },
     {
-      "id": "ET4PEVEiNJLU4f7c",
+      "id": "mmWraith00000000",
       "name": "Wraith",
-      "fields": 3
+      "fields": 11
     },
     {
-      "id": "NAISFPoNNgUCsEyW",
+      "id": "mmZombie00000000",
       "name": "Zombie",
-      "fields": 1
+      "fields": 4
+    },
+    {
+      "id": "VBTtG9kjHNQstG0a",
+      "name": "Airship",
+      "fields": 0
+    },
+    {
+      "id": "phbmobGalley0000",
+      "name": "Galley",
+      "fields": 0
+    },
+    {
+      "id": "phbmobKeelboat00",
+      "name": "Keelboat",
+      "fields": 0
+    },
+    {
+      "id": "phbmobLongship00",
+      "name": "Longship",
+      "fields": 0
+    },
+    {
+      "id": "phbmobRowboat000",
+      "name": "Rowboat",
+      "fields": 0
+    },
+    {
+      "id": "phbmobSailingShi",
+      "name": "Sailing Ship",
+      "fields": 0
+    },
+    {
+      "id": "phbmobWarship000",
+      "name": "Warship",
+      "fields": 0
     }
   ]
 }

@@ -1,0 +1,352 @@
+{
+  "spells24": {
+    "phbsplAlarm00000": {
+      "system.materials.value": "una campanella e del filo d'argento",
+      "system.activities.dnd5eactivity000.name": "Lancia su Area",
+      "system.activities.gXbhFkULaCTcB0WJ.name": "Lancia su Finestra o Porta"
+    },
+    "phbsplAnimalFrie": {
+      "system.materials.value": "un boccone di cibo",
+      "effects[55NWwccKvMKQPL4h].description": "<p><span style=\"font-family:Signika, sans-serif\">Il bersaglio ha la condizione &amp;Reference[charmed apply=false] per la durata dell'incantesimo. Se l'incantatore o uno dei suoi alleati infligge danni al bersaglio, l'incantesimo termina.</span></p>"
+    },
+    "phbsplBane000000": {
+      "system.materials.value": "una goccia di sangue",
+      "effects[7g3RcuidZG1x5Mvm].description": "<p>Ogni volta che il bersaglio effettua un tiro per colpire o un tiro salvezza prima che l'incantesimo termini, deve sottrarre 1d4 dal tiro per colpire o dal tiro salvezza.</p>"
+    },
+    "phbsplBless00000": {
+      "system.materials.value": "un Simbolo Sacro del valore di almeno 5 mo",
+      "effects[1dzvDffEh8wZ0oQy].description": "<p>Ogni volta che il bersaglio effettua un tiro per colpire o un tiro salvezza prima che l'incantesimo termini, aggiunge 1d4 al tiro per colpire o al tiro salvezza.</p>"
+    },
+    "phbsplCharmPerso": {
+      "effects[78JcD7wFiSCOfmns].description": "<p>Il bersaglio ha la condizione &amp;Reference[charmed apply=false] finché l'incantesimo non termina o finché l'incantatore o i suoi alleati non gli infliggono danni. La creatura Affascinata è Amichevole nei confronti dell'incantatore. Al termine dell'incantesimo, il bersaglio sa di essere stato Affascinato dall'incantatore.</p>"
+    },
+    "phbsplChromaticO": {
+      "system.description.value": "<p>L’incantatore scaglia un globo di energia contro un bersaglio entro gittata. Sceglie se creare un globo di acido, freddo, fuoco, fulmine, tuono o veleno, quindi effettua un attacco a distanza con incantesimo contro il bersaglio. Se il colpo va a segno, il bersaglio subisce 3d8 danni del tipo scelto.</p><p>Se l’incantatore ottiene lo stesso risultato su due o più d8, il globo schizza verso un altro bersaglio a sua scelta entro 9 metri dal bersaglio. L’incantatore effettua un nuovo tiro per colpire contro il nuovo bersaglio e tira nuovamente i danni. Il globo non può schizzare ulteriormente, a meno che l’incantesimo non sia stato lanciato usando uno slot di 2º livello o superiore. [[@item.level]]{Numero di rimbalzi}</p><p><strong>Utilizzo di uno slot incantesimo di livello superiore.</strong> I danni aumentano di 1d8 per ogni slot di livello superiore al 1º. Il globo può schizzare un numero massimo di volte pari al livello dello slot incantesimo utilizzato, ed è possibile bersagliare una creatura soltanto una volta per ogni lancio di questo incantesimo.</p>",
+      "system.materials.value": "un diamante del valore di almeno 50 mo"
+    },
+    "phbsplColorSpray": {
+      "system.materials.value": "un pizzico di sabbia colorata"
+    },
+    "phbsplComprehend": {
+      "system.materials.value": "un pizzico di fuliggine e sale",
+      "effects[ANhwNb9xKRpWs4Q2].name": "Comprensione"
+    },
+    "phbsplCreateorDe": {
+      "system.materials.value": "una miscela di acqua e sabbia"
+    },
+    "phbsplDetectPois": {
+      "system.materials.value": "una foglia di tasso"
+    },
+    "phbsplDisguiseSe": {
+      "effects[SrIb7dbaZs5F4zi9].name": "Camuffato",
+      "effects[SrIb7dbaZs5F4zi9].description": "<p><span style=\"font-family:Signika, sans-serif\">Per discernere che sei camuffato, una creatura deve usare l'azione Studiare per ispezionare il tuo aspetto e superare una prova di [[/check ability=int skill=inv]] contro la CD del tiro salvezza dei tuoi incantesimi.</span></p>"
+    },
+    "phbsplDivineFavo": {
+      "system.description.value": "<p>Fino al termine dell’incantesimo, gli attacchi dell’incantatore con le armi infliggono 1d4 danni radiosi extra se il colpo va a segno.</p>"
+    },
+    "phbsplDivineSmit": {
+      "system.activities.dnd5eactivity000.name": "Danni a Creature Empie"
+    },
+    "phbsplEnsnaringS": {
+      "system.description.value": "<p>Quando l’incantatore colpisce il bersaglio, su di esso appare un groviglio di rampicanti. Il bersaglio effettua un tiro salvezza su Forza, con vantaggio se è una creatura di taglia Grande o superiore. Se lo fallisce, ottiene la condizione <span style=\"font-family:Signika, sans-serif\">&amp;Reference[restrained apply=false]</span> fino al termine dell’incantesimo. Se lo supera, i rampicanti si ritraggono e avvizziscono, ponendo fine all’incantesimo.</p><p>Finché è trattenuto, il bersaglio subisce 1d6 danni perforanti all’inizio di ogni suo turno. Il bersaglio o una creatura alla sua portata può usare un’azione per effettuare una prova di [[/check ability=str skill=ath dc=@attributes.spell.dc]] contro la CD del tiro salvezza dell’incantesimo. In caso di successo, l’incantesimo termina.</p><p><strong>Utilizzo di uno slot incantesimo di livello superiore.</strong> I danni aumentano di 1d6 per ogni slot di livello superiore al 1º.</p>",
+      "effects[tFGMG3cjQTEeAhv2].name": "Intrappolato",
+      "effects[tFGMG3cjQTEeAhv2].description": "<p><span style=\"font-family:Signika, sans-serif\">Il bersaglio ha la condizione &amp;Reference[restrained apply=false] fino al termine dell'incantesimo.</span></p><p><span style=\"font-family:Signika, sans-serif\">Finché è Trattenuto, il bersaglio subisce [[/damage 1d6 type=piercing]] (più 1d6 per ogni livello di slot incantesimo superiore al 1º) danni all'inizio di ogni suo turno. Il bersaglio o una creatura alla sua portata può usare un'azione per effettuare una prova di [[/check ability=str skill=ath]] contro la CD del tiro salvezza dei tuoi incantesimi. In caso di successo, l'incantesimo termina.</span></p>"
+    },
+    "phbsplEntangle00": {
+      "effects[wn7K2m4XhXhItgPT].description": "<p>Una creatura Trattenuta può usare un'azione per effettuare una prova di [[/check ability=str skill=ath]] contro la CD del tiro salvezza dei tuoi incantesimi. In caso di successo, si libera dalle piante avvolgenti e non è più Trattenuta da esse.</p>"
+    },
+    "phbsplFaerieFire": {
+      "effects[Y2i0OvwOixxag0ed].name": "Evidenziato",
+      "effects[Y2i0OvwOixxag0ed].description": "<p>Per la durata dell'incantesimo, gli oggetti e le creature influenzate proiettano &amp;Reference[dimlight] in un raggio di 3 metri e non possono beneficiare della condizione Invisibile.</p><p>I tiri per colpire contro una creatura o un oggetto influenzato dispongono di Vantaggio se l'attaccante può vederli.</p>"
+    },
+    "phbsplFalseLife0": {
+      "system.materials.value": "una goccia di alcol",
+      "system.activities.dnd5eactivity000.name": "Punti Ferita Temporanei"
+    },
+    "phbsplFeatherFal": {
+      "system.materials.value": "una piccola piuma o un po' di piumino"
+    },
+    "phbsplFindFamili": {
+      "system.description.value": "<p>L'incantatore ottiene i servigi di un famiglio, uno spirito che assume la forma di un animale a scelta tra <strong>Pipistrello</strong>, <strong>Gatto</strong>, <strong>Rana</strong>, <strong>Falco</strong>, <strong>Lucertola</strong>, <strong>Piovra</strong>, <strong>Gufo</strong>, <strong>Ratto</strong>, <strong>Corvo</strong>, <strong>Ragno</strong>, <strong>Donnola</strong> o un'altra Bestia con Grado di Sfida 0. Il famiglio appare in uno spazio libero entro gittata e usa le statistiche della forma scelta (vedi appendice B), anche se è un Celestiale, un Folletto o un Immondo (a scelta dell'incantatore) invece di una Bestia. Il famiglio agisce indipendentemente ma obbedisce ai comandi dell'incantatore.</p><p><strong>Connessione telepatica.</strong> Finché il famiglio si trova entro 30 metri dall'incantatore, i due possono comunicare telepaticamente. Inoltre, come azione bonus, l'incantatore può vedere attraverso gli occhi del famiglio e sentire ciò che sente fino all'inizio del turno successivo, ottenendo i benefici dei suoi eventuali sensi speciali.</p><p>Infine, quando l'incantatore lancia un incantesimo con gittata a contatto, il famiglio può trasmettere il tocco. Il famiglio deve trovarsi entro 30 metri dall'incantatore e deve usare la propria reazione per trasmettere il tocco quando l'incantatore lancia l'incantesimo.</p><p><strong>Combattimento.</strong> Il famiglio è un alleato dell'incantatore e dei suoi compagni. Tira la propria iniziativa e agisce nel proprio turno. Non può attaccare, ma può compiere altre azioni normalmente.</p><p><strong>Scomparsa del famiglio.</strong> Se il famiglio scende a 0 punti ferita, scompare e riappare quando l'incantatore lancia nuovamente questo incantesimo. Come azione di Magia, l'incantatore può congedare temporaneamente il famiglio, che scompare in una sacca dimensionale, oppure può congedarlo definitivamente. Finché è congedato temporaneamente, l'incantatore può farlo ricomparire come azione di Magia in uno spazio libero entro 9 metri. Ogni volta che il famiglio scende a 0 punti ferita o scompare nella sacca dimensionale, lascia nel proprio spazio tutto ciò che indossava o trasportava.</p><p><strong>Un solo famiglio.</strong> L'incantatore non può avere più di un famiglio alla volta. Se lancia l'incantesimo mentre un famiglio è già presente, gli conferisce invece una nuova forma idonea.</p>",
+      "system.materials.value": "incenso ardente del valore di almeno 10 mo, che l'incantesimo consuma",
+      "system.activities.dnd5eactivity000.profiles[6cJCcsSTdsc2OLnJ].name": "Bestia GS 0"
+    },
+    "phbsplTensersFlo": {
+      "system.materials.value": "una goccia di mercurio"
+    },
+    "phbsplGoodberry0": {
+      "system.description.value": "<p>Per la durata dell’incantesimo, nella mano dell’incantatore appaiono @UUID[Compendium.dnd5e.spells24.Item.phbutlMagicalBer]{dieci bacche} infuse di magia. Una creatura può usare un’azione bonus per mangiare una bacca, recuperando 1 punto ferita e ottenendo nutrimento sufficiente per un’intera giornata.</p><p>Le bacche non mangiate scompaiono al termine dell’incantesimo.</p>",
+      "system.materials.value": "un rametto di vischio",
+      "system.activities.dnd5eactivity000.name": "Crea Bacche"
+    },
+    "phbsplGrease0000": {
+      "system.materials.value": "un pezzetto di cotenna di maiale o di burro"
+    },
+    "phbsplGuidingBol": {
+      "system.description.value": "<p>L’incantatore scaglia un lampo di luce verso una creatura entro gittata, effettuando un attacco a distanza con incantesimo contro il bersaglio. Se il colpo va a segno, il bersaglio subisce 4d6 danni radiosi, e il successivo tiro per colpire effettuato contro di esso prima del termine del turno successivo dell’incantatore dispone di vantaggio.</p><p><strong>Utilizzo di uno slot incantesimo di livello superiore.</strong> I danni aumentano di 1d6 per ogni slot di livello superiore al 1º.</p>",
+      "effects[rHzZCeXfdeTcYyk8].description": "<p>Il successivo tiro per colpire effettuato contro il bersaglio prima della fine del tuo prossimo turno dispone di Vantaggio.</p>"
+    },
+    "phbsplHeroism000": {
+      "effects[zCpsdUyNz8bL3LF5].name": "Coraggio",
+      "effects[zCpsdUyNz8bL3LF5].description": "<p>La creatura è immune alla condizione Spaventato e ottiene Punti Ferita Temporanei pari al modificatore della caratteristica da incantatore all'inizio di ciascuno dei suoi turni.</p>"
+    },
+    "phbsplHex0000000": {
+      "system.materials.value": "l'occhio pietrificato di un tritone",
+      "system.activities.dnd5eactivity000.name": "Danni Bonus del Sortilegio",
+      "system.activities.Btl8HmGdooXEh2gP.name": "Imponi Maledizione",
+      "system.activities.E3f3Y8ULb3t5mBQu.name": "Maledici Nuova Creatura",
+      "effects[ljMTBKPVmEnLPX1b].name": "Forza Maledetta",
+      "effects[ljMTBKPVmEnLPX1b].description": "<p>Il bersaglio subisce Svantaggio alle prove di caratteristica effettuate con la caratteristica scelta.</p>",
+      "effects[Mmss2SPIy7wtt2PV].name": "Destrezza Maledetta",
+      "effects[Mmss2SPIy7wtt2PV].description": "<p>Il bersaglio subisce Svantaggio alle prove di caratteristica effettuate con la caratteristica scelta.</p>",
+      "effects[XVQwGWbC0A1svBNm].name": "Costituzione Maledetta",
+      "effects[XVQwGWbC0A1svBNm].description": "<p>Il bersaglio subisce Svantaggio alle prove di caratteristica effettuate con la caratteristica scelta.</p>",
+      "effects[FfVB2Yyb7wfgpsQB].name": "Intelligenza Maledetta",
+      "effects[FfVB2Yyb7wfgpsQB].description": "<p>Il bersaglio subisce Svantaggio alle prove di caratteristica effettuate con la caratteristica scelta.</p>",
+      "effects[k2569xtIeXKRReLU].name": "Saggezza Maledetta",
+      "effects[k2569xtIeXKRReLU].description": "<p>Il bersaglio subisce Svantaggio alle prove di caratteristica effettuate con la caratteristica scelta.</p>",
+      "effects[sC2IXWDs07oTt5JN].name": "Carisma Maledetto",
+      "effects[sC2IXWDs07oTt5JN].description": "<p>Il bersaglio subisce Svantaggio alle prove di caratteristica effettuate con la caratteristica scelta.</p>"
+    },
+    "phbsplTashasHide": {
+      "system.materials.value": "una crostatina e una piuma",
+      "effects[5nrcjxzmy3FCLCkV].name": "Risata Incontrollabile",
+      "effects[5nrcjxzmy3FCLCkV].description": "<p>Il bersaglio ha le condizioni &amp;Reference[prone apply=false] e &amp;Reference[incapacitated apply=false] per la durata dell'incantesimo. Durante questo periodo, ride in modo incontrollabile se è capace di ridere, e non può porre fine da solo alla condizione Prono.</p><p>Alla fine di ogni suo turno e ogni volta che subisce danni, effettua un altro tiro salvezza su [[/save ability=wis dc=@attributes.spell.dc]]. Il bersaglio dispone di Vantaggio al tiro salvezza se questo è innescato dai danni. In caso di successo, l'incantesimo termina.</p>"
+    },
+    "phbsplHuntersMar": {
+      "system.activities.vxr2JKuQ3jyMDTwb.name": "Marchia Creatura",
+      "system.activities.NQtVK0T5uwfMPGQL.name": "Sposta Marchio",
+      "effects[vPkln6UeePHnbLr4].description": "<p>Finché l'incantesimo non termina, l'incantatore infligge [[/damage 1d6 force]] danni extra al bersaglio ogni volta che lo colpisce con un tiro per colpire.</p>"
+    },
+    "phbsplIceKnife00": {
+      "system.materials.value": "una goccia d'acqua o un pezzo di ghiaccio",
+      "system.activities.dnd5eactivity100.name": "Esplosione di Schegge"
+    },
+    "phbsplIdentify00": {
+      "system.materials.value": "una perla del valore di almeno 100 mo"
+    },
+    "phbsplIllusorySc": {
+      "system.materials.value": "inchiostro del valore di almeno 10 mo, che l'incantesimo consuma"
+    },
+    "phbsplInflictWou": {
+      "system.description.value": "<p>Una creatura toccata dall’incantatore effettua un tiro salvezza su Costituzione, subendo 2d10 danni necrotici in caso di fallimento o la metà in caso di successo.</p><p><strong>Utilizzo di uno slot incantesimo di livello superiore.</strong> I danni aumentano di 1d10 per ogni slot di livello superiore al 1º.</p>"
+    },
+    "phbsplJump000000": {
+      "system.materials.value": "una zampa posteriore di cavalletta",
+      "effects[Esyd01OZ3NCv8gtp].description": "<p>Una volta per ciascuno dei suoi turni fino al termine dell'incantesimo, quella creatura può saltare fino a 9 metri spendendo 3 metri di movimento.</p>"
+    },
+    "phbsplLongstride": {
+      "system.materials.value": "un pizzico di terra",
+      "effects[I746neZVrgJFkRco].description": "<p>La Velocità del bersaglio aumenta di 3 metri fino al termine dell'incantesimo.</p>"
+    },
+    "phbsplMageArmor0": {
+      "system.materials.value": "un pezzo di cuoio conciato"
+    },
+    "phbsplMagicMissi": {
+      "system.description.value": "<p>L’incantatore crea tre dardi lucenti di forza magica. Ogni dardo colpisce una creatura a scelta dell’incantatore situata entro gittata che egli è in grado di vedere. Un dardo infligge 1d4 + 1 danni da forza al suo bersaglio. Tutti i dardi colpiscono simultaneamente e l’incantatore può dirigerli per colpire una o più creature.</p><p><strong>Utilizzo di uno slot incantesimo di livello superiore.</strong> L’incantesimo crea un dardo aggiuntivo per ogni slot di livello superiore al 1º.</p><p>[[2 + @item.level]]{Numero di dardi al livello [[lookup @item.level]]}</p>"
+    },
+    "phbEvilAndGoodPr": {
+      "system.materials.value": "una fiala di Acqua Santa del valore di almeno 25 mo, che l'incantesimo consuma",
+      "effects[0WW6DMPuabIZh1Tv].name": "Protetto",
+      "effects[0WW6DMPuabIZh1Tv].description": "<p>Le creature di quei tipi subiscono Svantaggio ai tiri per colpire contro il bersaglio. Inoltre, il bersaglio non può essere posseduto da esse né subire da esse le condizioni &amp;Reference[Charmed apply=false] o &amp;Reference[Frightened apply=false].</p>"
+    },
+    "phbSanctuary0000": {
+      "system.materials.value": "un frammento di vetro di uno specchio",
+      "system.activities.6TdVnZPI3lxQrycI.name": "Tiro Salvezza sul Bersaglio",
+      "effects[OuM8iKhckcDKavOx].name": "Custodito",
+      "effects[OuM8iKhckcDKavOx].description": "<p>Finché l'incantesimo non termina, qualsiasi creatura che prenda di mira la creatura custodita con un tiro per colpire o un incantesimo che infligge danni deve superare un [[/save ability=wis format=long]], altrimenti deve scegliere un nuovo bersaglio oppure perdere l'attacco o l'incantesimo.</p><p>L'incantesimo termina se la creatura custodita effettua un tiro per colpire, lancia un incantesimo o infligge danni.</p>"
+    },
+    "phbsplSearingSmi": {
+      "system.activities.dnd5eactivity000.name": "Tiro Salvezza a Inizio Turno",
+      "effects[A0tTvLeRetrC708K].name": "Ustionato",
+      "effects[A0tTvLeRetrC708K].description": "<p>All'inizio di ogni suo turno fino al termine dell'incantesimo, il bersaglio subisce [[/damage 1d6 type=fire]] danni e poi effettua un tiro salvezza su [[/save ability=con]]. In caso di fallimento, l'incantesimo continua. In caso di successo, l'incantesimo termina.</p>"
+    },
+    "phbsplShieldofFa": {
+      "system.materials.value": "una pergamena di preghiera",
+      "effects[LObm7lj1VH4fF1Al].name": "Campo Scintillante",
+      "effects[LObm7lj1VH4fF1Al].description": "<p>Il bersaglio ottiene un bonus di +2 alla CA per la durata dell'incantesimo.</p>"
+    },
+    "phbsplShield0000": {
+      "effects[Bv3EoHGfYCprLdG1].name": "Barriera Impercettibile",
+      "effects[Bv3EoHGfYCprLdG1].description": "<p>Fino all'inizio del tuo turno successivo, hai un bonus di +5 alla CA, anche contro l'attacco innescante, e non subisci danni da <em>Dardo incantato</em>.</p>"
+    },
+    "phbsplSilentImag": {
+      "system.materials.value": "un pezzetto di vello"
+    },
+    "phbsplSleep00000": {
+      "system.materials.value": "un pizzico di sabbia o petali di rosa",
+      "effects[04Wa4xUzjA31kPno].name": "Addormentato",
+      "effects[04Wa4xUzjA31kPno].description": "<p>Il bersaglio ha la condizione &amp;Reference[incapacitated apply=false] fino alla fine del suo turno successivo, momento in cui deve ripetere il tiro salvezza. Se il bersaglio fallisce il secondo tiro salvezza, ottiene la condizione &amp;Reference[unconscious] per la durata dell'incantesimo. L'incantesimo termina su un bersaglio se questo subisce danni o se qualcuno entro 1,5 metri da esso usa un'azione per scuoterlo e liberarlo dall'effetto dell'incantesimo.</p>"
+    },
+    "phbsplSpeakwithA": {
+      "effects[lHx55SIuimKR3ALR].name": "Comunicazione Bestiale"
+    },
+    "phbsplUnseenServ": {
+      "system.materials.value": "un pezzetto di spago e uno di legno"
+    },
+    "phbsplMelfsAcidA": {
+      "system.description.value": "<p>Una freccia verde scintillante sfreccia verso un bersaglio entro gittata ed esplode in uno spruzzo di acido. L’incantatore effettua un attacco a distanza con incantesimo contro il bersaglio. Se il colpo va a segno, il bersaglio subisce 4d4 danni da acido e 2d4 danni da acido alla fine del suo turno successivo. Se il colpo manca, la freccia schizza acido sul bersaglio, infliggendogli soltanto la metà dei danni iniziali.</p><p><strong>Utilizzo di uno slot incantesimo di livello superiore.</strong> I danni (sia iniziali che successivi) aumentano di 1d4 per ogni slot di livello superiore al 2º.</p>",
+      "system.materials.value": "foglia di rabarbaro in polvere",
+      "system.activities.UvDr2eESFyDiTwTX.name": "Lancia e Attacca",
+      "system.activities.uAyE5DrJp0YpElcw.name": "Danni da Acido Persistenti",
+      "effects[NgglkyjzTbDh5Loa].name": "Acido Persistente",
+      "effects[NgglkyjzTbDh5Loa].description": "<p>Se colpito, il bersaglio subisce 4d4 danni da Acido e [[/damage 2d4 type=acid]] (più 1d4 per ogni livello di slot incantesimo superiore al 2º) danni da Acido alla fine del suo turno successivo.</p>"
+    },
+    "phbsplAid0000000": {
+      "system.materials.value": "una striscia di stoffa bianca",
+      "effects[XyGKCCrIhrFlixG8].name": "Livello 2: +5 PF Massimi",
+      "effects[XyGKCCrIhrFlixG8].description": "<p>Il massimo dei Punti Ferita del bersaglio aumenta per la durata dell'incantesimo.</p>",
+      "effects[cTNQ2KRJLj4CRpQJ].name": "Livello 3: +10 PF Massimi",
+      "effects[cTNQ2KRJLj4CRpQJ].description": "<p>Il massimo dei Punti Ferita del bersaglio aumenta per la durata dell'incantesimo.</p>",
+      "effects[6hOGzq87iQntkHE5].name": "Livello 4: +15 PF Massimi",
+      "effects[6hOGzq87iQntkHE5].description": "<p>Il massimo dei Punti Ferita del bersaglio aumenta per la durata dell'incantesimo.</p>",
+      "effects[Fs7zeTW4u9SvteWO].name": "Livello 5: +20 PF Massimi",
+      "effects[Fs7zeTW4u9SvteWO].description": "<p>Il massimo dei Punti Ferita del bersaglio aumenta per la durata dell'incantesimo.</p>",
+      "effects[o1Gvp7nIrEHqdn3g].name": "Livello 6: +25 PF Massimi",
+      "effects[o1Gvp7nIrEHqdn3g].description": "<p>Il massimo dei Punti Ferita del bersaglio aumenta per la durata dell'incantesimo.</p>",
+      "effects[n4jjrd9bNOaDkos7].name": "Livello 7: +30 PF Massimi",
+      "effects[n4jjrd9bNOaDkos7].description": "<p>Il massimo dei Punti Ferita del bersaglio aumenta per la durata dell'incantesimo.</p>",
+      "effects[EHMDA2J47jwUUTKu].name": "Livello 8: +35 PF Massimi",
+      "effects[EHMDA2J47jwUUTKu].description": "<p>Il massimo dei Punti Ferita del bersaglio aumenta per la durata dell'incantesimo.</p>",
+      "effects[YnQP5Rd6w5NwZVLN].name": "Livello 9: +40 PF Massimi",
+      "effects[YnQP5Rd6w5NwZVLN].description": "<p>Il massimo dei Punti Ferita del bersaglio aumenta per la durata dell'incantesimo.</p>"
+    },
+    "phbsplAlterSelf0": {
+      "system.activities.SEwXqOHdPCyejSYR.name": "Attacco: Artigli",
+      "system.activities.osceJQzUOQPJ9CLn.name": "Attacco: Zanne/Corna",
+      "system.activities.eHtpASAnamFUc69H.name": "Attacco: Zoccoli",
+      "effects[6SL9vuAkx7nAfS5D].description": "<p>Puoi respirare sott'acqua e ottieni una Velocità di Nuoto pari alla tua Velocità.</p>",
+      "effects[1jrUeJtfZMGhJOZa].name": "Aspetto Alterato",
+      "effects[baEBDez6IgWNpkSX].name": "Arma Naturale",
+      "effects[baEBDez6IgWNpkSX].description": "<p>Quando usi il tuo Colpo senz'armi per infliggere danni con quella nuova appendice naturale, esso infligge 1d6 danni del tipo tra parentesi invece dei danni normali del tuo Colpo senz'armi, e usi il modificatore della tua caratteristica da incantatore per i tiri per colpire e per i danni invece di Forza.</p>"
+    },
+    "phbsplAnimalMess": {
+      "system.materials.value": "un boccone di cibo",
+      "effects[jubviBNu11G84UZd].name": "Trasporto Messaggio",
+      "effects[jubviBNu11G84UZd].description": "<p>La Bestia viaggia per la durata dell'incantesimo verso il luogo specificato, percorrendo circa 37,5 chilometri ogni 24 ore, o 75 chilometri se la Bestia può volare.</p><p>Quando la Bestia arriva, consegna il tuo messaggio alla creatura che hai descritto, imitando il tuo modo di comunicare. Se la Bestia non raggiunge la sua destinazione prima del termine dell'incantesimo, il messaggio va perduto e la Bestia ritorna nel luogo in cui hai lanciato l'incantesimo.</p>"
+    },
+    "phbsplArcaneLock": {
+      "system.materials.value": "polvere d'oro del valore di almeno 25 mo, che l'incantesimo consuma"
+    },
+    "phbsplArcaneVigo": {
+      "system.activities.5paXkJ6hEw07yl8g.roll.name": "Tira il Dado Vita più Grande",
+      "system.activities.UnCRwxuITUjxr7On.name": "Spendi Dadi Vita d6",
+      "system.activities.VeaLn0Cz180Qr9Sg.name": "Spendi Dadi Vita d8",
+      "system.activities.784lF9gaalArLsPs.name": "Spendi Dadi Vita d10",
+      "system.activities.Kkp5dxHq1yK2WOGI.name": "Spendi Dadi Vita d12",
+      "system.activities.H7hUZ2QYED0myy5Z.name": "Spendi Dadi Vita d12"
+    },
+    "phbsplNystulsMag": {
+      "system.description.value": "<p>L’incantatore tocca una creatura consenziente o un oggetto che non sia indossato o trasportato e vi pone un’illusione. Una creatura riceve l’effetto Maschera, mentre un oggetto riceve l’effetto Falsa aura. Entrambi gli effetti, descritti di seguito, permangono per tutta la durata dell’incantesimo. Se l’incantatore lancia l’incantesimo sullo stesso bersaglio ogni giorno per 30 giorni, l’illusione permane finché non viene dissolta.</p><p><strong>Maschera (creatura).</strong> L’incantatore sceglie un tipo di creatura diverso da quello del bersaglio. Gli incantesimi e altri effetti magici trattano il bersaglio come se fosse una creatura del tipo scelto.</p><p><strong>Falsa aura (oggetto).</strong> L’incantatore modifica il modo in cui il bersaglio appare agli incantesimi e agli effetti magici che individuano le aure magiche, come <em>Individuazione del magico</em>. Può far apparire un oggetto non magico come magico, far apparire un oggetto magico come non magico oppure cambiare l’aura dell’oggetto affinché sembri appartenere a una scuola di magia a sua scelta.</p>",
+      "effects[8MLxwX6ZeAIdhDj9].name": "Mascherato",
+      "effects[8MLxwX6ZeAIdhDj9].description": "<p>Scegli un tipo di creatura diverso da quello effettivo del bersaglio. Gli incantesimi e altri effetti magici trattano il bersaglio come se fosse una creatura del tipo scelto.</p>"
+    },
+    "phbsplAugury0000": {
+      "system.materials.value": "bastoncini, ossa, carte o altri oggetti divinatori appositamente contrassegnati del valore di almeno 25 mo"
+    },
+    "phbsplBarkskin00": {
+      "system.materials.value": "una manciata di corteccia",
+      "effects[Vq0t8ts0lfPoGx6U].name": "Pelle simile a Corteccia"
+    },
+    "phbsplBlindnessD": {
+      "effects[MIYqFloILx3luzwc].description": "<p>Alla fine di ogni suo turno, il bersaglio ripete il tiro salvezza su [[/save ability=con]], ponendo fine all'incantesimo su se stesso in caso di successo.</p>",
+      "effects[XY351duUwtwqIGHC].description": "<p>Alla fine di ogni suo turno, il bersaglio ripete il tiro salvezza su [[/save ability=con]], ponendo fine all'incantesimo su se stesso in caso di successo.</p>"
+    },
+    "phbsplBlur000000": {
+      "effects[PsuBObX6WLcNEvUw].name": "Sfocato",
+      "effects[PsuBObX6WLcNEvUw].description": "<p>Per la durata dell'incantesimo, qualsiasi creatura subisce Svantaggio ai tiri per colpire contro di te. Un attaccante è immune a questo effetto se ti percepisce tramite Vista Cieca o Vista Pura.</p>"
+    },
+    "phbsplCalmEmotio": {
+      "effects[xwyUvd93d4A5LHHH].name": "Calmato",
+      "effects[xwyUvd93d4A5LHHH].description": "<p>La creatura ha Immunità alle condizioni Affascinato e Spaventato fino al termine dell'incantesimo. Se la creatura era già Affascinata o Spaventata, quelle condizioni sono soppresse per la durata dell'incantesimo.</p>",
+      "effects[cb3KFq1j9UkOUV2l].name": "Indifferenza",
+      "effects[cb3KFq1j9UkOUV2l].description": "<p>La creatura diventa Indifferente nei confronti di creature a tua scelta verso le quali è Ostile. Questa indifferenza termina se il bersaglio subisce danni o assiste ai propri alleati che subiscono danni. Al termine dell'incantesimo, l'atteggiamento della creatura torna normale.</p>"
+    },
+    "phbsplContinualF": {
+      "system.materials.value": "polvere di rubino del valore di almeno 50 mo, che l'incantesimo consuma"
+    },
+    "phbsplDarkness00": {
+      "system.materials.value": "pelo di pipistrello e un pezzo di carbone"
+    },
+    "phbsplDarkvision": {
+      "system.materials.value": "una carota essiccata",
+      "effects[ZWNC1jxea2RuIRVc].description": "<p>Per la durata dell'incantesimo, una creatura consenziente che tocchi ottiene &amp;Reference[darkvision] con una portata di 45 metri.</p>"
+    },
+    "phbsplDetectThou": {
+      "system.materials.value": "1 moneta di rame",
+      "system.activities.cNjNJvq5tlzmAjzM.name": "Percepisci Pensieri"
+    },
+    "phbsplDragonsBre": {
+      "system.activities.61nfYLT1M7MOTibf.name": "Esala"
+    },
+    "phbsplEnhanceAbi": {
+      "system.materials.value": "pelo o una piuma",
+      "effects[gg9dU0SnvU03C803].name": "Forza Potenziata",
+      "effects[gg9dU0SnvU03C803].description": "<p>Il bersaglio dispone di Vantaggio alle prove di caratteristica effettuate con la caratteristica scelta.</p>",
+      "effects[GGEj4zNginSIp6VV].name": "Destrezza Potenziata",
+      "effects[GGEj4zNginSIp6VV].description": "<p>Il bersaglio dispone di Vantaggio alle prove di caratteristica effettuate con la caratteristica scelta.</p>",
+      "effects[NTaFTBr1uam93jHS].name": "Intelligenza Potenziata",
+      "effects[NTaFTBr1uam93jHS].description": "<p>Il bersaglio dispone di Vantaggio alle prove di caratteristica effettuate con la caratteristica scelta.</p>",
+      "effects[EGnngHgGBzTyThW6].name": "Saggezza Potenziata",
+      "effects[EGnngHgGBzTyThW6].description": "<p>Il bersaglio dispone di Vantaggio alle prove di caratteristica effettuate con la caratteristica scelta.</p>",
+      "effects[e02u2XLDltCT5D5x].name": "Carisma Potenziato",
+      "effects[e02u2XLDltCT5D5x].description": "<p>Il bersaglio dispone di Vantaggio alle prove di caratteristica effettuate con la caratteristica scelta.</p>"
+    },
+    "phbsplEnlargeRed": {
+      "system.materials.value": "un pizzico di ferro in polvere",
+      "effects[Wi2E10l7n6Ka8k6u].description": "<p>La taglia del bersaglio aumenta di una categoria — da Media a Grande, per esempio. Il bersaglio dispone inoltre di Vantaggio alle prove di Forza e ai tiri salvezza su Forza. Gli attacchi del bersaglio con le sue armi ingrandite o i suoi Colpi senz'armi infliggono 1d4 danni extra se il colpo va a segno.</p>",
+      "effects[NXdtOxX4HvPeodml].description": "<p>La taglia del bersaglio diminuisce di una categoria — da Media a Piccola, per esempio. Il bersaglio subisce inoltre Svantaggio alle prove di Forza e ai tiri salvezza su Forza. Gli attacchi del bersaglio con le sue armi rimpicciolite o i suoi Colpi senz'armi infliggono 1d4 danni in meno se il colpo va a segno (questo non può ridurre i danni al di sotto di 1).</p>"
+    },
+    "phbsplEnthrall00": {
+      "effects[Na1yaiXqMUEtCXGy].name": "Distratto",
+      "effects[Na1yaiXqMUEtCXGy].description": "<p><span style=\"font-family:Signika, sans-serif\">Il bersaglio subisce una penalità di −10 alle prove di [[/check ability=wis skill=prc]] e alla Percezione Passiva fino al termine dell'incantesimo.</span></p>"
+    },
+    "phbsplFindSteed0": {
+      "system.activities.o4YsONnsS8rOOEaS.name": "Evoca Cavalcatura Volante",
+      "effects[SgNNVLaKxZOVKyKx].name": "Cavalcatura Volante",
+      "effects[SgNNVLaKxZOVKyKx].description": "<p>La cavalcatura ha una velocità di Volo di 18 m quando viene evocata con un incantesimo di 4º livello o superiore.</p>"
+    },
+    "phbsplFlameBlade": {
+      "system.materials.value": "una foglia di sommacco",
+      "system.activities.OIU1htXAoSF0cU3U.name": "Evoca Lama"
+    },
+    "phbsplFlamingSph": {
+      "system.materials.value": "una pallina di cera"
+    },
+    "phbsplGentleRepo": {
+      "system.materials.value": "2 monete di rame, che l'incantesimo consuma"
+    },
+    "phbsplGustofWind": {
+      "system.materials.value": "un seme di legume"
+    },
+    "phbsplHeatMetal0": {
+      "system.materials.value": "un pezzo di ferro e una fiamma",
+      "system.activities.dnd5eactivity000.name": "Tiro Salvezza su Danno",
+      "system.activities.2jWlvr2titPfBMEm.name": "Lancia e Riscalda",
+      "system.activities.YPEmwJHX7g68307N.name": "Riscalda di Nuovo",
+      "effects[VVQbCUE5W44bF4QU].name": "Metallo Riscaldato",
+      "effects[VVQbCUE5W44bF4QU].description": "<p>Se una creatura sta impugnando o indossando l'oggetto e subisce danni da esso, deve superare un [[/save ability=con format=long]] o lasciar cadere l'oggetto se può farlo. Se non lascia cadere l'oggetto, subisce Svantaggio ai tiri per colpire e alle prove di caratteristica fino all'inizio del tuo turno successivo.</p>"
+    },
+    "phbsplHoldPerson": {
+      "system.materials.value": "un pezzo dritto di ferro",
+      "effects[PklwZi3SKQ3JU2M2].description": "<p>Alla fine di ogni suo turno, il bersaglio ripete il tiro salvezza su [[/save ability=wis]], ponendo fine all'incantesimo su se stesso in caso di successo.</p>"
+    },
+    "phbsplInvisibili": {
+      "system.materials.value": "un ciglio avvolto nella gomma arabica",
+      "effects[9svfDetqjhsFP3ey].description": "<p>L'incantesimo termina anticipatamente subito dopo che il bersaglio effettua un tiro per colpire, infligge danni o lancia un incantesimo.</p>"
+    },
+    "phbsplLevitate00": {
+      "system.materials.value": "una molla di metallo",
+      "effects[axhLHcJQHprSpHRD].description": "<p>Il bersaglio può muoversi soltanto spingendosi o tirandosi contro un oggetto o una superficie fissa entro portata (come un muro o un soffitto), il che gli consente di muoversi come se si stesse arrampicando.</p>"
+    },
+    "phbsplLocateAnim": {
+      "system.materials.value": "pelo di un segugio"
+    },
+    "phbsplLocateObje": {
+      "system.materials.value": "un ramoscello biforcuto"
+    },
+    "phbsplMagicMouth": {
+      "system.materials.value": "polvere di giada del valore di almeno 10 mo, che l'incantesimo consuma"
+    }
+  }
+}

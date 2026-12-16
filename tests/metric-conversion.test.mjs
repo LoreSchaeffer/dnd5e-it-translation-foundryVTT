@@ -8,6 +8,7 @@ import {
   buildActorMetricUpdate,
   buildItemMetricUpdate,
   buildSceneMetricUpdate,
+  convertBabeleDocumentDimensions,
   convertMovement,
   convertRange,
   convertSenses,
@@ -16,6 +17,45 @@ import {
   milesToKilometres,
   poundsToKilograms
 } from "../scripts/metric-conversion.mjs";
+
+test("Babele payload converts item dimensions while preserving translated activities", () => {
+  const previous = globalThis.foundry;
+  const merge = (a, b) => {
+    const result = structuredClone(a);
+    for (const [key, value] of Object.entries(b)) {
+      result[key] = value && typeof value === "object" && !Array.isArray(value)
+        ? merge(result[key] ?? {}, value) : value;
+    }
+    return result;
+  };
+  globalThis.foundry = { utils: {
+    mergeObject: merge,
+    setProperty(object, path, value) {
+      const parts = path.split(".");
+      const key = parts.pop();
+      const parent = parts.reduce((value, part) => value[part] ??= {}, object);
+      parent[key] = value;
+    }
+  } };
+  try {
+    const source = { items: [{ _id: "item", system: {
+      range: { value: "30", units: "ft" },
+      activities: { act: { _id: "act", name: "Attack", range: { value: "25 + 5 * @item.level", units: "ft" } } }
+    } }] };
+    const translated = { items: [{ _id: "item", name: "Oggetto", system: {
+      activities: { act: { _id: "act", name: "Attacco", range: { value: "25 + 5 * @item.level", units: "ft" } } }
+    } }] };
+    assert.equal(convertBabeleDocumentDimensions({ metadata: { type: "Actor" }, source, translated }), true);
+    const system = translated.items[0].system;
+    assert.equal(system.range.value, 9);
+    assert.equal(system.activities.act.name, "Attacco");
+    assert.equal(system.activities.act.range.value, "(25 + 5 * @item.level) * 0.3");
+    assert.equal(source.items[0].system.range.units, "ft");
+    assert.equal(convertBabeleDocumentDimensions({ metadata: { type: "Actor" }, source, translated }), false);
+  } finally {
+    globalThis.foundry = previous;
+  }
+});
 
 test("scalar converters use project precision and preserve non-measures", () => {
   assert.equal(feetToMetres(5), 1.5);
@@ -78,6 +118,49 @@ test("convertTemplate scales geometric lengths only when units are explicit", ()
   const metric = { type: "line", size: 9, width: 1.5, units: "m" };
   assert.strictEqual(convertTemplate(missingUnits), missingUnits);
   assert.strictEqual(convertTemplate(metric), metric);
+});
+
+test("item activity dimensions convert deterministic formulas and preserve metric references", () => {
+  const item = mockDocument({
+    system: { activities: {
+      a: { range: { value: "25 + 5 * @item.level", units: "ft", override: true },
+        target: { template: { size: "15 * pow(2, @scaling.increase)", width: "5", height: "10", units: "ft" } } },
+      b: { range: { value: "@attributes.movement.swim", units: "ft" } },
+      c: { range: { value: "3", units: "m" } },
+      d: { range: { value: "@range.value + 5", units: "ft" } },
+      e: { target: { template: { size: "@scale.paladin.aura", units: "ft" } } }
+    } }
+  });
+  assert.deepEqual(buildItemMetricUpdate(item), {
+    "system.activities.a.range": { value: "(25 + 5 * @item.level) * 0.3", units: "m", override: true },
+    "system.activities.a.target.template": { size: "(15 * pow(2, @scaling.increase)) * 0.3", width: 1.5, height: 3, units: "m" }
+  });
+});
+
+test("item with an unresolved reference can be retried after a partial conversion", async () => {
+  const calls = { update: [], flag: [] };
+  const item = {
+    system: { activities: {
+      a: { range: { value: "30", units: "ft" } },
+      b: { range: { value: "@range.value + 5", units: "ft" } }
+    } },
+    getFlag() { return false; },
+    async update(value) { calls.update.push(value); },
+    async setFlag(...args) { calls.flag.push(args); }
+  };
+  assert.equal(await applyItemMetricConversion(item), true);
+  assert.deepEqual(calls.update, [{ "system.activities.a.range": { value: 9, units: "m" } }]);
+  assert.deepEqual(calls.flag, []);
+});
+
+test("item conversion reads source formulas instead of prepared values", () => {
+  const item = mockDocument({
+    _source: { system: { range: { value: "25 + 5 * @item.level", units: "ft" } } },
+    system: { range: { value: 40, units: "ft" } }
+  });
+  assert.deepEqual(buildItemMetricUpdate(item), {
+    "system.range": { value: "(25 + 5 * @item.level) * 0.3", units: "m" }
+  });
 });
 
 function mockDocument(data, flags = {}) {

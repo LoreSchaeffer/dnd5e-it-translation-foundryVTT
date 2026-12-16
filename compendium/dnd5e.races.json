@@ -74,7 +74,7 @@
     },
     "Brave": {
       "name": "Coraggioso",
-      "description": "<p>Un halfling dispone di vantaggio ai tiri salvezza per non essere spaventato.</p>",
+      "description": "<p>Un halfling dispone di vantaggio ai tiri salvezza per non essere &amp;reference[frightened apply=false]{spaventato}.</p>",
       "requirements": "Halfling"
     },
     "Dragonborn": {
@@ -146,7 +146,7 @@
     },
     "Naturally Stealthy": {
       "name": "Furtività Innata",
-      "description": "<p>Un halfling piedelesto può tentare di nascondersi anche se è oscurato solo da una singola creatura, purché questa sia più grande di lui di almeno una taglia.</p>",
+      "description": "<p>Un halfling piedelesto può tentare di &amp;reference[hide]{nascondersi} anche se è oscurato solo da una singola creatura, purché questa sia più grande di lui di almeno una taglia.</p>",
       "requirements": "Halfling Piedelesto",
       "activities": {
         "moMqvNCYkZDv6RMP": {
@@ -227,7 +227,7 @@
     },
     "Fey Ancestry": {
       "name": "Retaggio fatato",
-      "description": "<p>Un elfo dispone di vantaggio ai tiri salvezza per non essere affascinato e non può essere addormentato tramite la magia.</p>",
+      "description": "<p>Un elfo dispone di vantaggio ai tiri salvezza per non essere &amp;reference[charmed apply=false]{affascinato} e non può essere addormentato tramite la magia.</p>",
       "requirements": "Elfo, Mezzelfo"
     },
     "Relentless Endurance": {

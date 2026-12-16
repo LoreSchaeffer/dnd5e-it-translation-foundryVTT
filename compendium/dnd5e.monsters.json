@@ -351,7 +351,7 @@
         },
         "KPLltVyVr3KqVNVD": {
           "name": "Amorfo",
-          "description": "<p>La [[lookup @name lowercase]]{monster} può muoversi attraverso uno spazio stretto fino a 2,5 centimetri senza doversi stringere.</p>"
+          "description": "<p>La [[lookup @name lowercase]]{monster} può muoversi attraverso uno spazio stretto fino a 2,5 centimetri senza doversi &amp;reference[squeezing]{stringere}.</p>"
         },
         "SYdqeemFOudCYb9E": {
           "name": "Pseudopodo",
@@ -392,7 +392,7 @@
         },
         "arzCrMRgcNiQuh43": {
           "name": "Comando",
-          "description": "<p>L'incantatore pronuncia un comando di una parola rivolto a una creatura che può vedere entro gittata. Il bersaglio deve superare un tiro salvezza su Saggezza, altrimenti esegue il comando nel proprio turno successivo. L'incantesimo non ha effetto se il bersaglio è non morto, se non comprende il linguaggio dell'incantatore o se il comando gli è direttamente nocivo.</p><p>Di seguito sono descritti alcuni comandi tipici e i loro effetti. L'incantatore può impartire un comando diverso da quelli descritti. In tal caso, il DM determina come si comporta il bersaglio. Se il bersaglio non può eseguire il comando, l'incantesimo termina.</p><p><strong>Avvicinati.</strong> Il bersaglio si muove verso l'incantatore seguendo il percorso più breve e diretto, terminando il proprio turno se giunge entro 1,5 metri da lui.</p><p><strong>Lascia.</strong> Il bersaglio lascia cadere ciò che sta impugnando e poi termina il proprio turno.</p><p><strong>Fuggi.</strong> Il bersaglio impiega il proprio turno per allontanarsi dall'incantatore con il mezzo più rapido disponibile.</p><p><strong>Supplica.</strong> Il bersaglio cade &amp;reference[prone] e poi termina il proprio turno.</p><p><strong>Fermo.</strong> Il bersaglio non si muove e non effettua azioni. Una creatura volante rimane in aria, purché sia in grado di farlo. Se deve muoversi per rimanere in aria, vola della distanza minima necessaria.</p><p><strong>Ai Livelli Superiori.</strong> Quando l'incantatore lancia questo incantesimo usando uno slot incantesimo di 2° livello o superiore, può influenzare una creatura aggiuntiva per ogni livello dello slot superiore al 1°. Le creature devono trovarsi entro 9 metri l'una dall'altra quando vengono bersagliate.</p>"
+          "description": "<p>L'incantatore pronuncia un comando di una parola rivolto a una creatura che può vedere entro gittata. Il bersaglio deve superare un tiro salvezza su Saggezza, altrimenti esegue il comando nel proprio turno successivo. L'incantesimo non ha effetto se il bersaglio è non morto, se non comprende il linguaggio dell'incantatore o se il comando gli è direttamente nocivo.</p><p>Di seguito sono descritti alcuni comandi tipici e i loro effetti. L'incantatore può impartire un comando diverso da quelli descritti. In tal caso, il DM determina come si comporta il bersaglio. Se il bersaglio non può eseguire il comando, l'incantesimo termina.</p><p><strong>Avvicinati.</strong> Il bersaglio si muove verso l'incantatore seguendo il percorso più breve e diretto, terminando il proprio turno se giunge entro 1,5 metri da lui.</p><p><strong>Lascia.</strong> Il bersaglio lascia cadere ciò che sta impugnando e poi termina il proprio turno.</p><p><strong>Fuggi.</strong> Il bersaglio impiega il proprio turno per allontanarsi dall'incantatore con il mezzo più rapido disponibile.</p><p><strong>Supplica.</strong> Il bersaglio cade prono e poi termina il proprio turno.</p><p><strong>Fermo.</strong> Il bersaglio non si muove e non effettua azioni. Una creatura volante rimane in aria, purché sia in grado di farlo. Se deve muoversi per rimanere in aria, vola della distanza minima necessaria.</p><p><strong>Ai Livelli Superiori.</strong> Quando l'incantatore lancia questo incantesimo usando uno slot incantesimo di 2° livello o superiore, può influenzare una creatura aggiuntiva per ogni livello dello slot superiore al 1°. Le creature devono trovarsi entro 9 metri l'una dall'altra quando vengono bersagliate.</p>"
         },
         "Mzh95utKDPIrjiH8": {
           "name": "Individuazione del Bene e del Male",
@@ -761,7 +761,7 @@
         },
         "bllEWfm9xfEKynhv": {
           "name": "Vuoto Mentale",
-          "description": "<p>Finché l'incantesimo non termina, una creatura consenziente toccata dall'incantatore è immune ai danni psichici, a qualsiasi effetto che percepisca le sue emozioni o legga i suoi pensieri, agli incantesimi di Divinazione e alla condizione &amp;reference[Charmed apply=false]. L'incantesimo sventa perfino gli incantesimi Desiderio e gli incantesimi o effetti di potere analogo usati per influenzare la mente del bersaglio o ottenere informazioni su di esso.</p>"
+          "description": "<p>Finché l'incantesimo non termina, una creatura consenziente toccata dall'incantatore è immune ai danni psichici, a qualsiasi effetto che percepisca le sue emozioni o legga i suoi pensieri, agli incantesimi di Divinazione e alla condizione affascinato. L'incantesimo sventa perfino gli incantesimi Desiderio e gli incantesimi o effetti di potere analogo usati per influenzare la mente del bersaglio o ottenere informazioni su di esso.</p>"
         },
         "JYuRBwxpoFhXduvD": {
           "name": "Fermare il Tempo",
@@ -896,7 +896,7 @@
         },
         "Ld00NpZe8Zl4J4Pi": {
           "name": "Assassinare",
-          "description": "<p>Durante il suo primo turno, la [[lookup @name lowercase]]{monster} dispone di vantaggio ai tiri per colpire contro ogni creatura che non abbia ancora effettuato un turno. Ogni colpo che la [[lookup @name lowercase]]{monster} mette a segno contro una creatura sorpresa è considerato un colpo critico.&nbsp;</p>"
+          "description": "<p>Durante il suo primo turno, la [[lookup @name lowercase]]{monster} dispone di vantaggio ai tiri per colpire contro ogni creatura che non abbia ancora effettuato un turno. Ogni colpo che la [[lookup @name lowercase]]{monster} mette a segno contro una creatura &amp;reference[surprise]{sorpresa} è considerato un colpo critico.&nbsp;</p>"
         },
         "EcECOhaJIpCtN2o7": {
           "name": "Attacco Furtivo",
@@ -2541,8 +2541,8 @@
               "name": "Danni da Tentativo di Salvataggio"
             }
           },
-          "description": "<p>Il [[lookup @name lowercase]]{mostro} occupa tutto il suo spazio. Altre creature possono entrarvi, ma una creatura che lo fa è soggetta al tratto @UUID[Compendium.dnd5e.monsters.Actor.3fzQVYQhXxCXRa2o.Item.6PuULfBzy5vpBSFI]{Inghiottire} del cubo e ha svantaggio al tiro salvezza. Le creature all'interno del [[lookup @name lowercase]]{mostro} possono essere viste, ma beneficiano di copertura totale.</p><p>Una creatura entro 1,5 metri dal [[lookup @name lowercase]]{mostro} può usare un'azione per estrarre una creatura o un oggetto dal [[lookup @name lowercase]]{mostro}. Per farlo, deve superare una prova [[/check]] e la creatura che effettua il tentativo subisce [[/damage average]] danni. Il [[lookup @name lowercase]]{mostro} può contenere al suo interno una sola creatura Grande o fino a quattro creature Medie o più piccole.</p>",
-          "chat": "<p>Il [[lookup @name]]{mostro} occupa tutto il suo spazio. Altre creature possono entrarvi, ma una creatura che lo fa è soggetta al tratto @UUID[Compendium.dnd5e.monsters.Actor.3fzQVYQhXxCXRa2o.Item.6PuULfBzy5vpBSFI]{Inghiottire} del [[lookup @name]]{mostro} e ha svantaggio al tiro salvezza. Le creature all'interno del [[lookup @name]]{mostro} possono essere viste, ma beneficiano di copertura totale. Una creatura entro 1,5 metri dal [[lookup @name]]{mostro} può usare un'azione per estrarre una creatura o un oggetto dal [[lookup @name]]{mostro}. Per farlo, deve superare una prova di Forza.</p>"
+          "description": "<p>Il [[lookup @name lowercase]]{mostro} occupa tutto il suo spazio. Altre creature possono entrarvi, ma una creatura che lo fa è soggetta al tratto @UUID[Compendium.dnd5e.monsters.Actor.3fzQVYQhXxCXRa2o.Item.6PuULfBzy5vpBSFI]{Inghiottire} del cubo e ha svantaggio al tiro salvezza. Le creature all'interno del [[lookup @name lowercase]]{mostro} possono essere viste, ma beneficiano di &amp;reference[total cover]{copertura totale}.</p><p>Una creatura entro 1,5 metri dal [[lookup @name lowercase]]{mostro} può usare un'azione per estrarre una creatura o un oggetto dal [[lookup @name lowercase]]{mostro}. Per farlo, deve superare una prova [[/check]] e la creatura che effettua il tentativo subisce [[/damage average]] danni. Il [[lookup @name lowercase]]{mostro} può contenere al suo interno una sola creatura Grande o fino a quattro creature Medie o più piccole.</p>",
+          "chat": "<p>Il [[lookup @name]]{mostro} occupa tutto il suo spazio. Altre creature possono entrarvi, ma una creatura che lo fa è soggetta al tratto @UUID[Compendium.dnd5e.monsters.Actor.3fzQVYQhXxCXRa2o.Item.6PuULfBzy5vpBSFI]{Inghiottire} del [[lookup @name]]{mostro} e ha svantaggio al tiro salvezza. Le creature all'interno del [[lookup @name]]{mostro} possono essere viste, ma beneficiano di &amp;reference[total cover]{copertura totale}. Una creatura entro 1,5 metri dal [[lookup @name]]{mostro} può usare un'azione per estrarre una creatura o un oggetto dal [[lookup @name]]{mostro}. Per farlo, deve superare una prova di Forza.</p>"
         },
         "ISZmp6ev081hhUxT": {
           "name": "Trasparente",
@@ -2800,7 +2800,7 @@
         },
         "jfFJ5cnUOGIrUTY4": {
           "name": "Vista del Diavolo",
-          "description": "<p>L'oscurità magica non ostacola la Scurovisione del [[lookup @name lowercase]]{mostro}.</p>"
+          "description": "<p>L'&amp;reference[darkness]{oscurità} magica non ostacola la &amp;reference[Darkvision]{Scurovisione} del [[lookup @name lowercase]]{mostro}.</p>"
         },
         "ndwCjJFBLTujojCl": {
           "name": "Barba",
@@ -2842,7 +2842,7 @@
         },
         "IJGBvJg6lrJhY1mv": {
           "name": "Vista del Diavolo",
-          "description": "<p>L'oscurità magica non ostacola la Scurovisione del [[lookup @name lowercase]]{mostro}.</p>"
+          "description": "<p>L'&amp;reference[darkness]{oscurità} magica non ostacola la &amp;reference[Darkvision]{Scurovisione} del [[lookup @name lowercase]]{mostro}.</p>"
         },
         "g8r9DZeHyfNzerHP": {
           "name": "Forcone",
@@ -2897,7 +2897,7 @@
         },
         "XTbjimpPqg4YV2QD": {
           "name": "Vista del Diavolo",
-          "description": "<p>L'oscurità magica non ostacola la Scurovisione del [[lookup @name lowercase]]{mostro}.</p>"
+          "description": "<p>L'&amp;reference[darkness]{oscurità} magica non ostacola la &amp;reference[Darkvision]{Scurovisione} del [[lookup @name lowercase]]{mostro}.</p>"
         },
         "KjxsSFx9xv2HLtMX": {
           "name": "Artiglio",
@@ -2955,8 +2955,8 @@
               "name": "Creare Cupola di Ghiaccio"
             }
           },
-          "description": "<p>Il [[lookup @name lowercase]]{mostro} forma magicamente un muro di ghiaccio opaco su una superficie solida che può vedere entro [[lookup @labels.description.range activity=epHS9JFnK0K3AOh0]] da sé. Il muro è spesso 0,3 metri e può essere lungo fino a 9 metri e alto 3 metri, oppure può essere una cupola emisferica con un diametro massimo di 6 metri.</p><p>Quando il muro appare, ogni creatura nel suo spazio viene spinta fuori seguendo il percorso più breve. La creatura sceglie su quale lato del muro finire, a meno che non sia &reference[incapacitated apply=false]. La creatura effettua poi un tiro salvezza [[/save]], subendo [[/damage average]] danni se lo fallisce, oppure la metà di quei danni se lo supera.</p><p>Il muro dura per [[lookup @labels.duration activity=epHS9JFnK0K3AOh0]] o finché il [[lookup @name lowercase]]{mostro} non è &reference[incapacitated apply=false] o muore. Il muro può essere danneggiato e aperto; ogni sezione di 3 metri ha CA 5, 30 punti ferita, vulnerabilità ai danni da fuoco e immunità ai danni da acido, freddo, necrotici, veleno e psichici. Se una sezione viene distrutta, lascia una coltre d'aria gelida nello spazio precedentemente occupato dal muro. Ogni volta che una creatura termina il proprio movimento attraverso l'aria gelida durante un turno, volontariamente o meno, deve effettuare un tiro salvezza [[/save activity=qJljbNLNFhF1xbDV]], subendo [[/damage activity=qJljbNLNFhF1xbDV average]] danni se lo fallisce, oppure la metà di quei danni se lo supera. L'aria gelida si dissolve quando il resto del muro svanisce.</p>",
-          "chat": "<p>Il [[lookup @name]]{mostro} forma magicamente un muro di ghiaccio opaco su una superficie solida che può vedere entro [[lookup @labels.description.range activity=epHS9JFnK0K3AOh0]] da sé. Il muro è spesso 0,3 metri e può essere lungo fino a 9 metri e alto 3 metri, oppure può essere una cupola emisferica con un diametro massimo di 6 metri. Quando il muro appare, ogni creatura nel suo spazio viene spinta fuori seguendo il percorso più breve. La creatura sceglie su quale lato del muro finire, a meno che non sia &reference[incapacitated apply=false]. La creatura effettua poi un tiro salvezza su Destrezza.</p><p>Il muro può essere danneggiato e aperto. Se una sezione viene distrutta, lascia una coltre d'aria gelida nello spazio precedentemente occupato dal muro. Ogni volta che una creatura termina il proprio movimento attraverso l'aria gelida durante un turno, volontariamente o meno, deve effettuare un tiro salvezza su Costituzione.</p>"
+          "description": "<p>Il [[lookup @name lowercase]]{mostro} forma magicamente un muro di ghiaccio opaco su una superficie solida che può vedere entro [[lookup @labels.description.range activity=epHS9JFnK0K3AOh0]] da sé. Il muro è spesso 0,3 metri e può essere lungo fino a 9 metri e alto 3 metri, oppure può essere una cupola emisferica con un diametro massimo di 6 metri.</p><p>Quando il muro appare, ogni creatura nel suo spazio viene spinta fuori seguendo il percorso più breve. La creatura sceglie su quale lato del muro finire, a meno che non sia &amp;reference[incapacitated apply=false]. La creatura effettua poi un tiro salvezza [[/save]], subendo [[/damage average]] danni se lo fallisce, oppure la metà di quei danni se lo supera.</p><p>Il muro dura per [[lookup @labels.duration activity=epHS9JFnK0K3AOh0]] o finché il [[lookup @name lowercase]]{mostro} non è &amp;reference[incapacitated apply=false] o muore. Il muro può essere danneggiato e aperto; ogni sezione di 3 metri ha CA 5, 30 punti ferita, vulnerabilità ai danni da fuoco e immunità ai danni da acido, freddo, necrotici, veleno e psichici. Se una sezione viene distrutta, lascia una coltre d'aria gelida nello spazio precedentemente occupato dal muro. Ogni volta che una creatura termina il proprio movimento attraverso l'aria gelida durante un turno, volontariamente o meno, deve effettuare un tiro salvezza [[/save activity=qJljbNLNFhF1xbDV]], subendo [[/damage activity=qJljbNLNFhF1xbDV average]] danni se lo fallisce, oppure la metà di quei danni se lo supera. L'aria gelida si dissolve quando il resto del muro svanisce.</p>",
+          "chat": "<p>Il [[lookup @name]]{mostro} forma magicamente un muro di ghiaccio opaco su una superficie solida che può vedere entro [[lookup @labels.description.range activity=epHS9JFnK0K3AOh0]] da sé. Il muro è spesso 0,3 metri e può essere lungo fino a 9 metri e alto 3 metri, oppure può essere una cupola emisferica con un diametro massimo di 6 metri. Quando il muro appare, ogni creatura nel suo spazio viene spinta fuori seguendo il percorso più breve. La creatura sceglie su quale lato del muro finire, a meno che non sia &amp;reference[incapacitated apply=false]. La creatura effettua poi un tiro salvezza su Destrezza.</p><p>Il muro può essere danneggiato e aperto. Se una sezione viene distrutta, lascia una coltre d'aria gelida nello spazio precedentemente occupato dal muro. Ogni volta che una creatura termina il proprio movimento attraverso l'aria gelida durante un turno, volontariamente o meno, deve effettuare un tiro salvezza su Costituzione.</p>"
         },
         "vLQAjoewGE5MAHn2": {
           "name": "Multiattacco",
@@ -2968,7 +2968,7 @@
         },
         "i6GFKFUS8gJQQ849": {
           "name": "Vista del Diavolo",
-          "description": "<p>L'oscurità magica non ostacola la Scurovisione del [[lookup @name lowercase]]{mostro}.</p>"
+          "description": "<p>L'&amp;reference[darkness]{oscurità} magica non ostacola la &amp;reference[Darkvision]{Scurovisione} del [[lookup @name lowercase]]{mostro}.</p>"
         },
         "AQ551xglVn90BdwU": {
           "name": "Coda",
@@ -3129,7 +3129,7 @@
         },
         "0dnRBTCLiRB6hXRE": {
           "name": "Vista del Diavolo",
-          "description": "<p>L'oscurità magica non ostacola la Scurovisione del [[lookup @name lowercase]]{mostro}.</p>"
+          "description": "<p>L'&amp;reference[darkness]{oscurità} magica non ostacola la &amp;reference[Darkvision]{Scurovisione} del [[lookup @name lowercase]]{mostro}.</p>"
         },
         "9SWi4zPVGsMD5l2Y": {
           "name": "Catena",
@@ -3180,7 +3180,7 @@
         },
         "Mr0XAAdAlLKQU5on": {
           "name": "Vista del Diavolo",
-          "description": "<p>L'oscurità magica non ostacola la Scurovisione del [[lookup @name lowercase]]{mostro}.</p>"
+          "description": "<p>L'&amp;reference[darkness]{oscurità} magica non ostacola la &amp;reference[Darkvision]{Scurovisione} del [[lookup @name lowercase]]{mostro}.</p>"
         },
         "pya9jchjLkwMedEr": {
           "name": "Artiglio",
@@ -7505,7 +7505,7 @@
         },
         "arzCrMRgcNiQuh43": {
           "name": "Comando",
-          "description": "<p>L'incantatore pronuncia un comando di una parola rivolto a una creatura che può vedere entro gittata. Il bersaglio deve superare un tiro salvezza su Saggezza, altrimenti esegue il comando nel proprio turno successivo. L'incantesimo non ha effetto se il bersaglio è non morto, se non comprende il linguaggio dell'incantatore o se il comando gli è direttamente nocivo.</p><p>Di seguito sono descritti alcuni comandi tipici e i loro effetti. L'incantatore può impartire un comando diverso da quelli descritti. In tal caso, il DM determina come si comporta il bersaglio. Se il bersaglio non può eseguire il comando, l'incantesimo termina.</p><p><strong>Avvicinati.</strong> Il bersaglio si muove verso l'incantatore seguendo il percorso più breve e diretto, terminando il proprio turno se giunge entro 1,5 metri da lui.</p><p><strong>Lascia.</strong> Il bersaglio lascia cadere ciò che sta impugnando e poi termina il proprio turno.</p><p><strong>Fuggi.</strong> Il bersaglio impiega il proprio turno per allontanarsi dall'incantatore con il mezzo più rapido disponibile.</p><p><strong>Supplica.</strong> Il bersaglio cade &amp;reference[prone] e poi termina il proprio turno.</p><p><strong>Fermo.</strong> Il bersaglio non si muove e non effettua azioni. Una creatura volante rimane in aria, purché sia in grado di farlo. Se deve muoversi per rimanere in aria, vola della distanza minima necessaria.</p><p><strong>Ai Livelli Superiori.</strong> Quando l'incantatore lancia questo incantesimo usando uno slot incantesimo di 2° livello o superiore, può influenzare una creatura aggiuntiva per ogni livello dello slot superiore al 1°. Le creature devono trovarsi entro 9 metri l'una dall'altra quando vengono bersagliate.</p>"
+          "description": "<p>L'incantatore pronuncia un comando di una parola rivolto a una creatura che può vedere entro gittata. Il bersaglio deve superare un tiro salvezza su Saggezza, altrimenti esegue il comando nel proprio turno successivo. L'incantesimo non ha effetto se il bersaglio è non morto, se non comprende il linguaggio dell'incantatore o se il comando gli è direttamente nocivo.</p><p>Di seguito sono descritti alcuni comandi tipici e i loro effetti. L'incantatore può impartire un comando diverso da quelli descritti. In tal caso, il DM determina come si comporta il bersaglio. Se il bersaglio non può eseguire il comando, l'incantesimo termina.</p><p><strong>Avvicinati.</strong> Il bersaglio si muove verso l'incantatore seguendo il percorso più breve e diretto, terminando il proprio turno se giunge entro 1,5 metri da lui.</p><p><strong>Lascia.</strong> Il bersaglio lascia cadere ciò che sta impugnando e poi termina il proprio turno.</p><p><strong>Fuggi.</strong> Il bersaglio impiega il proprio turno per allontanarsi dall'incantatore con il mezzo più rapido disponibile.</p><p><strong>Supplica.</strong> Il bersaglio cade prono e poi termina il proprio turno.</p><p><strong>Fermo.</strong> Il bersaglio non si muove e non effettua azioni. Una creatura volante rimane in aria, purché sia in grado di farlo. Se deve muoversi per rimanere in aria, vola della distanza minima necessaria.</p><p><strong>Ai Livelli Superiori.</strong> Quando l'incantatore lancia questo incantesimo usando uno slot incantesimo di 2° livello o superiore, può influenzare una creatura aggiuntiva per ogni livello dello slot superiore al 1°. Le creature devono trovarsi entro 9 metri l'una dall'altra quando vengono bersagliate.</p>"
         },
         "ksaaTxIbKx2sJfia": {
           "name": "Infliggi Ferite",
@@ -8576,7 +8576,7 @@
         },
         "YbB6EsBwNaEzVlxU": {
           "name": "Impavido",
-          "description": "<p>La [[lookup @name lowercase]]{monster} dispone di vantaggio ai tiri salvezza contro la condizione di Spaventato.</p>"
+          "description": "<p>La [[lookup @name lowercase]]{monster} dispone di vantaggio ai tiri salvezza contro la condizione di &amp;reference[Frightened apply=false]{Spaventato}.</p>"
         },
         "GrUneCbXCYngdpjf": {
           "name": "Colpo di Scudo",
@@ -8733,7 +8733,7 @@
               "name": "Disimpegno"
             }
           },
-          "description": "<p>Il [[lookup @name lowercase]]{monster} può effettuare l’azione di Disimpegno o Nascondersi come azione bonus a ogni suo turno.</p>"
+          "description": "<p>Il [[lookup @name lowercase]]{monster} può effettuare l’azione di &amp;reference[Disengage]{Disimpegno} o &amp;reference[Hide]{Nascondersi} come azione bonus a ogni suo turno.</p>"
         },
         "S6UTTLu0bEB32HNG": {
           "name": "Scimitarra",
@@ -9253,7 +9253,7 @@
       "items": {
         "MqBAJfU738aXBgBE": {
           "name": "Percezione Cieca",
-          "description": "<p>La [[lookup @name lowercase]]{monster} non può usare la sua vista cieca finché è Assordato e non è in grado di fiutare.</p>"
+          "description": "<p>La [[lookup @name lowercase]]{monster} non può usare la sua &amp;reference[blindsight]{vista cieca} finché è &amp;reference[deafened apply=false]{Assordato} e non è in grado di fiutare.</p>"
         },
         "VxPre1G0W6fDh5VL": {
           "name": "Mimetismo nella Pietra",
@@ -9745,7 +9745,7 @@
         },
         "mE8GYyYeV3dIxYMF": {
           "name": "Vista del Diavolo",
-          "description": "<p>L'oscurità magica non ostacola la Scurovisione del [[lookup @name lowercase]]{mostro}.</p>"
+          "description": "<p>L'&amp;reference[darkness]{oscurità} magica non ostacola la &amp;reference[Darkvision]{Scurovisione} del [[lookup @name lowercase]]{mostro}.</p>"
         },
         "64Swhse7QnbiLAbi": {
           "name": "Pungiglione (Morso in Forma Bestiale)",
@@ -9951,7 +9951,7 @@
         },
         "eS7XnnApoxRxYXPs": {
           "name": "Charme su Persone",
-          "description": "<p>L'incantatore tenta di affascinare un umanoide che può vedere entro gittata. Il bersaglio deve effettuare un tiro salvezza su Saggezza e dispone di vantaggio se l'incantatore o i suoi compagni lo stanno combattendo. Se fallisce il tiro salvezza, è &amp;Reference[charmed] dall'incantatore finché l'incantesimo non termina o finché l'incantatore o i suoi compagni non gli fanno del male. La creatura affascinata considera l'incantatore una conoscenza amichevole. Quando l'incantesimo termina, la creatura sa di essere stata affascinata dall'incantatore.</p><p><strong>Ai Livelli Superiori.</strong> Quando l'incantatore lancia questo incantesimo usando uno slot incantesimo di 2° livello o superiore, può bersagliare una creatura aggiuntiva per ogni livello dello slot superiore al 1°. Le creature devono trovarsi entro 9 metri l'una dall'altra quando vengono bersagliate.</p>"
+          "description": "<p>L'incantatore tenta di affascinare un umanoide che può vedere entro gittata. Il bersaglio deve effettuare un tiro salvezza su Saggezza e dispone di vantaggio se l'incantatore o i suoi compagni lo stanno combattendo. Se fallisce il tiro salvezza, è affascinato dall'incantatore finché l'incantesimo non termina o finché l'incantatore o i suoi compagni non gli fanno del male. La creatura affascinata considera l'incantatore una conoscenza amichevole. Quando l'incantesimo termina, la creatura sa di essere stata affascinata dall'incantatore.</p><p><strong>Ai Livelli Superiori.</strong> Quando l'incantatore lancia questo incantesimo usando uno slot incantesimo di 2° livello o superiore, può bersagliare una creatura aggiuntiva per ogni livello dello slot superiore al 1°. Le creature devono trovarsi entro 9 metri l'una dall'altra quando vengono bersagliate.</p>"
         },
         "X4c8xCkmF8U9HUMz": {
           "name": "Immagine Speculare",
@@ -9969,7 +9969,7 @@
         },
         "JQyigMNPiDnGI18b": {
           "name": "Costrizione",
-          "description": "<p>L'incantatore impone un comando magico a una creatura che può vedere entro gittata, costringendola a svolgere un servizio o ad astenersi da un'azione o da una condotta a sua scelta. Se la creatura può comprendere l'incantatore, deve superare un tiro salvezza su Saggezza, altrimenti è &amp;Reference[Charmed] da lui per la durata. Finché è affascinata dall'incantatore, la creatura subisce 5d10 danni psichici ogni volta che agisce in modo direttamente contrario alle sue istruzioni, ma non più di una volta al giorno. Una creatura che non può comprendere l'incantatore non è influenzata dall'incantesimo.</p><p>L'incantatore può impartire qualsiasi comando a sua scelta, purché non comporti un'attività che condurrebbe a morte certa. Se impartisce un comando suicida, l'incantesimo termina.</p><p>L'incantatore può terminare anticipatamente l'incantesimo usando un'azione per congedarlo. Anche un incantesimo Rimuovi Maledizione, Ristorare Superiore o Desiderio lo termina.</p><p><strong>Ai Livelli Superiori.</strong> Quando l'incantatore lancia questo incantesimo usando uno slot incantesimo di 7° o 8° livello, la durata è di 1 anno. Quando lo lancia usando uno slot incantesimo di 9° livello, l'incantesimo dura finché non viene terminato da uno degli incantesimi menzionati sopra.</p>"
+          "description": "<p>L'incantatore impone un comando magico a una creatura che può vedere entro gittata, costringendola a svolgere un servizio o ad astenersi da un'azione o da una condotta a sua scelta. Se la creatura può comprendere l'incantatore, deve superare un tiro salvezza su Saggezza, altrimenti è affascinata da lui per la durata. Finché è affascinata dall'incantatore, la creatura subisce 5d10 danni psichici ogni volta che agisce in modo direttamente contrario alle sue istruzioni, ma non più di una volta al giorno. Una creatura che non può comprendere l'incantatore non è influenzata dall'incantesimo.</p><p>L'incantatore può impartire qualsiasi comando a sua scelta, purché non comporti un'attività che condurrebbe a morte certa. Se impartisce un comando suicida, l'incantesimo termina.</p><p>L'incantatore può terminare anticipatamente l'incantesimo usando un'azione per congedarlo. Anche un incantesimo Rimuovi Maledizione, Ristorare Superiore o Desiderio lo termina.</p><p><strong>Ai Livelli Superiori.</strong> Quando l'incantatore lancia questo incantesimo usando uno slot incantesimo di 7° o 8° livello, la durata è di 1 anno. Quando lo lancia usando uno slot incantesimo di 9° livello, l'incantesimo dura finché non viene terminato da uno degli incantesimi menzionati sopra.</p>"
         },
         "cd8MN5gJkmUn1RTE": {
           "name": "Tocco Inebriante",
@@ -10005,7 +10005,7 @@
         },
         "Di9DB6UXL4OOVV0b": {
           "name": "Vista del Diavolo",
-          "description": "<p>L'oscurità magica non ostacola la Scurovisione del [[lookup @name lowercase]]{mostro}.</p>"
+          "description": "<p>L'&amp;reference[darkness]{oscurità} magica non ostacola la &amp;reference[Darkvision]{Scurovisione} del [[lookup @name lowercase]]{mostro}.</p>"
         },
         "TypCj0S846TqsHzI": {
           "name": "Pugno",
@@ -11017,7 +11017,7 @@
               "description": "<p>Non puoi usare la tua &amp;reference[blindsight] mentre sei &amp;reference[deafened apply=false].</p>"
             }
           },
-          "description": "<p>L'[[lookup @name lowercase]]{monster} non può usare la sua vista cieca se è assordato.</p>"
+          "description": "<p>L'[[lookup @name lowercase]]{monster} non può usare la sua &amp;reference[blindsight]{vista cieca} se è &amp;reference[deafened apply=false]{assordato}.</p>"
         },
         "DA34sS4nWGc4OTwm": {
           "name": "Schiacciare",
@@ -11430,7 +11430,7 @@
         },
         "JVq3dfBRcON0kWKz": {
           "name": "Amorfo",
-          "description": "<p>La [[lookup @name lowercase]]{monster} può muoversi attraverso uno spazio stretto fino a 2,5 centimetri senza doversi stringere.</p>"
+          "description": "<p>La [[lookup @name lowercase]]{monster} può muoversi attraverso uno spazio stretto fino a 2,5 centimetri senza doversi &amp;reference[squeezing]{stringere}.</p>"
         },
         "KO4qRywgiEQ3F004": {
           "name": "Pseudopodo",
@@ -11898,7 +11898,7 @@
         },
         "arzCrMRgcNiQuh43": {
           "name": "Comando",
-          "description": "<p>L'incantatore pronuncia un comando di una parola rivolto a una creatura che può vedere entro gittata. Il bersaglio deve superare un tiro salvezza su Saggezza, altrimenti esegue il comando nel proprio turno successivo. L'incantesimo non ha effetto se il bersaglio è non morto, se non comprende il linguaggio dell'incantatore o se il comando gli è direttamente nocivo.</p><p>Di seguito sono descritti alcuni comandi tipici e i loro effetti. L'incantatore può impartire un comando diverso da quelli descritti. In tal caso, il DM determina come si comporta il bersaglio. Se il bersaglio non può eseguire il comando, l'incantesimo termina.</p><p><strong>Avvicinati.</strong> Il bersaglio si muove verso l'incantatore seguendo il percorso più breve e diretto, terminando il proprio turno se giunge entro 1,5 metri da lui.</p><p><strong>Lascia.</strong> Il bersaglio lascia cadere ciò che sta impugnando e poi termina il proprio turno.</p><p><strong>Fuggi.</strong> Il bersaglio impiega il proprio turno per allontanarsi dall'incantatore con il mezzo più rapido disponibile.</p><p><strong>Supplica.</strong> Il bersaglio cade &amp;reference[prone] e poi termina il proprio turno.</p><p><strong>Fermo.</strong> Il bersaglio non si muove e non effettua azioni. Una creatura volante rimane in aria, purché sia in grado di farlo. Se deve muoversi per rimanere in aria, vola della distanza minima necessaria.</p><p><strong>Ai Livelli Superiori.</strong> Quando l'incantatore lancia questo incantesimo usando uno slot incantesimo di 2° livello o superiore, può influenzare una creatura aggiuntiva per ogni livello dello slot superiore al 1°. Le creature devono trovarsi entro 9 metri l'una dall'altra quando vengono bersagliate.</p>"
+          "description": "<p>L'incantatore pronuncia un comando di una parola rivolto a una creatura che può vedere entro gittata. Il bersaglio deve superare un tiro salvezza su Saggezza, altrimenti esegue il comando nel proprio turno successivo. L'incantesimo non ha effetto se il bersaglio è non morto, se non comprende il linguaggio dell'incantatore o se il comando gli è direttamente nocivo.</p><p>Di seguito sono descritti alcuni comandi tipici e i loro effetti. L'incantatore può impartire un comando diverso da quelli descritti. In tal caso, il DM determina come si comporta il bersaglio. Se il bersaglio non può eseguire il comando, l'incantesimo termina.</p><p><strong>Avvicinati.</strong> Il bersaglio si muove verso l'incantatore seguendo il percorso più breve e diretto, terminando il proprio turno se giunge entro 1,5 metri da lui.</p><p><strong>Lascia.</strong> Il bersaglio lascia cadere ciò che sta impugnando e poi termina il proprio turno.</p><p><strong>Fuggi.</strong> Il bersaglio impiega il proprio turno per allontanarsi dall'incantatore con il mezzo più rapido disponibile.</p><p><strong>Supplica.</strong> Il bersaglio cade prono e poi termina il proprio turno.</p><p><strong>Fermo.</strong> Il bersaglio non si muove e non effettua azioni. Una creatura volante rimane in aria, purché sia in grado di farlo. Se deve muoversi per rimanere in aria, vola della distanza minima necessaria.</p><p><strong>Ai Livelli Superiori.</strong> Quando l'incantatore lancia questo incantesimo usando uno slot incantesimo di 2° livello o superiore, può influenzare una creatura aggiuntiva per ogni livello dello slot superiore al 1°. Le creature devono trovarsi entro 9 metri l'una dall'altra quando vengono bersagliate.</p>"
         },
         "uUWb1wZgtMou0TVP": {
           "name": "Cura Ferite",
@@ -11944,7 +11944,7 @@
         },
         "JQyigMNPiDnGI18b": {
           "name": "Costrizione",
-          "description": "<p>L'incantatore impone un comando magico a una creatura che può vedere entro gittata, costringendola a svolgere un servizio o ad astenersi da un'azione o da una condotta a sua scelta. Se la creatura può comprendere l'incantatore, deve superare un tiro salvezza su Saggezza, altrimenti è &amp;Reference[Charmed] da lui per la durata. Finché è affascinata dall'incantatore, la creatura subisce 5d10 danni psichici ogni volta che agisce in modo direttamente contrario alle sue istruzioni, ma non più di una volta al giorno. Una creatura che non può comprendere l'incantatore non è influenzata dall'incantesimo.</p><p>L'incantatore può impartire qualsiasi comando a sua scelta, purché non comporti un'attività che condurrebbe a morte certa. Se impartisce un comando suicida, l'incantesimo termina.</p><p>L'incantatore può terminare anticipatamente l'incantesimo usando un'azione per congedarlo. Anche un incantesimo Rimuovi Maledizione, Ristorare Superiore o Desiderio lo termina.</p><p><strong>Ai Livelli Superiori.</strong> Quando l'incantatore lancia questo incantesimo usando uno slot incantesimo di 7° o 8° livello, la durata è di 1 anno. Quando lo lancia usando uno slot incantesimo di 9° livello, l'incantesimo dura finché non viene terminato da uno degli incantesimi menzionati sopra.</p>"
+          "description": "<p>L'incantatore impone un comando magico a una creatura che può vedere entro gittata, costringendola a svolgere un servizio o ad astenersi da un'azione o da una condotta a sua scelta. Se la creatura può comprendere l'incantatore, deve superare un tiro salvezza su Saggezza, altrimenti è affascinata da lui per la durata. Finché è affascinata dall'incantatore, la creatura subisce 5d10 danni psichici ogni volta che agisce in modo direttamente contrario alle sue istruzioni, ma non più di una volta al giorno. Una creatura che non può comprendere l'incantatore non è influenzata dall'incantesimo.</p><p>L'incantatore può impartire qualsiasi comando a sua scelta, purché non comporti un'attività che condurrebbe a morte certa. Se impartisce un comando suicida, l'incantesimo termina.</p><p>L'incantatore può terminare anticipatamente l'incantesimo usando un'azione per congedarlo. Anche un incantesimo Rimuovi Maledizione, Ristorare Superiore o Desiderio lo termina.</p><p><strong>Ai Livelli Superiori.</strong> Quando l'incantatore lancia questo incantesimo usando uno slot incantesimo di 7° o 8° livello, la durata è di 1 anno. Quando lo lancia usando uno slot incantesimo di 9° livello, l'incantesimo dura finché non viene terminato da uno degli incantesimi menzionati sopra.</p>"
         },
         "XzkJpE6XpZfKjODD": {
           "name": "Visione del Vero",
@@ -12017,7 +12017,7 @@
         },
         "eS7XnnApoxRxYXPs": {
           "name": "Charme su Persone",
-          "description": "<p>L'incantatore tenta di affascinare un umanoide che può vedere entro gittata. Il bersaglio deve effettuare un tiro salvezza su Saggezza e dispone di vantaggio se l'incantatore o i suoi compagni lo stanno combattendo. Se fallisce il tiro salvezza, è &amp;Reference[charmed] dall'incantatore finché l'incantesimo non termina o finché l'incantatore o i suoi compagni non gli fanno del male. La creatura affascinata considera l'incantatore una conoscenza amichevole. Quando l'incantesimo termina, la creatura sa di essere stata affascinata dall'incantatore.</p><p><strong>Ai Livelli Superiori.</strong> Quando l'incantatore lancia questo incantesimo usando uno slot incantesimo di 2° livello o superiore, può bersagliare una creatura aggiuntiva per ogni livello dello slot superiore al 1°. Le creature devono trovarsi entro 9 metri l'una dall'altra quando vengono bersagliate.</p>"
+          "description": "<p>L'incantatore tenta di affascinare un umanoide che può vedere entro gittata. Il bersaglio deve effettuare un tiro salvezza su Saggezza e dispone di vantaggio se l'incantatore o i suoi compagni lo stanno combattendo. Se fallisce il tiro salvezza, è affascinato dall'incantatore finché l'incantesimo non termina o finché l'incantatore o i suoi compagni non gli fanno del male. La creatura affascinata considera l'incantatore una conoscenza amichevole. Quando l'incantesimo termina, la creatura sa di essere stata affascinata dall'incantatore.</p><p><strong>Ai Livelli Superiori.</strong> Quando l'incantatore lancia questo incantesimo usando uno slot incantesimo di 2° livello o superiore, può bersagliare una creatura aggiuntiva per ogni livello dello slot superiore al 1°. Le creature devono trovarsi entro 9 metri l'una dall'altra quando vengono bersagliate.</p>"
         },
         "ghXTfe7sgCbgf1Q8": {
           "name": "Individuazione del Magico",
@@ -12209,7 +12209,7 @@
       "items": {
         "fo1ZqyGz5iv51Rj1": {
           "name": "Amorfo",
-          "description": "<p>La [[lookup @name lowercase]]{monster} può muoversi attraverso uno spazio stretto fino a 2,5 centimetri senza doversi stringere.</p>"
+          "description": "<p>La [[lookup @name lowercase]]{monster} può muoversi attraverso uno spazio stretto fino a 2,5 centimetri senza doversi &amp;reference[squeezing]{stringere}.</p>"
         },
         "Xa0lRW8VhYHTAQT0": {
           "name": "Furtività d'Ombra",
@@ -12365,7 +12365,7 @@
         },
         "eS7XnnApoxRxYXPs": {
           "name": "Charme su Persone",
-          "description": "<p>L'incantatore tenta di affascinare un umanoide che può vedere entro gittata. Il bersaglio deve effettuare un tiro salvezza su Saggezza e dispone di vantaggio se l'incantatore o i suoi compagni lo stanno combattendo. Se fallisce il tiro salvezza, è &amp;Reference[charmed] dall'incantatore finché l'incantesimo non termina o finché l'incantatore o i suoi compagni non gli fanno del male. La creatura affascinata considera l'incantatore una conoscenza amichevole. Quando l'incantesimo termina, la creatura sa di essere stata affascinata dall'incantatore.</p><p><strong>Ai Livelli Superiori.</strong> Quando l'incantatore lancia questo incantesimo usando uno slot incantesimo di 2° livello o superiore, può bersagliare una creatura aggiuntiva per ogni livello dello slot superiore al 1°. Le creature devono trovarsi entro 9 metri l'una dall'altra quando vengono bersagliate.</p>"
+          "description": "<p>L'incantatore tenta di affascinare un umanoide che può vedere entro gittata. Il bersaglio deve effettuare un tiro salvezza su Saggezza e dispone di vantaggio se l'incantatore o i suoi compagni lo stanno combattendo. Se fallisce il tiro salvezza, è affascinato dall'incantatore finché l'incantesimo non termina o finché l'incantatore o i suoi compagni non gli fanno del male. La creatura affascinata considera l'incantatore una conoscenza amichevole. Quando l'incantesimo termina, la creatura sa di essere stata affascinata dall'incantatore.</p><p><strong>Ai Livelli Superiori.</strong> Quando l'incantatore lancia questo incantesimo usando uno slot incantesimo di 2° livello o superiore, può bersagliare una creatura aggiuntiva per ogni livello dello slot superiore al 1°. Le creature devono trovarsi entro 9 metri l'una dall'altra quando vengono bersagliate.</p>"
         },
         "RpKjTlYASrfqUPVA": {
           "name": "Cono di Freddo",
@@ -12422,7 +12422,7 @@
               "description": "<p>Non puoi usare la tua &amp;reference[blindsight] mentre sei &amp;reference[deafened apply=false].</p>"
             }
           },
-          "description": "<p>L'[[lookup @name lowercase]]{monster} non può usare la sua vista cieca se è assordato.</p>"
+          "description": "<p>L'[[lookup @name lowercase]]{monster} non può usare la sua &amp;reference[blindsight]{vista cieca} se è &amp;reference[deafened apply=false]{assordato}.</p>"
         },
         "7CmK8Pk25sVdsBHV": {
           "name": "Udito Acuto",
@@ -12891,7 +12891,7 @@
               "description": "<p>Non puoi usare la tua &amp;reference[blindsight] mentre sei &amp;reference[deafened apply=false].</p>"
             }
           },
-          "description": "<p>L'[[lookup @name lowercase]]{monster} non può usare la sua vista cieca se è assordato.</p>"
+          "description": "<p>L'[[lookup @name lowercase]]{monster} non può usare la sua &amp;reference[blindsight]{vista cieca} se è &amp;reference[deafened apply=false]{assordato}.</p>"
         },
         "N05hdQhXPTOHipkJ": {
           "name": "Morso",
@@ -12926,7 +12926,7 @@
               "description": "<p>Non puoi usare la tua &amp;reference[blindsight] mentre sei &amp;reference[deafened apply=false].</p>"
             }
           },
-          "description": "<p>L'[[lookup @name lowercase]]{monster} non può usare la sua vista cieca se è assordato.</p>"
+          "description": "<p>L'[[lookup @name lowercase]]{monster} non può usare la sua &amp;reference[blindsight]{vista cieca} se è &amp;reference[deafened apply=false]{assordato}.</p>"
         },
         "BXK2Csiwc52nD9il": {
           "name": "Udito Acuto",
@@ -13167,7 +13167,7 @@
       "items": {
         "Na7qo8robmcacNZI": {
           "name": "Amorfo",
-          "description": "<p>La [[lookup @name lowercase]]{monster} può muoversi attraverso uno spazio stretto fino a 2,5 centimetri senza doversi stringere.</p>"
+          "description": "<p>La [[lookup @name lowercase]]{monster} può muoversi attraverso uno spazio stretto fino a 2,5 centimetri senza doversi &amp;reference[squeezing]{stringere}.</p>"
         },
         "wvlDMuDDdk7peoPa": {
           "name": "Forma Corrosiva",
@@ -13606,7 +13606,7 @@
         },
         "eS7XnnApoxRxYXPs": {
           "name": "Charme su Persone",
-          "description": "<p>L'incantatore tenta di affascinare un umanoide che può vedere entro gittata. Il bersaglio deve effettuare un tiro salvezza su Saggezza e dispone di vantaggio se l'incantatore o i suoi compagni lo stanno combattendo. Se fallisce il tiro salvezza, è &amp;Reference[charmed] dall'incantatore finché l'incantesimo non termina o finché l'incantatore o i suoi compagni non gli fanno del male. La creatura affascinata considera l'incantatore una conoscenza amichevole. Quando l'incantesimo termina, la creatura sa di essere stata affascinata dall'incantatore.</p><p><strong>Ai Livelli Superiori.</strong> Quando l'incantatore lancia questo incantesimo usando uno slot incantesimo di 2° livello o superiore, può bersagliare una creatura aggiuntiva per ogni livello dello slot superiore al 1°. Le creature devono trovarsi entro 9 metri l'una dall'altra quando vengono bersagliate.</p>"
+          "description": "<p>L'incantatore tenta di affascinare un umanoide che può vedere entro gittata. Il bersaglio deve effettuare un tiro salvezza su Saggezza e dispone di vantaggio se l'incantatore o i suoi compagni lo stanno combattendo. Se fallisce il tiro salvezza, è affascinato dall'incantatore finché l'incantesimo non termina o finché l'incantatore o i suoi compagni non gli fanno del male. La creatura affascinata considera l'incantatore una conoscenza amichevole. Quando l'incantesimo termina, la creatura sa di essere stata affascinata dall'incantatore.</p><p><strong>Ai Livelli Superiori.</strong> Quando l'incantatore lancia questo incantesimo usando uno slot incantesimo di 2° livello o superiore, può bersagliare una creatura aggiuntiva per ogni livello dello slot superiore al 1°. Le creature devono trovarsi entro 9 metri l'una dall'altra quando vengono bersagliate.</p>"
         },
         "ghXTfe7sgCbgf1Q8": {
           "name": "Individuazione del Magico",
@@ -14898,7 +14898,7 @@
               "name": "Trasformarsi in Tempesta di Sabbia"
             }
           },
-          "description": "<p>Il [[lookup @name lowercase]]{mostro} si trasforma magicamente in un vortice di sabbia, si muove fino a 18 metri e torna alla propria forma normale. Mentre è in forma di vortice, il [[lookup @name lowercase]]{mostro} è immune a tutti i danni e non può essere afferrato, pietrificato, fatto cadere prono, trattenuto o stordito. L'equipaggiamento indossato o trasportato dal [[lookup @name lowercase]]{mostro} rimane in suo possesso.</p>"
+          "description": "<p>Il [[lookup @name lowercase]]{mostro} si trasforma magicamente in un vortice di sabbia, si muove fino a 18 metri e torna alla propria forma normale. Mentre è in forma di vortice, il [[lookup @name lowercase]]{mostro} è immune a tutti i danni e non può essere &amp;reference[grappled apply=false]{afferrato}, &amp;reference[petrified apply=false]{pietrificato}, fatto cadere &amp;reference[prone apply=false]{prono}, &amp;reference[restrained apply=false]{trattenuto} o &amp;reference[stunned apply=false]{stordito}. L'equipaggiamento indossato o trasportato dal [[lookup @name lowercase]]{mostro} rimane in suo possesso.</p>"
         },
         "n9pJzTDsAwQxJVRl": {
           "name": "Fiamma Sacra",
@@ -14910,7 +14910,7 @@
         },
         "arzCrMRgcNiQuh43": {
           "name": "Comando",
-          "description": "<p>L'incantatore pronuncia un comando di una parola rivolto a una creatura che può vedere entro gittata. Il bersaglio deve superare un tiro salvezza su Saggezza, altrimenti esegue il comando nel proprio turno successivo. L'incantesimo non ha effetto se il bersaglio è non morto, se non comprende il linguaggio dell'incantatore o se il comando gli è direttamente nocivo.</p><p>Di seguito sono descritti alcuni comandi tipici e i loro effetti. L'incantatore può impartire un comando diverso da quelli descritti. In tal caso, il DM determina come si comporta il bersaglio. Se il bersaglio non può eseguire il comando, l'incantesimo termina.</p><p><strong>Avvicinati.</strong> Il bersaglio si muove verso l'incantatore seguendo il percorso più breve e diretto, terminando il proprio turno se giunge entro 1,5 metri da lui.</p><p><strong>Lascia.</strong> Il bersaglio lascia cadere ciò che sta impugnando e poi termina il proprio turno.</p><p><strong>Fuggi.</strong> Il bersaglio impiega il proprio turno per allontanarsi dall'incantatore con il mezzo più rapido disponibile.</p><p><strong>Supplica.</strong> Il bersaglio cade &amp;reference[prone] e poi termina il proprio turno.</p><p><strong>Fermo.</strong> Il bersaglio non si muove e non effettua azioni. Una creatura volante rimane in aria, purché sia in grado di farlo. Se deve muoversi per rimanere in aria, vola della distanza minima necessaria.</p><p><strong>Ai Livelli Superiori.</strong> Quando l'incantatore lancia questo incantesimo usando uno slot incantesimo di 2° livello o superiore, può influenzare una creatura aggiuntiva per ogni livello dello slot superiore al 1°. Le creature devono trovarsi entro 9 metri l'una dall'altra quando vengono bersagliate.</p>"
+          "description": "<p>L'incantatore pronuncia un comando di una parola rivolto a una creatura che può vedere entro gittata. Il bersaglio deve superare un tiro salvezza su Saggezza, altrimenti esegue il comando nel proprio turno successivo. L'incantesimo non ha effetto se il bersaglio è non morto, se non comprende il linguaggio dell'incantatore o se il comando gli è direttamente nocivo.</p><p>Di seguito sono descritti alcuni comandi tipici e i loro effetti. L'incantatore può impartire un comando diverso da quelli descritti. In tal caso, il DM determina come si comporta il bersaglio. Se il bersaglio non può eseguire il comando, l'incantesimo termina.</p><p><strong>Avvicinati.</strong> Il bersaglio si muove verso l'incantatore seguendo il percorso più breve e diretto, terminando il proprio turno se giunge entro 1,5 metri da lui.</p><p><strong>Lascia.</strong> Il bersaglio lascia cadere ciò che sta impugnando e poi termina il proprio turno.</p><p><strong>Fuggi.</strong> Il bersaglio impiega il proprio turno per allontanarsi dall'incantatore con il mezzo più rapido disponibile.</p><p><strong>Supplica.</strong> Il bersaglio cade prono e poi termina il proprio turno.</p><p><strong>Fermo.</strong> Il bersaglio non si muove e non effettua azioni. Una creatura volante rimane in aria, purché sia in grado di farlo. Se deve muoversi per rimanere in aria, vola della distanza minima necessaria.</p><p><strong>Ai Livelli Superiori.</strong> Quando l'incantatore lancia questo incantesimo usando uno slot incantesimo di 2° livello o superiore, può influenzare una creatura aggiuntiva per ogni livello dello slot superiore al 1°. Le creature devono trovarsi entro 9 metri l'una dall'altra quando vengono bersagliate.</p>"
         },
         "7buEm5KhI5lP8m1z": {
           "name": "Dardo Tracciante",
@@ -15298,7 +15298,7 @@
               "name": "Scatto"
             }
           },
-          "description": "<p>In ogni proprio turno, il [[lookup @name lowercase]]{mostro} può usare un'azione bonus per effettuare l'azione Disimpegno, Nascondersi o Scatto.</p>"
+          "description": "<p>In ogni proprio turno, il [[lookup @name lowercase]]{mostro} può usare un'azione bonus per effettuare l'azione &amp;reference[dash]{Scatto}, &amp;reference[disengage]{Disimpegno} o &amp;reference[hide]{Nascondersi}.</p>"
         },
         "NAmhPf8w89iV8CsY": {
           "name": "Multiattacco",

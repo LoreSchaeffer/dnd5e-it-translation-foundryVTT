@@ -1,0 +1,34 @@
+{
+  "classes24": {
+    "phbclcCleric0000": {
+      "system.description.value": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixClass.JournalEntryPage.phbclcCleric0000 inline classes=\"free-rules-embed\"]</p><p class=\"hide-in-embed\"><em>@UUID[Compendium.dnd5e.content24.JournalEntry.phbCleric0000000]{Dettagli della Classe}</em></p><h3>Diventare Chierico…</h3><h4>Come personaggio di 1° livello</h4><ul><li><p>Ottieni tutti i tratti nella tabella dei tratti fondamentali del chierico.</p></li><li><p>Ottieni i privilegi di 1° livello del chierico, elencati nella tabella dei privilegi del chierico.</p></li></ul><h4>Come personaggio multiclasse</h4><ul><li><p>Ottieni i seguenti tratti dalla tabella dei tratti fondamentali del chierico: dado dei punti ferita e addestramento nelle armature leggere e medie e negli scudi.</p></li><li><p>Ottieni i privilegi di 1° livello del chierico, elencati nella tabella dei privilegi del chierico. Consulta le regole del multiclasse nel capitolo 2 per determinare gli slot incantesimo disponibili.</p></li></ul>"
+    },
+    "phbmnkMonk000000": {
+      "system.description.value": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixClass.JournalEntryPage.phbmnkMonk000000 inline classes=\"free-rules-embed\"]</p><p class=\"hide-in-embed\"><em>@UUID[Compendium.dnd5e.content24.JournalEntry.phbMonk000000000]{Dettagli della Classe}</em></p><h3>Diventare Monaco…</h3><h4>Come personaggio di 1° livello</h4><ul><li><p>Ottieni tutti i tratti nella tabella dei tratti fondamentali del monaco.</p></li><li><p>Ottieni i privilegi di 1° livello del monaco, elencati nella tabella dei privilegi del monaco.</p></li></ul><h4>Come personaggio multiclasse</h4><ul><li><p>Ottieni il dado dei punti ferita dalla tabella dei tratti fondamentali del monaco.</p></li><li><p>Ottieni i privilegi di 1° livello del monaco, elencati nella tabella dei privilegi del monaco.</p></li></ul>"
+    },
+    "phbpdnAuraExpans": {
+      "system.description.value": "<p>L'Aura di Protezione del personaggio è ora un'emanazione di 9 metri.</p>"
+    },
+    "phbpdnProtection": {
+      "system.description.value": "<p>Il personaggio irradia un'aura protettiva invisibile in un'emanazione di 3 metri originata da lui. L'aura è inattiva mentre il personaggio subisce la condizione &amp;Reference[Incapacitated apply=false].</p><p>Il personaggio e i suoi alleati nell'aura ottengono un bonus ai tiri salvezza pari al suo modificatore di Carisma (minimo +1, attualmente [[lookup @abilities.cha.mod]]).</p><p>Se è presente un altro paladino, una creatura può beneficiare di una sola Aura di Protezione alla volta e sceglie quale usare mentre si trova in entrambe.</p>"
+    },
+    "phbfstBlessedWar": {
+      "system.description.value": "<p>Il personaggio impara due trucchetti da chierico a sua scelta. <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplGuidance00]{Guida}</em> e <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplSacredFlam]{Fiamma Sacra}</em> sono consigliati. I trucchetti scelti contano come incantesimi da paladino per lui e Carisma è la sua caratteristica da incantatore per essi. Ogni volta che acquisisce un livello da paladino, può sostituire uno di questi trucchetti con un altro trucchetto da chierico.</p>"
+    },
+    "phbpdnChannelDiv": {
+      "system.description.value": "<p>Il personaggio può incanalare l'energia divina direttamente dai Piani Esterni per alimentare effetti magici. Inizia con un effetto: Percezione del Divino, descritto di seguito. Altri privilegi del paladino conferiscono ulteriori opzioni di effetto per Incanalare Divinità. Ogni volta che usa Incanalare Divinità di questa classe, sceglie quale effetto di questa classe creare.</p><p>Il personaggio può usare Incanalare Divinità di questa classe due volte. Recupera un utilizzo speso al termine di un riposo breve e tutti gli utilizzi spesi al termine di un riposo lungo. Ottiene un utilizzo aggiuntivo al livello 11 da paladino.</p><p>Se un effetto di Incanalare Divinità richiede un tiro salvezza, la CD è pari alla CD dei tiri salvezza degli incantesimi del privilegio Incantesimi di questa classe.</p><p>@Embed[Compendium.dnd5e.classes24.Item.phbpdnChannelDiv.Activity.kjHydAAcspH9wVPI caption=false cite=false nameStyle=inline]</p><section id=\"secret-lIHCt32JLE7PAUbn\" class=\"secret\"><p><strong>Nota per Foundry</strong></p><p>L'attività <strong>Percezione del Divino</strong> include un Effetto Attivo, ma non rivela automaticamente le creature indicate.</p></section>"
+    },
+    "phbpdnFaithfulSt": {
+      "system.description.value": "<p>Il personaggio può chiamare in aiuto una cavalcatura ultraterrena. Ha sempre preparato l'incantesimo @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplFindSteed0]{Trova Cavalcatura}.</p><p>Può anche lanciare l'incantesimo una volta senza spendere uno slot incantesimo e recupera la capacità di farlo al termine di un riposo lungo.</p>"
+    },
+    "phbpdnLayOnHands": {
+      "system.description.value": "<p>Il tocco benedetto del personaggio può guarire le ferite. Dispone di una riserva di potere curativo che si ripristina al termine di un riposo lungo. Con quella riserva può ripristinare un numero totale di punti ferita pari a cinque volte il proprio livello da paladino.</p><p>Come azione bonus, può toccare una creatura, anche se stesso, e attingere alla riserva di potere curativo per ripristinarle un numero di punti ferita fino all'ammontare ancora disponibile nella riserva.</p><p>Può anche spendere 5 punti ferita dalla riserva di potere curativo per rimuovere dalla creatura la condizione &amp;Reference[Poisoned apply=false]. Quei punti non ripristinano anche punti ferita alla creatura.</p><section id=\"secret-CgxYFHh5PcKwwbwk\" class=\"secret\"><p><strong>Nota per Foundry</strong></p><p>L'attività <strong>Rimuovere Veleno</strong> riduce la riserva di 5, ma non rimuove automaticamente la condizione Avvelenato.</p></section>"
+    },
+    "phbpdnPaladinsSm": {
+      "system.description.value": "<p>Il personaggio ha sempre preparato l'incantesimo @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplDivineSmit]{Punizione Divina}. Può inoltre lanciarlo senza spendere uno slot incantesimo, ma deve completare un riposo lungo prima di poterlo lanciare di nuovo in questo modo.</p>"
+    },
+    "phbpdnRadiantStr": {
+      "system.description.value": "<p>I colpi del personaggio ora racchiudono un potere soprannaturale. Quando colpisce un bersaglio con un tiro per colpire usando un'arma da mischia o un colpo senz'armi, il bersaglio subisce 1d8 danni radianti extra.</p>"
+    }
+  }
+}

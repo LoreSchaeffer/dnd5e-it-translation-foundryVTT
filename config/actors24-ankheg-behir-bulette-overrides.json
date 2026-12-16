@@ -1,0 +1,27 @@
+{
+  "actors24": {
+    "mmAnkheg00000000": {
+      "items[mmBite0000000000].system.unidentified.name": "Arma non Identificata",
+      "items[mmBite0000000000].effects[ihvVTpfklXa7XAe2].description": "<p>Se il bersaglio è una creatura di taglia Grande o inferiore, subisce la condizione &amp;Reference[Grappled apply=false] (prova [[/check ability=str skill=ath format=long]] per liberarsi, vedi l'oggetto sorgente per la CD).</p>",
+      "items[mmAcidSpray00000].name": "Spruzzo Acido",
+      "items[mmAcidSpray00000].system.description.value": "<p><em>Tiro Salvezza su Destrezza: </em>CD [[lookup @save.dc.value activity=20GU2JBM5zJfNPD1]], ogni [[lookup @target.affects.type activity=20GU2JBM5zJfNPD1]] in un'area lunga [[lookup @target.template.size activity=20GU2JBM5zJfNPD1]] [[lookup @target.template.units activity=20GU2JBM5zJfNPD1]] e larga [[lookup @target.template.width activity=20GU2JBM5zJfNPD1]] [[lookup @target.template.units activity=20GU2JBM5zJfNPD1]], a forma di [[lookup @target.template.type capitalize activity=20GU2JBM5zJfNPD1]].</p><p><em>Fallimento: </em>[[/damage average]] danni.</p><p><em>Successo:</em> Metà dei danni.</p>"
+    },
+    "mmBehir000000000": {
+      "items[mmMultiattack000].system.description.value": "<p>Il [[lookup @name lowercase]]{mostro} effettua un attacco [[/item .mmBite0000000000]] e usa [[/item .mmConstrict00000]].</p>",
+      "items[mmBite0000000000].system.unidentified.name": "Arma non Identificata",
+      "items[mmConstrict00000].name": "Stritolare",
+      "items[mmConstrict00000].system.description.value": "<p><em>Tiro Salvezza su Forza:</em><span class=\"Heading-4\"> </span>CD [[lookup @save.dc.value activity=IgOMjRxAt7UISkJq]], una [[lookup @target.affects.special activity=IgOMjRxAt7UISkJq]] [[lookup @target.affects.type activity=IgOMjRxAt7UISkJq]] che il [[lookup @name lowercase]]{mostro} può vedere entro [[lookup @range.value activity=IgOMjRxAt7UISkJq]] [[lookup @range.units activity=IgOMjRxAt7UISkJq]].</p><p><em>Fallimento:</em> [[/damage average]] danni. Il bersaglio subisce la condizione &amp;Reference[Grappled apply=false] (CD [[lookup @skills.ath.passive]] per liberarsi) e subisce la condizione &amp;Reference[Restrained apply=false] finché la presa non termina.</p>",
+      "items[mmConstrict00000].effects[Hd0Gy3wJtPfObERq].name": "Afferrato e Trattenuto",
+      "items[mmConstrict00000].effects[Hd0Gy3wJtPfObERq].description": "<p><strong>Prove per liberarsi (la CD è indicata nell'oggetto sorgente)</strong></p><p>[[/check skill=ath ability=str]]</p><p>[[/check skill=acr ability=dex]]</p>",
+      "items[mmSwallow0000000].name": "Inghiottire",
+      "items[mmSwallow0000000].effects[VOHv1LyO3hHolZXo].name": "Accecato, Trattenuto e Copertura Totale",
+      "items[mmSwallow0000000].effects[VOHv1LyO3hHolZXo].description": "<p>Finché è inghiottita, una creatura subisce le condizioni &amp;Reference[Blinded apply=false] e &amp;Reference[Restrained apply=false] e dispone di &amp;Reference[Total Cover apply=false] contro gli attacchi.</p>",
+      "items[mmSwallow0000000].effects[aS5FyMP72vn3OKf1].description": "<p>Se viene rigurgitato, il personaggio cade in uno spazio entro 3 metri e subisce la condizione &amp;Reference[Prone apply=false].</p>"
+    },
+    "mmBulette0000000": {
+      "items[mmMultiattack000].system.description.value": "<p>Il [[lookup @name lowercase]]{mostro} effettua due attacchi [[/item .mmBite0000000000]].</p>",
+      "items[mmBite0000000000].system.unidentified.name": "Arma non Identificata",
+      "items[mmDeadlyLeap0000].effects[6922OmgCjpz242Ib].description": "<p>Il bersaglio subisce la condizione &amp;Reference[Prone apply=false].</p>"
+    }
+  }
+}

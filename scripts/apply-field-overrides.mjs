@@ -33,7 +33,19 @@ async function main() {
     const document = JSON.parse(await readFile(targetPath, "utf8"));
     document.mapping = {
       ...(document.mapping ?? {}),
-      activities: { path: "system.activities", converter: "structured", cardinality: "many", container: "keyed", key: "_id", mapping: { name: "name", chatFlavor: "description.chatFlavor" } }
+      activities: {
+        path: "system.activities",
+        converter: "structured",
+        cardinality: "many",
+        container: "keyed",
+        key: "_id",
+        ...(document.mapping?.activities ?? {}),
+        mapping: {
+          name: "name",
+          chatFlavor: "description.chatFlavor",
+          ...(document.mapping?.activities?.mapping ?? {})
+        }
+      }
     };
 
     for (const [id, fields] of Object.entries(overrides[pack] ?? {})) {

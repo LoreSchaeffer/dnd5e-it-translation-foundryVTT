@@ -1,0 +1,35 @@
+{
+  "actors24": {
+    "mmClayGolem00000": {
+      "name": "Golem d'Argilla",
+      "system.traits.languages.custom": "più un altro linguaggio;",
+      "items[mmBerserk0000000].system.description.value": "<p>Ogni volta che il [[lookup @name lowercase]] inizia il proprio turno &amp;Reference[Bloodied], tira [[/r 1d6]]. Con un 6, il [[lookup @name lowercase]] entra in furia. In ogni suo turno durante la furia, il [[lookup @name lowercase]] attacca la creatura più vicina che può vedere. Se nessuna creatura è abbastanza vicina da poterla raggiungere e attaccare, il [[lookup @name lowercase]] attacca un oggetto. Una volta entrato in furia, il [[lookup @name lowercase]] vi rimane finché non viene distrutto o non è più Sanguinante.</p>",
+      "items[mmMultiattack000].system.description.value": "<p>Il [[lookup @name lowercase]] effettua due attacchi [[/item Slam]], oppure ne effettua tre se ha usato Affrettarsi in questo turno.</p>",
+      "items[mmSlam0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]] e il massimo dei Punti Ferita del bersaglio diminuisce di un ammontare pari ai danni da Acido subiti.</p>"
+    },
+    "mmHomunculus0000": {
+      "name": "Omuncolo",
+      "system.traits.languages.custom": "più un altro linguaggio;",
+      "items[mmBite0000000000].system.description.value": "<p>[[/attack extended]]. <em>Colpito:</em> [[/damage]] danni e il bersaglio è soggetto all'effetto seguente.</p><p><em>Tiro Salvezza su Costituzione:</em> CD [[lookup @save.dc.value activity=zINRP55nQzeLTh4x]].</p><p><em>Fallimento:</em> Il bersaglio subisce la condizione Avvelenato fino alla fine del turno successivo dell'omuncolo.</p><p><em>Fallimento di 5 o Più:</em> Il bersaglio subisce la condizione &amp;Reference[Poisoned apply=false] per 1 minuto. Finché è Avvelenato, il bersaglio subisce la condizione &amp;Reference[Unconscious apply=false], che termina anticipatamente se il bersaglio subisce danni.</p>",
+      "items[mmBite0000000000].effects[V1AmhFqcodun54W7].description": "<p>Il bersaglio subisce la condizione &amp;Reference[Poisoned apply=false] fino alla fine del turno successivo di chi ha morso. Finché è Avvelenato, il bersaglio subisce la condizione &amp;Reference[Unconscious apply=false], che termina anticipatamente se il bersaglio subisce danni.</p>",
+      "items[mmBite0000000000].effects[1xPlmvipGrfrNiPY].description": "<p>Finché è Avvelenato, il bersaglio subisce la condizione &amp;Reference[Unconscious apply=false], che termina anticipatamente se il bersaglio subisce danni.</p>"
+    },
+    "mmStoneGolem0000": {
+      "name": "Golem di Pietra",
+      "system.traits.languages.custom": "più altri due linguaggi;",
+      "items[mmMultiattack000].system.description.value": "<p>Il [[lookup @name lowercase]] effettua due attacchi, usando [[/item Slam]] o [[/item Force Bolt]] in qualsiasi combinazione.</p>",
+      "items[mmSlam0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]].</p>",
+      "items[mmForceBolt00000].system.description.value": "<p class=\"feature\">[[/attack extended]]. [[/damage average extended]].</p>",
+      "items[mmSlow0000000000].system.description.value": "<p class=\"feature\">Il [[lookup @name lowercase]] lancia l'incantesimo <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplSlow000000]{Lentezza}</em> senza bisogno di componenti e usando Costituzione come caratteristica da incantatore (CD del tiro salvezza dell'incantesimo [[lookup @attributes.spell.dc]]).</p>",
+      "items[rHwlDG85kUcrUFdg].system.description.value": "<p>L'incantatore altera il tempo intorno a un massimo di sei creature a sua scelta in un Cubo di 12 metri entro gittata. Ogni bersaglio deve superare un tiro salvezza su Saggezza o è influenzato dall'incantesimo per la durata.</p><p>La Velocità di un bersaglio influenzato è dimezzata, il bersaglio subisce una penalità di −2 alla CA e ai tiri salvezza su Destrezza e non può effettuare Reazioni. Nei suoi turni può effettuare un'azione o un'Azione Bonus, non entrambe, e può compiere un solo attacco se effettua l'azione di Attacco. Se lancia un incantesimo con una componente Somatica, c'è una probabilità del [[/r 1d100cs&lt;=25#Slowed spell cast success]]{25 percento} che l'incantesimo fallisca perché il bersaglio compie i gesti troppo lentamente.</p><p>Un bersaglio influenzato ripete il tiro salvezza alla fine di ogni suo turno, terminando l'incantesimo su se stesso se lo supera.</p><section id=\"secret-2RobIVhv3tn7gmU7\" class=\"secret\"><p><strong>Nota Foundry</strong></p><p>Il tiro inline qui sopra restituisce 1 se riesce o 0 se fallisce.</p></section>",
+      "items[rHwlDG85kUcrUFdg].effects[z1lkguBohjqXRSHm].description": "<p>La Velocità di un bersaglio influenzato è dimezzata, il bersaglio subisce una penalità di −2 alla CA e ai tiri salvezza su Destrezza e non può effettuare Reazioni. Nei suoi turni può effettuare un'azione o un'Azione Bonus, non entrambe, e può compiere un solo attacco se effettua l'azione di Attacco. Se lancia un incantesimo con una componente Somatica, c'è una probabilità del [[/r 1d100cs&gt;25#Slowed spell cast success]]{25 percento} che l'incantesimo fallisca perché il bersaglio compie i gesti troppo lentamente.</p><p>Un bersaglio influenzato ripete il tiro salvezza [[/save ability=wis]] alla fine di ogni suo turno, terminando l'incantesimo su se stesso se lo supera.</p>",
+      "items[rHwlDG85kUcrUFdg].effects[dnd5espellchange].name": "Modifiche all'Incantesimo"
+    },
+    "mmBaboon00000000": {"items[mmBite0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]].</p>"},
+    "mmBadger00000000": {"items[mmBite0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]].</p>"},
+    "mmDraftHorse0000": {"items[mmHooves00000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]].</p>"},
+    "mmEagle000000000": {"items[mmTalons00000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]].</p>"},
+    "mmFrog0000000000": {"items[mmBite0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]].</p>"},
+    "mmGiantBadger000": {"items[mmBite0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]].</p>"}
+  }
+}

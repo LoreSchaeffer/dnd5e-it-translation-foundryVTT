@@ -1,0 +1,47 @@
+{
+  "actors24": {
+    "mmFireGiant00000": {
+      "name": "Gigante del Fuoco",
+      "items[mmMultiattack000].system.description.value": "<p class=\"feature\">Il [[lookup @name lowercase]] effettua due attacchi, usando [[/item .mmFlameSword0000]] o [[/item .mmHammerThrow000]] in qualsiasi combinazione.</p>",
+      "items[mmFlameSword0000].system.description.value": "<p class=\"feature\">[[/attack extended]]. [[/damage average extended]].</p>"
+    },
+    "mmFrostGiant0000": {
+      "name": "Gigante del Gelo",
+      "items[mmMultiattack000].system.description.value": "<p class=\"feature\">Il [[lookup @name lowercase]] effettua due attacchi, usando [[/item .mmFrostAxe000000]] o [[/item .mmGreatBow000000]] in qualsiasi combinazione.</p>",
+      "items[mmFrostAxe000000].system.description.value": "<p class=\"feature\">[[/attack extended]]. [[/damage average extended]].</p>"
+    },
+    "mmHillGiant00000": {
+      "name": "Gigante delle Colline",
+      "items[mmMultiattack000].system.description.value": "<p>Il [[lookup @name lowercase]] effettua due attacchi, usando [[/item .mmTreeClub000000]] o [[/item .mmTrashLob000000]] in qualsiasi combinazione.</p>"
+    },
+    "mmStoneGiant0000": {
+      "name": "Gigante della Pietra",
+      "items[mmMultiattack000].system.description.value": "<p>Il [[lookup @name lowercase]] effettua due attacchi, usando [[/item .mmStoneClub00000]] o [[/item .mmBoulder0000000]] in qualsiasi combinazione.</p>",
+      "items[mmStoneClub00000].system.description.value": "<p class=\"feature\">[[/attack extended]]. [[/damage average extended]].</p>"
+    },
+    "mmStormGiant0000": {
+      "name": "Gigante delle Tempeste",
+      "items[mmMultiattack000].system.description.value": "<p>Il [[lookup @name lowercase]] effettua due attacchi, usando [[/item .mmStormSword0000]] o [[/item .mmThunderbolt000]] in qualsiasi combinazione.</p>",
+      "items[mmStormSword0000].system.description.value": "<p class=\"feature\">[[/attack extended]]. [[/damage average extended]].</p>",
+      "items[mmSpellcasting00].system.description.value": "<p class=\"feature\">Il [[lookup @name lowercase]] lancia uno dei seguenti incantesimi, senza bisogno di componenti Materiali e usando Saggezza come caratteristica da incantatore (CD del tiro salvezza dell'incantesimo [[lookup @attributes.spell.dc]]):</p><p class=\"feature-trait\"><strong>A Volontà:</strong> <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplDetectMagi]{Individuazione del Magico}</em>, <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplLight00000]{Luce}</em></p><p class=\"feature-trait\"><strong>1/Giorno:</strong> <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplControlWea]{Controllare Tempo Atmosferico}</em></p>"
+    },
+    "mmCloudGiant0000": {
+      "name": "Gigante delle Nuvole",
+      "items[mmMultiattack000].system.description.value": "<p class=\"feature\">Il [[lookup @name lowercase]] effettua due attacchi, usando [[/item .mmThunderousMace]] o [[/item .mmThundercloud00]] in qualsiasi combinazione. Può sostituire un attacco con un uso di Incantesimi per lanciare <em>[[/item .mmSpellcasting00.Activity.NdueMCpXRc7fLDFa]]</em>.</p>",
+      "items[mmThunderousMace].system.description.value": "<p class=\"feature\">[[/attack extended]]. [[/damage average extended]].</p>",
+      "items[mmThundercloud00].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]] e il bersaglio subisce la condizione &amp;Reference[Incapacitated apply=false] fino alla fine del suo turno successivo.</p>",
+      "items[mmSpellcasting00].system.description.value": "<p class=\"feature\">Il [[lookup @name lowercase]] lancia uno dei seguenti incantesimi, senza bisogno di componenti Materiali e usando Carisma come caratteristica da incantatore (CD del tiro salvezza dell'incantesimo [[lookup @attributes.spell.dc]]):</p><p class=\"feature-trait\"><strong>A Volontà:</strong> <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplDetectMagi]{Individuazione del Magico}</em>, <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplFogCloud00]{Nube di Nebbia}</em>, <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplLight00000]{Luce}</em></p><p class=\"feature-trait\"><strong>1/Giorno Ciascuno:</strong> <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplControlWea]{Controllare Tempo Atmosferico}</em>, <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplGaseousFor]{Forma Gassosa}</em>, <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplTelekinesi]{Telecinesi}</em></p>",
+      "items[mmMistyStep00000].system.description.value": "<p class=\"feature\">Il [[lookup @name lowercase]] lancia <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplMistyStep0]{Passo Velato}</em>, usando la stessa caratteristica da incantatore di Incantesimi.</p>"
+    },
+    "mmTroll000000000": {
+      "prototypeToken.name": "Troll",
+      "items[mmLoathsomeLimbs].system.description.value": "<p class=\"feature\">Se il [[lookup @name lowercase]] termina un qualsiasi turno Sanguinante e ha subito almeno 15 danni Taglienti durante quel turno, uno degli arti del [[lookup @name lowercase]] viene reciso, cade nello spazio del [[lookup @name lowercase]] e diventa un <strong>@UUID[Compendium.dnd5e.actors24.Actor.mmTrollLimb00000]{Arto di Troll}</strong>. L'arto agisce immediatamente dopo il turno del [[lookup @name lowercase]]. Il [[lookup @name lowercase]] subisce 1 livello di &amp;Reference[Exhaustion apply=false] per ogni arto mancante e rigenera gli arti la prossima volta che recupera Punti Ferita.</p><section class=\"secret\" id=\"secret-01PBOuaZ8xS1KYt6\"><p><strong>Nota Foundry</strong></p><p>Questa capacità fornisce una condizione come <strong>Effetto Attivo</strong> nella scheda Effetti del personaggio per applicare ogni livello di Indebolimento. Poiché la condizione può essere applicata più volte, il GM deve gestire manualmente il livello di Indebolimento. È disponibile un effetto attivo per ogni livello.</p></section>",
+      "items[mmMultiattack000].system.description.value": "<p>Il [[lookup @name lowercase]] effettua tre attacchi [[/item .mmRend0000000000]].</p>",
+      "items[mmRend0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]].</p>"
+    },
+    "mmTrollLimb00000": {
+      "items[mmTrollSpawn0000].system.activities.6Um1z9LMOVV2qdcS.name": "Troll",
+      "items[mmRend0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]].</p>"
+    }
+  }
+}

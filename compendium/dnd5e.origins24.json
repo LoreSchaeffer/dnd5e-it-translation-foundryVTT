@@ -240,7 +240,7 @@
     },
     "phbsptAdrenaline": {
       "name": "Scarica di adrenalina",
-      "description": "<p>Il personaggio può utilizzare l’azione di Scatto come azione bonus. Ogni volta che lo fa, ottiene un numero di punti ferita temporanei pari al suo bonus di competenza. Può usare questo tratto un numero di volte pari al valore del suo bonus di competenza e recupera tutti gli utilizzi spesi quando completa un riposo breve o lungo.</p>",
+      "description": "<p>Il personaggio può utilizzare l’azione di &amp;Reference[Dash]{Scatto} come azione bonus. Ogni volta che lo fa, ottiene un numero di punti ferita temporanei pari al suo bonus di competenza. Può usare questo tratto un numero di volte pari al valore del suo bonus di competenza e recupera tutti gli utilizzi spesi quando completa un riposo breve o lungo.</p>",
       "requirements": "Orco",
       "activities": {
         "jN5Zo6mDXll3c4Cz": {
@@ -250,7 +250,7 @@
     },
     "phbsptBrave00000": {
       "name": "Coraggioso",
-      "description": "<p>Il personaggio dispone di vantaggio ai tiri salvezza effettuati per evitare o terminare la condizione &Reference[Frightened].</p>",
+      "description": "<p>Il personaggio dispone di vantaggio ai tiri salvezza effettuati per evitare o terminare la condizione &amp;Reference[Frightened apply=false].</p>",
       "requirements": "Halfling"
     },
     "phbsptBreathWeap": {
@@ -333,7 +333,7 @@
     },
     "phbsptDwarvenRes": {
       "name": "Resilienza nanica",
-      "description": "<p>Il personaggio possiede resistenza ai danni da veleno. Inoltre, dispone di vantaggio sui tiri salvezza eseguiti per evitare o terminare la condizione Avvelenato su se stesso.</p><section id=\"secret-EDaMIgklKLK2il2D\" class=\"secret\"><p><strong>Nota per Foundry</strong></p><p>La resistenza ai danni da veleno viene assegnata automaticamente, mentre il vantaggio ai tiri salvezza contro la condizione Avvelenato non viene applicato automaticamente.</p></section>",
+      "description": "<p>Il personaggio possiede &amp;Reference[Resistance]{resistenza} ai danni da veleno. Inoltre, dispone di vantaggio sui tiri salvezza eseguiti per evitare o terminare la condizione &amp;Reference[Poisoned apply=false]{Avvelenato} su se stesso.</p><section id=\"secret-EDaMIgklKLK2il2D\" class=\"secret\"><p><strong>Nota per Foundry</strong></p><p>La resistenza ai danni da veleno viene assegnata automaticamente, mentre il vantaggio ai tiri salvezza contro la condizione Avvelenato non viene applicato automaticamente.</p></section>",
       "requirements": "Nano",
       "advancement": {
         "S3kro3b0bq0Ks6Y8": {
@@ -353,7 +353,7 @@
     },
     "phbsptFeyAncestr": {
       "name": "Retaggio fatato",
-      "description": "<p>Il personaggio dispone di vantaggio ai tiri salvezza eseguiti per evitare o terminare la condizione Affascinato.</p>",
+      "description": "<p>Il personaggio dispone di vantaggio ai tiri salvezza eseguiti per evitare o terminare la condizione &amp;Reference[Charmed apply=false]{Affascinato}.</p>",
       "requirements": "Elfo"
     },
     "phbsptFiresBurn0": {
@@ -444,7 +444,7 @@
     },
     "phbsptHillsTumbl": {
       "name": "Forza della collina",
-      "description": "<p>Quando il personaggio colpisce una creatura di taglia Grande o inferiore con un tiro per colpire e le infligge dei danni, può conferirle la condizione &Reference[Prone].</p>",
+      "description": "<p>Quando il personaggio colpisce una creatura di taglia Grande o inferiore con un tiro per colpire e le infligge dei danni, può conferirle la condizione &amp;Reference[Prone].</p>",
       "activities": {
         "I2wKOUDxhIb5hHb7": {
           "name": "Forza della collina"
@@ -499,7 +499,7 @@
     },
     "phbsptLuck000000": {
       "name": "Fortuna",
-      "description": "<p>Quando il personaggio tira un 1 sul d20 di una prova con d20, può ritirare il dado e deve utilizzare il nuovo risultato.</p>",
+      "description": "<p>Quando il personaggio tira un 1 sul d20 di una &amp;Reference[D20 Test]{prova con d20}, può ritirare il dado e deve utilizzare il nuovo risultato.</p>",
       "effects": {
         "k1FDpZEBCHzRsFSA": {
           "name": "Fortuna"
@@ -509,7 +509,7 @@
     },
     "phbsptNaturallyS": {
       "name": "Furtività innata",
-      "description": "<p>Il personaggio può effettuare l’azione &Reference[Hide] anche quando è oscurato solo da una creatura che sia più grande di lui di almeno una taglia.</p>",
+      "description": "<p>Il personaggio può effettuare l’azione &amp;Reference[Hide] anche quando è oscurato solo da una creatura che sia più grande di lui di almeno una taglia.</p>",
       "requirements": "Halfling"
     },
     "phbsptOtherworld": {

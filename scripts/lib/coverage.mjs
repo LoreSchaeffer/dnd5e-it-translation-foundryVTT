@@ -45,7 +45,10 @@ export function translationForField(sourceRecord, field, translation) {
     const page = byId(sourceRecord.data.pages, match[1]);
     const translatedPage = translation?.pages?.[match[1]] ?? translation?.pages?.[page?.name];
     if (match[2] === "name") return translatedPage?.name;
-    if (match[2] === "text.content") return translatedPage?.text?.content ?? translatedPage?.content ?? translatedPage?.description;
+    if (match[2] === "text.content") {
+      return (typeof translatedPage?.text === "string" ? translatedPage.text : translatedPage?.text?.content)
+        ?? translatedPage?.content ?? translatedPage?.description;
+    }
     if (match[2] === "system.tooltip") return translatedPage?.system?.tooltip ?? translatedPage?.tooltip;
     return translateNestedField(translatedPage, match[2]);
   }

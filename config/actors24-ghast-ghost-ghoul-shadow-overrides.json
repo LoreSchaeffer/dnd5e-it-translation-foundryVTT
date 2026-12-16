@@ -1,0 +1,35 @@
+{
+  "actors24": {
+    "mmGhast000000000": {
+      "items[SQ1vT3qHTKj46khh].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]]. Se il bersaglio è una creatura che non sia un non morto, è soggetto al seguente effetto.</p><p><em>Tiro Salvezza su Costituzione:</em> CD [[lookup @save.dc.value activity=nDM4WpckiZjvBzfg]].</p><p><em>Fallimento:</em> Il bersaglio subisce la condizione &amp;Reference[Paralyzed apply=false] fino alla fine del suo prossimo turno.</p>",
+      "items[SQ1vT3qHTKj46khh].effects[Iw0CKY4OcHwWY1LV].description": "<p>Il bersaglio subisce la condizione &amp;Reference[Paralyzed apply=false] fino alla fine del suo prossimo turno.</p>"
+    },
+    "mmGhost000000000": {
+      "name": "Fantasma",
+      "prototypeToken.name": "Fantasma",
+      "system.traits.languages.custom": "Comune e un'altra lingua",
+      "items[mmMultiattack000].system.description.value": "<p>Il [[lookup @name lowercase]]{mostro} effettua due attacchi [[/item .yf1Nf7oPWS4arOOL]].</p>",
+      "items[88qd0Ulz7AMzouDU].effects[dnd5espellchange].name": "Modifiche Incantesimo",
+      "items[MpslHrFN5iU1RjYt].name": "Possessione"
+    },
+    "mmGhoul000000000": {
+      "items[hNlIY77VpneCqVEv].system.description.value": "<p>Il [[lookup @name lowercase]]{mostro} effettua due attacchi [[/item .mafdXNIx6EIRujnK]].</p>",
+      "items[tiNmukdjtTyjqq9S].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]]. Se il bersaglio è una [[lookup @target.affects.type activity=u64Kjp19EAOJoLeo]] [[lookup @target.affects.special activity=u64Kjp19EAOJoLeo]], è soggetto al seguente effetto.</p><p><em>Tiro Salvezza su Costituzione:</em> CD [[lookup @save.dc.value activity=u64Kjp19EAOJoLeo]].</p><p><em>Fallimento:</em> Il bersaglio subisce la condizione &amp;Reference[Paralyzed apply=false] fino alla fine del suo prossimo turno.</p>",
+      "items[tiNmukdjtTyjqq9S].effects[F66nPf6crMVqKXCc].description": "<p>Il bersaglio subisce la condizione &amp;Reference[Paralyzed apply=false] fino alla fine del suo prossimo turno.</p>"
+    },
+    "mmShadow00000000": {
+      "name": "Ombra",
+      "prototypeToken.name": "Ombra",
+      "items[mmDrainingSwipe0].name": "Colpo Risucchiante",
+      "items[mmDrainingSwipe0].system.description.value": "<p class=\"feature\">[[/attack extended]]. [[/damage average extended]] e il punteggio di Forza del bersaglio diminuisce di [[/r 1d4]]. Il bersaglio muore se questo riduce il punteggio a 0. Se questo attacco uccide un umanoide, una <strong>@UUID[Compendium.dnd5e.actors24.Actor.mmShadow00000000]{Ombra}</strong> sorge dal cadavere [[/r 1d4]] ore dopo.</p><section class=\"secret\" id=\"secret-qqwbOYJqDuTP2N5e\"><p><strong>Nota per Foundry</strong></p><p>Questo privilegio fornisce anche un <strong>Effetto Attivo (EA)</strong> per modificare il <strong>punteggio di Forza</strong> del bersaglio. Quando il bersaglio tira il d4 per determinare la perdita, puoi applicare il rispettivo EA alla sua scheda.</p></section>",
+      "items[mmDrainingSwipe0].effects[6AjyMN83LppkkgC3].name": "Colpito: Punteggio di Forza -1",
+      "items[mmDrainingSwipe0].effects[6AjyMN83LppkkgC3].description": "<p>Il punteggio di Forza del bersaglio è modificato di -1.</p>",
+      "items[mmDrainingSwipe0].effects[erWoeO2hwGnu4yuR].name": "Colpito: Punteggio di Forza -2",
+      "items[mmDrainingSwipe0].effects[erWoeO2hwGnu4yuR].description": "<p>Il punteggio di Forza del bersaglio è modificato di -2.</p>",
+      "items[mmDrainingSwipe0].effects[JN2y9I5bw1HrU0Og].name": "Colpito: Punteggio di Forza -3",
+      "items[mmDrainingSwipe0].effects[JN2y9I5bw1HrU0Og].description": "<p>Il punteggio di Forza del bersaglio è modificato di -3.</p>",
+      "items[mmDrainingSwipe0].effects[nXy1JjamI8lCQT16].name": "Colpito: Punteggio di Forza -4",
+      "items[mmDrainingSwipe0].effects[nXy1JjamI8lCQT16].description": "<p>Il punteggio di Forza del bersaglio è modificato di -4.</p>"
+    }
+  }
+}

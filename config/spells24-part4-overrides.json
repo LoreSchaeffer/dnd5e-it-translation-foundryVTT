@@ -1,0 +1,325 @@
+{
+  "spells24": {
+    "phbsplPrismaticS": {
+      "system.activities.hEE5tqet1GwtXI0h.name": "Tiro Salvezza Indaco (Cos)",
+      "system.activities.aVMkONwxZ9IGOjZs.name": "Tiro Salvezza Violetto (Sag)",
+      "effects[cCQh7iXKnT8PKmc1].name": "Pietrificazione (Indaco)",
+      "effects[cCQh7iXKnT8PKmc1].description": "<p>Il bersaglio subisce la condizione &amp;Reference[Restrained apply=false] ed effettua un [[/save ability=con format=long]] al termine di ogni suo turno. Se supera il tiro salvezza per tre volte, la condizione termina. Se lo fallisce per tre volte, subisce la condizione &amp;Reference[Petrified] finché non viene liberato da un effetto come l'incantesimo <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplGreaterRes]{Ristorare superiore}</em>. I successi e i fallimenti non devono essere consecutivi; si tiene traccia di entrambi finché il bersaglio non ne accumula tre dello stesso tipo.</p>",
+      "effects[jFAGct9YCYvLJodW].name": "Teletrasporto (Violetto)",
+      "effects[jFAGct9YCYvLJodW].description": "<p>Il bersaglio subisce la condizione &amp;Reference[Blinded apply=false] ed effettua un [[/save ability=wis format=long]] all'inizio del turno successivo dell'incantatore. Se supera il tiro salvezza, la condizione termina. Se lo fallisce, la condizione termina e la creatura si teletrasporta su un altro piano di esistenza (a scelta del DM).</p>"
+    },
+    "phbsplProjectIma": {
+      "system.materials.value": "una statuetta dell'incantatore del valore di almeno 5 mo"
+    },
+    "phbsplRegenerate": {
+      "system.materials.value": "una ruota di preghiera",
+      "effects[O73gdwM6cCbr9LXn].name": "In rigenerazione",
+      "effects[O73gdwM6cCbr9LXn].description": "<p>Per la durata dell'incantesimo, il bersaglio recupera [[/healing 1 type=healing]]{1 punto ferita} all'inizio di ogni suo turno e qualsiasi parte del corpo recisa ricresce dopo 2 minuti.</p>"
+    },
+    "phbsplResurrecti": {
+      "system.materials.value": "un diamante del valore di almeno 1.000 mo, che l'incantesimo consuma",
+      "system.activities.EMbtn8GwrximmlvQ.name": "Lancio gravoso",
+      "effects[yC37XvN0jzIDyHTr].name": "Spossatezza da resurrezione (Giorno 1)",
+      "effects[yC37XvN0jzIDyHTr].description": "<p>Tornare dal regno dei morti è una prova estenuante. Il bersaglio subisce una penalità di −4 alle prove con d20. Ogni volta che il bersaglio completa un Riposo Lungo, la penalità si riduce di 1 finché non arriva a 0.</p>",
+      "effects[NvAysJa5PCR83GRb].name": "Spossatezza da resurrezione (Giorno 2)",
+      "effects[NvAysJa5PCR83GRb].description": "<p>Tornare dal regno dei morti è una prova estenuante. Il bersaglio subisce una penalità di −4 alle prove con d20. Ogni volta che il bersaglio completa un Riposo Lungo, la penalità si riduce di 1 finché non arriva a 0.</p>",
+      "effects[PO5KOrBEorm2xGGz].name": "Spossatezza da resurrezione (Giorno 3)",
+      "effects[PO5KOrBEorm2xGGz].description": "<p>Tornare dal regno dei morti è una prova estenuante. Il bersaglio subisce una penalità di −4 alle prove con d20. Ogni volta che il bersaglio completa un Riposo Lungo, la penalità si riduce di 1 finché non arriva a 0.</p>",
+      "effects[xHPAupRPOI8N2VkA].name": "Spossatezza da resurrezione (Giorno 4)",
+      "effects[xHPAupRPOI8N2VkA].description": "<p>Tornare dal regno dei morti è una prova estenuante. Il bersaglio subisce una penalità di −4 alle prove con d20. Ogni volta che il bersaglio completa un Riposo Lungo, la penalità si riduce di 1 finché non arriva a 0.</p>",
+      "effects[gkSKFjp3O7UrdJ2i].name": "Spossato dal lancio",
+      "effects[gkSKFjp3O7UrdJ2i].description": "<p>Finché non completi un Riposo Lungo, non puoi lanciare altri incantesimi e hai Svantaggio alle prove con d20.</p>"
+    },
+    "phbsplReverseGra": {
+      "system.materials.value": "una calamita e della limatura di ferro"
+    },
+    "phbsplSequester0": {
+      "system.materials.value": "polvere di gemme del valore di almeno 5.000 mo, che l'incantesimo consuma",
+      "effects[DWu3UoqOICFFQA1W].description": "<p>Se il bersaglio è una creatura, entra in uno stato di animazione sospesa: subisce la condizione &amp;Reference[Unconscious apply=false], non invecchia e non ha bisogno di cibo, acqua o aria. Questo incantesimo termina inoltre se il bersaglio subisce qualsiasi danno.</p>"
+    },
+    "phbsplSimulacrum": {
+      "system.materials.value": "rubino in polvere del valore di almeno 1.500 mo, che l'incantesimo consuma"
+    },
+    "phbsplSymbol0000": {
+      "system.materials.value": "diamante in polvere del valore di almeno 1.000 mo, che l'incantesimo consuma",
+      "effects[YAwLt85sPQpUCIBI].name": "Litigioso",
+      "effects[YAwLt85sPQpUCIBI].description": "<p>Il bersaglio è incapace di comunicare in modo significativo e ha Svantaggio ai tiri per colpire e alle prove di caratteristica.</p>",
+      "effects[C5k5nGmPclTf9tZn].description": "<p>Finché è Spaventato, il bersaglio deve allontanarsi di almeno 9 metri dal glifo in ciascuno dei suoi turni, se è in grado di farlo.</p>",
+      "effects[A1VA7t5gB7ODNsr6].name": "Addormentato",
+      "effects[A1VA7t5gB7ODNsr6].description": "<p>Una creatura si risveglia se subisce danni o se qualcuno spende un'azione per scuoterla e svegliarla.</p>"
+    },
+    "phbsplTeleport00": {
+      "system.description.value": "<p>Questo incantesimo teletrasporta istantaneamente l'incantatore e fino a otto creature consenzienti entro gittata che può vedere, oppure un singolo oggetto entro gittata che può vedere, verso una destinazione scelta. Se il bersaglio è un oggetto, deve essere di taglia Grande o inferiore e non può essere impugnato o trasportato da una creatura non consenziente.</p><p>La destinazione scelta deve essere nota all'incantatore e trovarsi sul suo stesso piano di esistenza. Il grado di familiarità con la destinazione determina la precisione del teletrasporto. Il GM tira [[/gmr 1d100]] e consulta la tabella Risultato del Teletrasporto e le spiegazioni successive.</p><details><summary><strong>@UUID[Compendium.dnd-players-handbook.tables.RollTable.phbsplTeleportMi]{Risultato del Teletrasporto}</strong></summary><table><thead><tr><td>Familiarità</td><td>Errore</td><td>Area simile</td><td>Fuori bersaglio</td><td>Sul bersaglio</td></tr></thead><tbody><tr><td>Cerchio permanente</td><td>—</td><td>—</td><td>—</td><td>01–00</td></tr><tr><td>Oggetto collegato</td><td>—</td><td>—</td><td>—</td><td>01–00</td></tr><tr><td>Molto familiare</td><td>01–05</td><td>06–13</td><td>14–24</td><td>25–00</td></tr><tr><td>Visto occasionalmente</td><td>01–33</td><td>34–43</td><td>44–53</td><td>54–00</td></tr><tr><td>Visto una volta o descritto</td><td>01–43</td><td>44–53</td><td>54–73</td><td>74–00</td></tr><tr><td>Falsa destinazione</td><td>01–50</td><td>51–00</td><td>—</td><td>—</td></tr></tbody></table></details><p><strong>Familiarità.</strong> Ecco il significato dei termini nella colonna Familiarità della tabella:</p><ul><li>\"Cerchio permanente\" indica un cerchio di teletrasporto permanente di cui l'incantatore conosce la sequenza di sigilli.</li><li>\"Oggetto collegato\" indica che l'incantatore possiede un oggetto preso dalla destinazione desiderata negli ultimi sei mesi, come un libro proveniente dalla biblioteca di un mago.</li><li>\"Molto familiare\" è un luogo visitato spesso, studiato attentamente o visibile al momento del lancio dell'incantesimo.</li><li>\"Visto occasionalmente\" è un luogo visto più di una volta, ma con cui l'incantatore non ha molta familiarità.</li><li>\"Visto una volta o descritto\" è un luogo visto una sola volta, magari tramite la magia, o noto tramite la descrizione di qualcun altro, per esempio da una mappa.</li><li>\"Falsa destinazione\" è un luogo che non esiste. Forse l'incantatore ha tentato di scrutare il santuario di un nemico ma ha invece visto un'illusione, oppure sta tentando di teletrasportarsi in un luogo che non esiste più.</li></ul><p><strong>Errore.</strong> La magia imprevedibile dell'incantesimo rende il viaggio difficoltoso. Ogni creatura teletrasportata (o l'oggetto bersaglio) subisce [[/damage 3d10 type=force]] danni, e il GM ritira sulla tabella per determinare dove si arriva (possono verificarsi più errori, infliggendo danni ogni volta).</p><p><strong>Area simile.</strong> L'incantatore e il gruppo (o l'oggetto bersaglio) appaiono in un'area diversa ma visivamente o tematicamente simile alla destinazione, nel luogo simile più vicino. Se l'incantatore è diretto al proprio laboratorio di casa, per esempio, potrebbe apparire nel laboratorio di qualcun altro nella stessa città.</p><p><strong>Fuori bersaglio.</strong> L'incantatore e il gruppo (o l'oggetto bersaglio) appaiono a [[/r 2d12]] × 1,5 chilometri dalla destinazione in una direzione casuale. Tira [[/r 1d8]] per la direzione: 1, est; 2, sud-est; 3, sud; 4, sud-ovest; 5, ovest; 6, nord-ovest; 7, nord; o 8, nord-est.</p><p><strong>Sul bersaglio.</strong> L'incantatore e il gruppo (o l'oggetto bersaglio) appaiono esattamente dove desideravano.</p>"
+    },
+    "phbsplAntimagicF": {
+      "system.materials.value": "della limatura di ferro"
+    },
+    "phbsplAntipathyS": {
+      "system.materials.value": "una miscela di aceto e miele",
+      "system.activities.VlGQ41g1j0LeL8QY.name": "Tiro Salvezza Antipatia",
+      "system.activities.J6kTEeQc2cCyfppj.name": "Tiro Salvezza Simpatia",
+      "effects[Cz9yMSQmtWRnz81Z].name": "Simpatia",
+      "effects[aNztI08V5rN4s5mF].description": "<p>La creatura subisce la condizione &amp;Reference[Frightened apply=false]. La creatura Spaventata deve usare il proprio movimento durante i suoi turni per allontanarsi il più possibile dal bersaglio, percorrendo il tragitto più sicuro.</p><p><strong>Terminare l'effetto.</strong> Se la creatura Spaventata o Affascinata termina il proprio turno a più di 36 metri di distanza dal bersaglio, effettua un [[/save ability=wis format=long]]. In caso di successo, la creatura non è più influenzata dal bersaglio. Una creatura che supera il tiro salvezza contro questo effetto ne è immune per 1 minuto, dopodiché può esserne nuovamente influenzata.</p>",
+      "effects[pkTbvXvccMakDjyU].description": "<p>La creatura subisce la condizione &amp;Reference[Charmed apply=false]. La creatura Affascinata deve usare il proprio movimento durante i suoi turni per avvicinarsi il più possibile al bersaglio, percorrendo il tragitto più sicuro. Se la creatura si trova entro 1,5 metri dal bersaglio, non può allontanarsene volontariamente. Se il bersaglio infligge danni alla creatura Affascinata, quest'ultima può effettuare un tiro salvezza su Saggezza per porre fine all'effetto, come descritto di seguito.</p><p><strong>Terminare l'effetto.</strong> Se la creatura Spaventata o Affascinata termina il proprio turno a più di 36 metri di distanza dal bersaglio, effettua un tiro salvezza su Saggezza. In caso di successo, la creatura non è più influenzata dal bersaglio. Una creatura che supera il tiro salvezza contro questo effetto ne è immune per 1 minuto, dopodiché può esserne nuovamente influenzata.</p>"
+    },
+    "phbsplBefuddleme": {
+      "system.description.value": "<p>L’incantatore assale la mente di una creatura entro gittata che egli è in grado di vedere. Il bersaglio effettua un tiro salvezza su Intelligenza.</p><p>Se fallisce il tiro, il bersaglio subisce 10d12 danni psichici e non può lanciare incantesimi né eseguire l’azione di Magia. Alla fine di ogni 30 giorni, il bersaglio ripete il tiro salvezza e, se lo supera, l’effetto termina. L’effetto può essere dissolto anche tramite gli incantesimi <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplGreaterRes]{Ristorare Superiore}</em>, <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplHeal000000]{Guarigione}</em> o <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplWish000000]{Desiderio}</em>.</p><p>In caso di successo, il bersaglio subisce soltanto la metà dei danni.</p>",
+      "system.materials.value": "un portachiavi senza chiavi",
+      "effects[KjjRlnccDwmAY7gG].name": "Disorientato",
+      "effects[KjjRlnccDwmAY7gG].description": "<p>Se fallisce il tiro salvezza, il bersaglio subisce 10d12 danni psichici e non può lanciare incantesimi né compiere l'azione di Magia. Alla fine di ogni 30 giorni, il bersaglio ripete il tiro salvezza su [[/save ability=wis]], ponendo fine all'effetto in caso di successo. L'effetto può essere terminato anche tramite gli incantesimi <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplGreaterRes]{Ristorare superiore}</em>, <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplHeal000000]{Guarigione}</em> o <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplWish000000]{Desiderio}</em>.</p>"
+    },
+    "phbsplClone00000": {
+      "system.materials.value": "un diamante del valore di almeno 1.000 mo, che l'incantesimo consuma, e un recipiente sigillabile del valore di almeno 2.000 mo abbastanza grande da contenere la creatura da clonare"
+    },
+    "phbsplControlWea": {
+      "system.materials.value": "dell'incenso che brucia",
+      "system.activities.VFttNSDq3q1qOwDJ.roll.name": "Ritardo del cambio meteorologico",
+      "system.activities.VFttNSDq3q1qOwDJ.name": "Lancia e controlla",
+      "system.activities.ucJPCYAaXqiukPF9.roll.name": "Ritardo del cambio meteorologico",
+      "system.activities.ucJPCYAaXqiukPF9.name": "Cambia condizioni"
+    },
+    "phbsplDominateMo": {
+      "effects[aAbTb2vkRQiBp9Oz].name": "Dominato",
+      "effects[aAbTb2vkRQiBp9Oz].description": "<p>Ogni volta che il bersaglio subisce danni, ripete il tiro salvezza su [[/save ability=wis]], ponendo fine all'incantesimo su di sé in caso di successo.</p>"
+    },
+    "phbsplEarthquake": {
+      "system.materials.value": "una roccia spaccata",
+      "system.activities.2CCthCZliyjEoavy.description.chatFlavor": "[[1d6]] Fenditura/e<br>Profondità: [[10 * 1d10]] × 0,3 m",
+      "system.activities.2CCthCZliyjEoavy.name": "Fenditure di fine turno",
+      "system.activities.qQtXMvVJZDL3NtNF.name": "Tiro Salvezza crollo struttura",
+      "effects[6UanNy7OTib1zFSq].name": "Sepolto tra le macerie",
+      "effects[6UanNy7OTib1zFSq].description": "<p>Se fallisce il tiro salvezza, la creatura subisce 12d6 danni contundenti, ottiene la condizione &amp;Reference[Prone apply=false] ed è sepolta tra le macerie; per liberarsi deve spendere un'azione e superare una prova di [[/check ability=str skill=ath dc=20]].</p>"
+    },
+    "phbsplHolyAura00": {
+      "system.materials.value": "un reliquiario del valore di almeno 1.000 mo",
+      "system.activities.jbvvkjZ7szK9wjeA.name": "Crea aura",
+      "system.activities.0kylpwRauH0WgW0G.name": "Tiro Salvezza Immondo/Non Morto",
+      "effects[csA26qg5YSsji1ZZ].name": "Protezione sacra",
+      "effects[wqBjgsd2xRnmSm8Z].description": "<p>L'attaccante subisce la condizione &amp;Reference[Blinded apply=false] fino al termine del suo turno successivo.</p>"
+    },
+    "phbsplIncendiary": {
+      "system.activities.Hhw0octbLetO5Nsi.name": "Crea nube",
+      "system.activities.lLAC6qfRLaes7956.name": "Tiro Salvezza per turno"
+    },
+    "phbsplMaze000000": {
+      "system.activities.XUv40HG2L2uG3wM7.name": "Esilia nel labirinto",
+      "effects[y7cYsJ0DCzXt4Tvy].description": "<p>Il bersaglio può compiere un'azione di Studio per tentare di fuggire. Quando lo fa, effettua una prova di [[/check ability=int skill=inv dc=20]]. Se la supera, fugge e l'incantesimo termina.</p>"
+    },
+    "phbsplMindBlank0": {
+      "effects[po9iJIqq4OqhvMw0].name": "Vuoto mentale"
+    },
+    "phbsplPowerWordS": {
+      "effects[o7XJceFSBTiIIPFo].description": "<p>Il bersaglio &amp;Reference[Stunned apply=false] effettua un tiro salvezza su [[/save ability=con]] al termine di ogni suo turno, ponendo fine alla condizione su di sé in caso di successo.</p>",
+      "effects[B5dLPDfw1fDtfRW1].name": "Nessun movimento",
+      "effects[B5dLPDfw1fDtfRW1].description": "<p>La Velocità del bersaglio è pari a 0 fino all'inizio del turno successivo dell'incantatore.</p>"
+    },
+    "phbsplSunburst00": {
+      "system.description.value": "<p>Una radiosa luce solare splende in una sfera dal raggio di 18 metri, centrata su un punto entro gittata a scelta dell’incantatore. Ogni creatura al suo interno deve effettuare un tiro salvezza su Costituzione. Se fallisce il tiro, subisce 12d6 danni radiosi e ottiene la condizione &amp;Reference[Blinded apply=false] per 1 minuto; se lo supera, subisce soltanto la metà dei danni.</p><p>Una creatura accecata da questo incantesimo effettua un altro [[/save ability=con dc=@attributes.spell.dc format=long]] al termine di ogni suo turno, terminando l’effetto su di sé in caso di successo.</p><p>Questo incantesimo dissolve qualsiasi &amp;Reference[Darkness] nell’area che sia stata creata da un incantesimo.</p>",
+      "system.materials.value": "un frammento di pietra del sole",
+      "effects[G813GhbtXMeZfUHe].description": "<p>Una creatura &amp;Reference[Blinded apply=false] da questo incantesimo effettua un altro [[/save ability=con format=long]] al termine di ogni suo turno, ponendo fine all'effetto su di sé in caso di successo.</p>"
+    },
+    "phbsplTsunami000": {
+      "system.activities.XrJhKOVyHfLOkJ8b.name": "Crea tsunami",
+      "system.activities.o7MOuS6uL1ZV3dhe.name": "Effetti di inizio turno"
+    },
+    "phbsplAstralProj": {
+      "system.materials.value": "per ciascun bersaglio dell'incantesimo, un giacinto del valore di almeno 1.000 mo e una barra d'argento del valore di almeno 100 mo, che l'incantesimo consuma interamente",
+      "effects[SRez59EeCZRy66QS].name": "Animazione sospesa",
+      "effects[SRez59EeCZRy66QS].description": "<p>Il corpo di ciascun bersaglio viene lasciato indietro in uno stato di animazione sospesa: subisce la condizione &amp;Reference[Unconscious apply=false], non ha bisogno di cibo o aria e non invecchia.</p>"
+    },
+    "phbsplForesight0": {
+      "system.materials.value": "una piuma di colibrì",
+      "system.activities.R5VRso8g0xWgTq4S.name": "Conferisci previsione",
+      "effects[P3m4C2ZVEsMzgb5q].description": "<p>Per la durata dell'incantesimo, il bersaglio ha Vantaggio alle prove con d20 e le altre creature hanno Svantaggio ai tiri per colpire contro di esso.</p>"
+    },
+    "phbsplGate000000": {
+      "system.materials.value": "un diamante del valore di almeno 5.000 mo",
+      "system.activities.2RkjJD6gPT6nVMUO.name": "Portale verticale piccolo",
+      "system.activities.rR2zwuw2IFFRTQhi.name": "Portale verticale grande",
+      "system.activities.iUhxzsW99W33R6di.name": "Portale orizzontale piccolo",
+      "system.activities.B3wsBcXONvUm9pUR.name": "Portale orizzontale grande"
+    },
+    "phbsplImprisonme": {
+      "system.materials.value": "una statuetta del bersaglio del valore di almeno 5.000 mo",
+      "effects[RCuPR9PN6DD1YDFc].description": "<p>Il bersaglio è sepolto nelle profondità della terra all'interno di un globo cavo di forza magica, appena abbastanza grande da contenerlo. Nulla può entrare o uscire dal globo.</p>",
+      "effects[VrrFIk47pnm9qKuX].description": "<p>Catene saldamente ancorate al terreno trattengono il bersaglio sul posto. Il bersaglio subisce la condizione &amp;Reference[Restrained apply=false] e non può essere spostato in alcun modo.</p>",
+      "effects[6P8mzDayeidhwod7].description": "<p>Il bersaglio è intrappolato in un semipiano protetto contro il teletrasporto e i viaggi planari. Il semipiano può essere un labirinto, una gabbia, una torre o una struttura simile, a scelta dell'incantatore.</p>",
+      "effects[ApXXZFLy8fD2cWO0].description": "<p>Il bersaglio diventa alto 2,5 centimetri ed è intrappolato all'interno di una gemma indistruttibile o di un oggetto simile. La luce può attraversare la gemma (permettendo al bersaglio di vedere fuori e alle altre creature di vedere dentro), ma nient'altro può attraversarla in alcun modo.</p>",
+      "effects[R4BMRAXaadQwpvwk].description": "<p>Il bersaglio subisce la condizione &amp;Reference[Unconscious apply=false] e non può essere risvegliato.</p>"
+    },
+    "phbsplMassHeal00": {
+      "system.description.value": "<p>Un’ondata di energia curativa si sprigiona dall’incantatore, investendo le creature intorno a lui. L’incantatore ripristina fino a 700 punti ferita, ripartendoli come desidera tra qualsiasi numero di creature entro gittata che è in grado di vedere. Le creature guarite da questo incantesimo vengono inoltre liberate dalle condizioni &amp;Reference[Blinded], &amp;Reference[Deafened] e &amp;Reference[Poisoned].</p><section id=\"secret-B4SsHM2Uk0rl4qtz\" class=\"secret\"><p>Nota Foundry</p><p>L'attività <strong>Guarigione</strong> è configurata per ripristinare 700 punti ferita alla creatura selezionata. La riserva di guarigione di questo incantesimo dovrebbe essere suddivisa manualmente tra le creature bersaglio.</p></section>"
+    },
+    "phbsplPowerWordH": {
+      "system.activities.hgPz3Fyf88JPxDwp.name": "Guarisci completamente"
+    },
+    "phbsplPowerWordK": {
+      "system.activities.rf6TC1mN2miOf1Pc.name": "Costringi a morire"
+    },
+    "phbsplPrismaticW": {
+      "system.activities.5f0JerdDSOQQXiTe.name": "Crea muro",
+      "system.activities.fOYr1bgsB1VXROcm.name": "Crea globo",
+      "system.activities.Pm0Re9Gt8pJNaF1C.name": "Tiro Salvezza accecamento",
+      "system.activities.fxEIn0sNwZReZJhV.name": "Tiro Salvezza attraversamento",
+      "effects[iuIlP2Br3aHDUjai].name": "Accecamento prismatico",
+      "effects[iuIlP2Br3aHDUjai].description": "<p>Il bersaglio subisce la condizione &amp;Reference[Blinded apply=false] per 1 minuto.</p>",
+      "effects[CbAuJQPoOViKebWs].name": "Trattenuto (Indaco)",
+      "effects[CbAuJQPoOViKebWs].description": "<p>Il bersaglio subisce la condizione &amp;Reference[Restrained apply=false] ed effettua un tiro salvezza su [[/save ability=con dc=@attributes.spell.dc]] format=long]] al termine di ogni suo turno. Se supera il tiro salvezza per tre volte, la condizione termina. Se lo fallisce per tre volte, subisce la condizione &amp;Reference[Petrified] finché non viene liberato da un effetto come l'incantesimo <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplGreaterRes]{Ristorare superiore}</em>.</p>",
+      "effects[EIaFpuWAfQKSkFyp].name": "Accecato (Violetto)",
+      "effects[EIaFpuWAfQKSkFyp].description": "<p>Il bersaglio subisce la condizione &amp;Reference[Blinded apply=false] ed effettua un [[/save ability=wis dc=@attributes.spell.dc format=long]] all'inizio del turno successivo dell'incantatore. Se supera il tiro salvezza, la condizione termina. Se lo fallisce, la condizione termina e la creatura si teletrasporta su un altro piano di esistenza (a scelta del DM).</p>"
+    },
+    "phbsplShapechang": {
+      "system.materials.value": "un cerchietto di giada del valore di almeno 1.500 mo"
+    },
+    "phbsplStormofVen": {
+      "system.activities.8QALATRgSsmWWxCl.name": "Crea tempesta",
+      "system.activities.WOo8u0FLAzNMpMJN.name": "2º turno: Pioggia acida",
+      "system.activities.Fd8ZGgmDyNmJJuj3.name": "3º turno: Fulmini",
+      "system.activities.H4uCtCkANBkttnov.name": "4º turno: Grandine",
+      "system.activities.yt2oWWelZl1zV4CB.name": "5º turno e successivi: Raffiche e pioggia"
+    },
+    "phbsplTimeStop00": {
+      "system.activities.BaGWtc5WIsLgDasY.roll.name": "Turni consecutivi"
+    },
+    "phbsplTruePolymo": {
+      "system.description.value": "<p>L'incantatore sceglie una creatura o un oggetto non magico entro gittata che è in grado di vedere. La creatura si trasforma in un'altra creatura o in un oggetto non magico, oppure l'oggetto si trasforma in una creatura (l'oggetto non deve essere né indossato né trasportato). La trasformazione permane per la durata dell'incantesimo o finché il bersaglio non muore o viene distrutto, ma se l'incantatore mantiene la Concentrazione su questo incantesimo per l'intera durata, l'incantesimo permane finché non viene dissolto.</p><p>Una creatura non consenziente può effettuare un tiro salvezza su Saggezza e, se lo supera, non è influenzata da questo incantesimo.</p><p><strong>Creatura in creatura. </strong>Se l'incantatore trasforma una creatura in un altro tipo di creatura, la nuova forma può essere di qualsiasi tipo, purché il suo Grado di Sfida sia pari o inferiore a quello del bersaglio o al suo livello. Le statistiche di gioco del bersaglio sono sostituite dal blocco delle statistiche della nuova forma, ma esso conserva i propri punti ferita, i Dadi Vita, l'allineamento e la personalità.</p><p>Il bersaglio ottiene un numero di punti ferita temporanei pari ai punti ferita della nuova forma. Questi punti ferita temporanei svaniscono se ne rimangono al termine dell'incantesimo.</p><p>Il bersaglio è limitato nelle azioni che può compiere dall'anatomia della sua nuova forma e non può parlare né lanciare incantesimi.</p><p>L'equipaggiamento del bersaglio si fonde nella nuova forma. La creatura non può utilizzare quell'equipaggiamento né trarne beneficio in alcun modo.</p><p><strong>Oggetto in creatura. </strong>L'incantatore può trasformare un oggetto in qualsiasi tipo di creatura, purché la taglia della creatura non sia superiore a quella dell'oggetto e il suo Grado di Sfida sia pari o inferiore a 9. La creatura è Amichevole nei confronti dell'incantatore e dei suoi alleati. In combattimento, svolge il proprio turno subito dopo quello dell'incantatore e obbedisce ai suoi comandi.</p><p>Se l'incantesimo dura per più di un'ora, l'incantatore non controlla più la creatura. Essa potrebbe rimanere Amichevole nei suoi confronti, a seconda di come è stata trattata.</p><p><strong>Creatura in oggetto. </strong>Se l'incantatore trasforma una creatura in un oggetto, essa si trasforma in quella forma insieme a tutto ciò che indossa e trasporta, purché la taglia dell'oggetto non sia superiore a quella della creatura. Le statistiche della creatura diventano quelle dell'oggetto e, una volta terminato l'incantesimo e tornata normale, essa non ha alcun ricordo del tempo trascorso in quella forma.</p><section class=\"secret\" id=\"secret-IB4vzIqK9EZU3ho1\"><p><strong>Nota Foundry</strong></p><p>Il Gamemaster può trascinare un Attore sulla scheda della creatura trasformata per gestire la trasformazione.</p></section>",
+      "system.materials.value": "una goccia di mercurio, una noce di gomma arabica e un filo di fumo"
+    },
+    "phbsplTrueResurr": {
+      "system.materials.value": "diamanti del valore di almeno 25.000 mo, che l'incantesimo consuma"
+    },
+    "phbsplWeird00000": {
+      "system.description.value": "<p>L’incantatore tenta di creare orrori illusori nella mente degli avversari. Ogni creatura a sua scelta all’interno di una sfera con raggio di 9 metri, centrata su un punto entro gittata, effettua un tiro salvezza su Saggezza. In caso di fallimento, il bersaglio subisce 10d10 danni psichici e ottiene la condizione &amp;Reference[Frightened apply=false] per la durata dell’incantesimo; se supera il tiro, subisce soltanto la metà dei danni.</p><p>Un bersaglio spaventato effettua un tiro salvezza su Saggezza alla fine di ogni suo turno. In caso di fallimento, subisce [[/damage 5d10 type=psychic]] danni psichici; in caso di successo, l’incantesimo termina su quel bersaglio.</p>",
+      "effects[6bCIQhmzYmSR5Ck1].name": "Orrori spaventosi",
+      "effects[6bCIQhmzYmSR5Ck1].description": "<p>Un bersaglio &amp;Reference[Frightened apply=false] effettua un [[/save ability=wis format=long]] al termine di ogni suo turno. Se fallisce, subisce [[/damage 5d10 type=psychic]] danni psichici. Se lo supera, l'incantesimo termina su quel bersaglio.</p>"
+    },
+    "phbsplWish000000": {
+      "system.description.value": "<p><em>Desiderio</em> è l’incantesimo più potente che un mortale sia in grado di lanciare. Gli basta parlare a voce alta per alterare l’essenza stessa della realtà.</p><p>L’uso base di questo incantesimo è riprodurre un qualsiasi altro incantesimo di livello pari o inferiore all’8º. Utilizzandolo in questo modo, non è necessario soddisfare particolari requisiti per lanciarlo e non servono costose componenti: l’incantesimo ha semplicemente effetto.</p><p>In alternativa, l’incantatore può creare uno dei seguenti effetti a sua scelta:</p><p><strong>Creazione di un oggetto.</strong> L’incantatore crea un oggetto del valore massimo di 25.000 mo che non sia un oggetto magico e che non misuri più di 90 metri in ogni dimensione. L’oggetto si materializza a terra in uno spazio libero che l’incantatore è in grado di vedere.</p><p><strong>Salute istantanea.</strong> L’incantatore consente a sé e a un massimo di venti creature che egli è in grado di vedere di recuperare tutti i punti ferita e pone fine a tutti gli effetti su di loro elencati nell’incantesimo <em>Ristorare superiore</em>.</p><p><strong>Resistenza.</strong> L’incantatore conferisce a un massimo di dieci creature che egli è in grado di vedere resistenza a un tipo di danno a sua scelta. La resistenza conferita è permanente.</p><p><strong>Immunità a un incantesimo.</strong> L’incantatore conferisce a un massimo di dieci creature che egli è in grado di vedere immunità a un singolo incantesimo o a un altro effetto magico per 8 ore.</p><p><strong>Apprendimento improvviso.</strong> L’incantatore sostituisce uno dei suoi talenti con un altro di cui soddisfa i requisiti, perdendo tutti i benefici di quello precedente e ottenendo quelli del nuovo talento. Non è possibile sostituirne uno che sia prerequisito per altri talenti o privilegi del personaggio.</p><p><strong>Ripetizione del tiro.</strong> L’incantatore annulla un singolo evento recente imponendo la ripetizione di un qualsiasi tiro effettuato entro l’ultimo round (incluso il suo ultimo turno). La realtà viene rimodellata e si adatta al nuovo risultato. Per esempio, un incantesimo <em>Desiderio</em> potrebbe annullare un tiro salvezza fallito da un alleato o il colpo critico inferto da un avversario. L’incantatore può imporre che il tiro ripetuto sia effettuato con vantaggio o svantaggio e poi può scegliere se usare il tiro ripetuto o quello originale.</p><p><strong>Riplasmazione della realtà.</strong> L’incantatore potrebbe desiderare qualcosa che non è incluso negli altri effetti elencati. Per farlo, deve dichiarare il suo desiderio al GM nel modo più preciso possibile. Il GM ha la massima libertà di decidere cosa accade in questi casi: più potente è il desiderio, maggiori sono le probabilità che qualcosa vada storto. L’incantesimo potrebbe semplicemente fallire, l’effetto desiderato potrebbe avverarsi solo in parte o l’incantatore potrebbe subire conseguenze inaspettate come risultato della formulazione del desiderio. Per esempio, se desidera che un suo nemico sia morto, potrebbe essere trascinato nel futuro fino al momento in cui quel nemico non è più in vita, venendo a tutti gli effetti rimosso dal gioco. Analogamente, se desidera un manufatto o un oggetto magico leggendario, potrebbe essere trasportato istantaneamente in presenza del suo attuale proprietario. Se il desiderio viene esaudito e i suoi effetti hanno conseguenze per un’intera comunità, regione o per tutto il mondo, l’incantatore potrebbe attirare l’attenzione di potenti nemici. Se invece dovesse avere effetti su una divinità, i suoi servi divini potrebbero intervenire all’istante per impedirlo o incoraggiarlo a formularlo in un modo preciso. Se il desiderio dovesse disfare il multiverso stesso, minacciare la Città di Sigil o influenzare in qualsiasi modo la Signora del Dolore, l’incantatore vede per un istante la sua immagine nella propria mente; lei scuote il capo e il desiderio fallisce.</p><p>La tensione provocata dal lancio di <em>Desiderio</em> per produrre un qualsiasi effetto diverso dalla duplicazione di un altro incantesimo debilita l’incantatore. Dopo aver sopportato quella tensione, ogni volta che l’incantatore lancia un incantesimo prima di avere completato un riposo lungo, subisce 1d10 danni necrotici per livello di quell’incantesimo. Questi danni non possono essere ridotti né prevenuti in alcun modo. Inoltre, il punteggio di Forza dell’incantatore scende a 3 per 2d4 giorni. Per ognuno di quei giorni trascorso a riposare e a non fare nulla fuorché attività poco impegnative, il tempo di recupero rimanente diminuisce di 2 giorni. Esiste infine una probabilità del [[/r 1d3cs1]]{33%} che l’incantatore non sia più in grado di lanciare <em>Desiderio</em>, se subisce questa tensione.</p>",
+      "system.activities.PXe5g4mjmAj7X4E7.description.chatFlavor": "<em>Desiderio</em> perso con 1: [[/r 1d3cs1]]",
+      "system.activities.PXe5g4mjmAj7X4E7.roll.name": "Durata indebolimento Forza",
+      "effects[f16Ek2U8XKeGL7vB].description": "<p>Ogni volta che lanci un incantesimo prima di aver completato un Riposo Lungo, subisci [[/damage 1d10 type=necrotic]] danni necrotici per livello di quell'incantesimo. Questi danni non possono essere ridotti né prevenuti in alcun modo. Inoltre, il tuo punteggio di Forza scende a 3 per [[/r 2d4]] giorni.</p>"
+    },
+    "phbsplAcidSplash": {
+      "system.description.value": "<p>L’incantatore crea una bolla di acido in un punto entro gittata, dove la bolla esplode in una sfera dal raggio di 1,5 metri. Ogni creatura all’interno della sfera deve superare un tiro salvezza su Destrezza, altrimenti subisce 1d6 danni da acido.</p><p><strong>Trucchetto potenziato.</strong> I danni aumentano di 1d6 quando l’incantatore raggiunge il 5º livello (2d6), l’11º livello (3d6) e il 17º livello (4d6).</p>"
+    },
+    "phbsplChillTouch": {
+      "effects[zwks0mAqBHGZC1Pk].name": "Guarigione bloccata",
+      "effects[zwks0mAqBHGZC1Pk].description": "<p>Il bersaglio non può recuperare punti ferita fino al termine del turno successivo dell'incantatore.</p>"
+    },
+    "phbsplDancingLig": {
+      "system.materials.value": "un pizzico di fosforo",
+      "system.activities.7uE4AFHftJsK3rYK.name": "Crea luci",
+      "system.activities.4a3L8r8Iobi24dBr.name": "Sposta luci"
+    },
+    "phbsplEldritchBl": {
+      "system.description.value": "<p>L’incantatore scaglia un raggio di energia crepitante, effettuando un attacco a distanza con incantesimo contro una creatura o un oggetto entro gittata. Se il colpo va a segno, il bersaglio subisce 1d10 danni da forza.</p><p><strong>Trucchetto potenziato.</strong> L’incantatore crea due raggi al 5º livello, tre raggi all’11º livello e quattro raggi al 17º livello. L’incantatore può indirizzare i raggi contro lo stesso bersaglio o contro bersagli differenti, effettuando un tiro per colpire separato per ogni raggio.</p><p>[[(floor((@details.level+1)/6)+1)]]{Numero totale di raggi}</p>"
+    },
+    "phbsplElementali": {
+      "system.activities.NND0Ry2h5vSfZgq5.description.chatFlavor": "Richiamare fuoco e acqua dura 1 minuto",
+      "system.activities.NND0Ry2h5vSfZgq5.name": "Richiama elemento",
+      "system.activities.8IholW9syQX6TFOg.name": "Modella elemento"
+    },
+    "phbsplFireBolt00": {
+      "system.description.value": "<p>L’incantatore scaglia una scintilla di fuoco verso una creatura o un oggetto situato entro gittata, effettuando un attacco a distanza con incantesimo contro il bersaglio. Se il colpo va a segno, il bersaglio subisce 1d10 danni da fuoco. Un oggetto infiammabile colpito da questo incantesimo prende fuoco se non indossato o trasportato in quel momento.</p><p><strong>Trucchetto potenziato.</strong> I danni aumentano di 1d10 quando l’incantatore raggiunge il 5º livello (2d10), l’11º livello (3d10) e il 17º livello (4d10).</p>"
+    },
+    "phbsplGuidance00": {
+      "effects[GezMMzvZhWXEYyGm].name": "Guida (Acrobazia)",
+      "effects[y6aODSkiubtFt6Ap].name": "Guida (Addestrare Animali)",
+      "effects[Vlfh8IFOezrSpeBZ].name": "Guida (Arcano)",
+      "effects[sPkLWVpkJ7NqDQT0].name": "Guida (Atletica)",
+      "effects[Je4xWElmaiSDsOjU].name": "Guida (Inganno)",
+      "effects[cw02ZbuiRn6GyoEv].name": "Guida (Storia)",
+      "effects[VsU5vUhMioT9pCwG].name": "Guida (Intuizione)",
+      "effects[UQixxmOdHUDjVYNh].name": "Guida (Indagare)",
+      "effects[Cpte6tynFFJbraX2].name": "Guida (Intimidire)",
+      "effects[Vl1YSG1DlZvx9nSI].name": "Guida (Medicina)",
+      "effects[IqxGXju1tYDWoda6].name": "Guida (Natura)",
+      "effects[fCdLUO5DoSIT4wVK].name": "Guida (Persuasione)",
+      "effects[qPowjrduxnzKpH8x].name": "Guida (Percezione)",
+      "effects[E4BqoCkyoKLJbGmb].name": "Guida (Intrattenere)",
+      "effects[jVKWknHHFuMwvTct].name": "Guida (Religione)",
+      "effects[pwFahx7uqM4DOgnu].name": "Guida (Rapidità di Mano)",
+      "effects[Vb4iRJ73Nw78UUMW].name": "Guida (Furtività)",
+      "effects[A1T0X0DUFIxx3qhE].name": "Guida (Sopravvivenza)"
+    },
+    "phbsplLight00000": {
+      "system.materials.value": "una lucciola o del muschio fosforescente"
+    },
+    "phbsplMending000": {
+      "system.materials.value": "due calamite"
+    },
+    "phbsplMessage000": {
+      "system.materials.value": "un filo di rame"
+    },
+    "phbsplMinorIllus": {
+      "system.materials.value": "un ciuffo di vello",
+      "system.activities.XkQLfFVopYW3SasN.profiles[iejTwtaafo5eqgL6].name": "Immagine",
+      "system.activities.XkQLfFVopYW3SasN.profiles[1t27XwigNUFlbvb1].name": "Suono"
+    },
+    "phbsplProduceFla": {
+      "system.activities.tqKlIEdglRYdqHrp.name": "Scaglia fiamma"
+    },
+    "phbsplRayofFrost": {
+      "effects[7dnnwBMWLykrVJub].name": "Movimento ridotto",
+      "effects[7dnnwBMWLykrVJub].description": "<p>La Velocità del bersaglio è ridotta di 3 metri fino all'inizio del turno successivo dell'incantatore.</p>"
+    },
+    "phbsplResistance": {
+      "system.activities.MYf3X2bK9YdEJPBA.roll.name": "Riduzione dei danni",
+      "effects[u2mf5JowVgwqCARq].name": "Protezione dall'acido",
+      "effects[u2mf5JowVgwqCARq].description": "<p>Quando la creatura subisce danni del tipo scelto prima del termine dell'incantesimo, riduce il totale dei danni subiti di [[/r 1d4]]. Una creatura può beneficiare di questo incantesimo solo una volta per turno.</p>",
+      "effects[XYOXUUgKLjXXGt9W].name": "Protezione dai danni contundenti",
+      "effects[XYOXUUgKLjXXGt9W].description": "<p>Quando la creatura subisce danni del tipo scelto prima del termine dell'incantesimo, riduce il totale dei danni subiti di [[/r 1d4]]. Una creatura può beneficiare di questo incantesimo solo una volta per turno.</p>",
+      "effects[Wpc5zvXyw2FSCJSD].name": "Protezione dal freddo",
+      "effects[Wpc5zvXyw2FSCJSD].description": "<p>Quando la creatura subisce danni del tipo scelto prima del termine dell'incantesimo, riduce il totale dei danni subiti di [[/r 1d4]]. Una creatura può beneficiare di questo incantesimo solo una volta per turno.</p>",
+      "effects[S7XVvtgRT8uEP1iw].name": "Protezione dal fuoco",
+      "effects[S7XVvtgRT8uEP1iw].description": "<p>Quando la creatura subisce danni del tipo scelto prima del termine dell'incantesimo, riduce il totale dei danni subiti di [[/r 1d4]]. Una creatura può beneficiare di questo incantesimo solo una volta per turno.</p>",
+      "effects[E8jlVJoTlfjKcz1r].name": "Protezione dai fulmini",
+      "effects[E8jlVJoTlfjKcz1r].description": "<p>Quando la creatura subisce danni del tipo scelto prima del termine dell'incantesimo, riduce il totale dei danni subiti di [[/r 1d4]]. Una creatura può beneficiare di questo incantesimo solo una volta per turno.</p>",
+      "effects[2TZhhhCDUC2pqqNg].name": "Protezione dai danni necrotici",
+      "effects[2TZhhhCDUC2pqqNg].description": "<p>Quando la creatura subisce danni del tipo scelto prima del termine dell'incantesimo, riduce il totale dei danni subiti di [[/r 1d4]]. Una creatura può beneficiare di questo incantesimo solo una volta per turno.</p>",
+      "effects[iR95ZjBkbXXD3Ena].name": "Protezione dai danni perforanti",
+      "effects[iR95ZjBkbXXD3Ena].description": "<p>Quando la creatura subisce danni del tipo scelto prima del termine dell'incantesimo, riduce il totale dei danni subiti di [[/r 1d4]]. Una creatura può beneficiare di questo incantesimo solo una volta per turno.</p>",
+      "effects[KZdzty5DTXdpGukZ].name": "Protezione dal veleno",
+      "effects[KZdzty5DTXdpGukZ].description": "<p>Quando la creatura subisce danni del tipo scelto prima del termine dell'incantesimo, riduce il totale dei danni subiti di [[/r 1d4]]. Una creatura può beneficiare di questo incantesimo solo una volta per turno.</p>",
+      "effects[9EhogBhAM9yIoREK].name": "Protezione dai danni radiosi",
+      "effects[9EhogBhAM9yIoREK].description": "<p>Quando la creatura subisce danni del tipo scelto prima del termine dell'incantesimo, riduce il totale dei danni subiti di [[/r 1d4]]. Una creatura può beneficiare di questo incantesimo solo una volta per turno.</p>",
+      "effects[sBrdZmXfn33LhYwh].name": "Protezione dai danni taglienti",
+      "effects[sBrdZmXfn33LhYwh].description": "<p>Quando la creatura subisce danni del tipo scelto prima del termine dell'incantesimo, riduce il totale dei danni subiti di [[/r 1d4]]. Una creatura può beneficiare di questo incantesimo solo una volta per turno.</p>",
+      "effects[jP1TZyrEYtskdWXf].name": "Protezione dal tuono",
+      "effects[jP1TZyrEYtskdWXf].description": "<p>Quando la creatura subisce danni del tipo scelto prima del termine dell'incantesimo, riduce il totale dei danni subiti di [[/r 1d4]]. Una creatura può beneficiare di questo incantesimo solo una volta per turno.</p>"
+    },
+    "phbsplSacredFlam": {
+      "system.description.value": "<p>Un bagliore simile a una fiamma discende su una creatura entro gittata che l’incantatore è in grado di vedere. Il bersaglio deve superare un tiro salvezza su Destrezza, altrimenti subisce 1d8 danni radiosi. Per questo tiro salvezza, il bersaglio non trae beneficio dalla mezza copertura o dai tre quarti di copertura.</p><p><strong>Trucchetto potenziato.</strong> I danni aumentano di 1d8 quando l’incantatore raggiunge il 5º livello (2d8), l’11º livello (3d8) e il 17º livello (4d8).</p>"
+    },
+    "phbsplShillelagh": {
+      "system.materials.value": "del vischio",
+      "effects[QPsqj6jfS0iXSrTs].name": "Randello incantato (1d8)",
+      "effects[Oy8fnNNzPmehxXio].name": "Randello incantato (1d10)",
+      "effects[advnpQaBnsbuv02y].name": "Randello incantato (1d12)",
+      "effects[X9xoN8qHUiCc4SZR].name": "Randello incantato (2d6)"
+    },
+    "phbsplShockingGr": {
+      "effects[DQCAm67ck1GEKHtE].name": "Folgorato",
+      "effects[DQCAm67ck1GEKHtE].description": "<p>Il bersaglio non può effettuare Attacchi di Opportunità fino all'inizio del suo turno successivo.</p>"
+    },
+    "phbsplSparetheDy": {
+      "effects[4werkFeLTqFwHRIa].name": "Stabilizzato"
+    },
+    "phbsplStarryWisp": {
+      "effects[T9kBIL7LS3j0Upwz].name": "Illuminato",
+      "effects[T9kBIL7LS3j0Upwz].description": "<p>Fino al termine del turno successivo dell'incantatore, emette Luce Fioca in un raggio di 3 metri e non può beneficiare della condizione &amp;Reference[Invisible].</p>"
+    },
+    "phbsplThaumaturg": {
+      "effects[WUkq6HS8v9DK6fQz].name": "Voce rimbombante",
+      "effects[WUkq6HS8v9DK6fQz].description": "<p>La tua voce rimbomba fino a tre volte più forte del normale per 1 minuto. Per la durata dell'incantesimo, hai Vantaggio alle prove di [[/check ability=cha skill=itm]].</p>"
+    },
+    "phbsplTrueStrike": {
+      "system.materials.value": "un'arma in cui si ha competenza del valore di almeno 1 mr",
+      "effects[Zsx8UvC9DmdrA1E1].name": "Arma a distanza"
+    },
+    "phbsplViciousMoc": {
+      "effects[suEeAQQXl0X2JqzF].name": "Beffeggiato",
+      "effects[suEeAQQXl0X2JqzF].description": "<p>Il bersaglio ha Svantaggio al successivo tiro per colpire che effettua prima della fine del suo turno successivo.</p>"
+    }
+  }
+}

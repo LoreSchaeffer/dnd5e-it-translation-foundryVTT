@@ -1,0 +1,52 @@
+{
+  "actors24": {
+    "mmAllosaurus0000": {
+      "name": "Allosauro",
+      "prototypeToken.name": "Allosauro",
+      "items[mmBite0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]].</p>",
+      "items[mmClaws000000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]]. Se il bersaglio è una creatura di taglia Grande o inferiore e il [[lookup @name lowercase]] si è mosso di almeno 9 metri in linea retta verso di esso immediatamente prima di colpirlo, il bersaglio subisce la condizione &amp;Reference[Prone apply=false] e il [[lookup @name lowercase]] può effettuare un attacco [[/item .mmBite0000000000]] contro di esso.</p>"
+    },
+    "mmAnkylosaurus00": {
+      "name": "Anchilosauro",
+      "prototypeToken.name": "Anchilosauro",
+      "items[mmMultiattack000].system.activities.Ms63W7e3Mv2Margn.name": "Utilizzo",
+      "items[mmMultiattack000].system.description.value": "<p>Il [[lookup @name lowercase]] effettua due attacchi [[/item .mmTail0000000000]].</p>",
+      "items[mmTail0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]]. Se il bersaglio è una creatura di taglia Enorme o inferiore, subisce la condizione &amp;Reference[Prone apply=false].</p>"
+    },
+    "mmArchelon000000": {
+      "name": "Archelone",
+      "prototypeToken.name": "Archelone",
+      "items[mmMultiattack000].system.description.value": "<p>Il [[lookup @name lowercase]] effettua due attacchi [[/item .mmBite0000000000]].</p>",
+      "items[mmBite0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]].</p>"
+    },
+    "mmHippopotamus00": {
+      "name": "Ippopotamo",
+      "prototypeToken.name": "Ippopotamo",
+      "items[mmHoldBreath0000].system.description.value": "<p class=\"feature\">Il [[lookup @name lowercase]] può trattenere il respiro per 10 minuti.</p>",
+      "items[mmMultiattack000].system.description.value": "<p>Il [[lookup @name lowercase]] effettua due attacchi [[/item .mmBite0000000000]].</p>",
+      "items[mmBite0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]].</p>"
+    },
+    "mmLion0000000000": {
+      "items[mmMultiattack000].system.description.value": "<p>Il [[lookup @name lowercase]] effettua due attacchi [[/item .mmRend0000000000]]. Può sostituire un attacco con un uso di [[/item .mmRoar0000000000]].</p>",
+      "items[mmRend0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]].</p>",
+      "items[mmRoar0000000000].system.description.value": "<p class=\"feature\"><em>Tiro Salvezza su Saggezza:</em> CD [[lookup @save.dc.value activity=Igeu89TALGlNPXDg]], una creatura entro [[lookup @range.value activity=Igeu89TALGlNPXDg]] metri.</p><p class=\"feature\"><em>Fallimento</em>: Il bersaglio subisce la condizione &amp;Reference[Frightened apply=false] fino all'inizio del turno successivo del [[lookup @name lowercase]].</p>",
+      "items[mmRoar0000000000].effects[jcp949sl7JYRdhdB].description": "<p>Il bersaglio subisce la condizione &amp;Reference[Frightened apply=false] fino all'inizio del turno successivo della creatura attaccante.</p>"
+    },
+    "mmMammoth0000000": {
+      "name": "Mammut",
+      "items[mmMultiattack000].system.description.value": "<p>Il [[lookup @name lowercase]] effettua due attacchi [[/item .mmGore0000000000]].</p>",
+      "items[mmGore0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage extended average]]. Se il bersaglio è una creatura di taglia Enorme o inferiore e il [[lookup @name lowercase]] si è mosso di almeno 6 metri in linea retta verso di esso immediatamente prima di colpirlo, il bersaglio subisce la condizione &amp;Reference[Prone apply=false].</p>"
+    },
+    "mmTriceratops000": {
+      "items[mmMultiattack000].system.description.value": "<p> Il [[lookup @name lowercase]] effettua due attacchi [[/item .mmGore0000000000]].</p>",
+      "items[mmGore0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage extended average]]. Se il bersaglio è una creatura [[lookup @target.affects.special activity=iBenqFiBu40bUxkH]] e il [[lookup @name lowercase]] si è mosso di almeno 6 metri in linea retta verso di esso immediatamente prima di colpirlo, il bersaglio subisce [[/damage 2d8 average type=piercing]] danni aggiuntivi e la condizione &amp;Reference[Prone apply=false].</p>"
+    },
+    "mmTyrannosaurusR": {
+      "name": "Tirannosauro Rex",
+      "items[mmMultiattack000].system.description.value": "<p>Il [[lookup @name lowercase]] effettua un attacco [[/item .mmBite0000000000]] e un attacco [[/item .mmTail0000000000]].</p>",
+      "items[mmBite0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]]. Se il bersaglio è una creatura di taglia Grande o inferiore, subisce la condizione &amp;Reference[Grappled apply=false] (CD [[lookup @skills.ath.passive]] per sfuggire). Finché è Afferrato, il bersaglio subisce la condizione &amp;Reference[Restrained apply=falsse] e non può essere bersaglio della Coda del [[lookup @name lowercase]].</p>",
+      "items[mmBite0000000000].effects[zlY4Bf1g2pEv81sd].description": "<p>Se il bersaglio è una creatura di taglia Grande o inferiore, subisce la condizione &amp;Reference[Grappled apply=false] (CD per sfuggire [[/check ability=str skill=ath format=long]], vedi CD nell'elemento di origine). Finché è Afferrato, il bersaglio subisce la condizione &amp;Reference[Restrained apply=falsse].</p>",
+      "items[mmTail0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]]. Se il bersaglio è una creatura di taglia Enorme o inferiore, subisce la condizione &amp;Reference[Prone apply=false].</p>"
+    }
+  }
+}

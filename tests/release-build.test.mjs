@@ -17,7 +17,9 @@ const RUNTIME_DIRECTORIES = [
 ];
 
 const RUNTIME_SCRIPTS = [
+  "advancement-translation.mjs",
   "dnd-journal-styles.js",
+  "journal-page-translation.mjs",
   "metric-conversion.mjs",
   "section-parser.js",
   "statblock-parser.js"

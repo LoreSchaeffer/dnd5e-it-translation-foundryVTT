@@ -1,0 +1,32 @@
+{
+  "actors24": {
+    "mmBasilisk000000": {
+      "name": "Basilisco",
+      "prototypeToken.name": "Basilisco",
+      "items[mmBite0000000000].system.unidentified.name": "Arma non Identificata",
+      "items[mmPetrifyingGaze].name": "Sguardo Pietrificante",
+      "items[mmPetrifyingGaze].system.description.value": "<p class=\"feature\"><em>Tiro Salvezza su Costituzione:</em> CD [[lookup @save.dc.value activity=mN9aF1WkHQWLIN4B]], ogni [[lookup @target.affects.type activity=mN9aF1WkHQWLIN4B]] in un'area di [[lookup @target.template.size activity=mN9aF1WkHQWLIN4B]] metri a forma di [[lookup @target.template.type capitalize activity=mN9aF1WkHQWLIN4B]]. Se il [[lookup @name lowercase]]{mostro} vede il proprio riflesso nel [[lookup @target.template.type capitalize activity=mN9aF1WkHQWLIN4B]], il [[lookup @name lowercase]]{mostro} deve effettuare questo tiro salvezza. </p><p class=\"feature\"><em>Primo Fallimento:</em> Il bersaglio subisce la condizione &amp;Reference[Restrained apply=false] e ripete il tiro salvezza alla fine del suo prossimo turno se è ancora trattenuto, terminando l'effetto su se stesso se lo supera. </p><p class=\"feature\"><em>Secondo Fallimento:</em> Il bersaglio subisce la condizione &amp;Reference[Petrified apply=false] anziché la condizione Trattenuto.</p>"
+    },
+    "mmMedusa00000000": {
+      "system.traits.languages.custom": "Comune e un'altra lingua",
+      "items[mmMultiattack000].system.description.value": "<p><span style=\"font-family:'Roboto Condensed', sans-serif\">Il </span>[[lookup @name lowercase]]{mostro}<span style=\"font-family:'Roboto Condensed', sans-serif\"> effettua due attacchi </span>[[/item .mmClaw0000000000]]<span style=\"font-family:'Roboto Condensed', sans-serif\"> e un attacco </span>[[/item .mmSnakeHair00000]]<span style=\"font-family:'Roboto Condensed', sans-serif\">, oppure effettua tre attacchi </span>[[/item .mmPoisonRay00000]]<span style=\"font-family:'Roboto Condensed', sans-serif\">.</span></p>",
+      "items[mmPetrifyingGaze].name": "Sguardo Pietrificante",
+      "items[mmPetrifyingGaze].system.description.value": "<p class=\"feature\"><em>Tiro Salvezza su Costituzione:</em> CD [[lookup @save.dc.value activity=mN9aF1WkHQWLIN4B]], ogni [[lookup @target.affects.type activity=mN9aF1WkHQWLIN4B]] in un'area di [[lookup @target.template.size activity=mN9aF1WkHQWLIN4B]] metri a forma di [[lookup @target.template.type capitalize activity=mN9aF1WkHQWLIN4B]]. Se il [[lookup @name lowercase]]{mostro} vede il proprio riflesso nel [[lookup @target.template.type capitalize activity=mN9aF1WkHQWLIN4B]], il [[lookup @name lowercase]]{mostro} deve effettuare questo tiro salvezza. </p><p class=\"feature\"><em>Primo Fallimento:</em> Il bersaglio subisce la condizione &amp;Reference[Restrained apply=false] e ripete il tiro salvezza alla fine del suo prossimo turno se è ancora trattenuto, terminando l'effetto su se stesso se lo supera. </p><p class=\"feature\"><em>Secondo Fallimento:</em> Il bersaglio subisce la condizione &amp;Reference[Petrified apply=false] anziché la condizione Trattenuto.</p>"
+    },
+    "mmGorgon00000000": {
+      "name": "Gorgone",
+      "prototypeToken.name": "Gorgone",
+      "items[mmGore0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage extended average]]. Se il bersaglio è una creatura di taglia Grande o inferiore e il [[lookup @name lowercase]]{mostro} si è mosso di almeno 6 metri direttamente verso di lui immediatamente prima del colpo, il bersaglio subisce la condizione &amp;Reference[Prone apply=false].</p>"
+    },
+    "mmChimera0000000": {
+      "name": "Chimera",
+      "prototypeToken.name": "Chimera",
+      "system.traits.languages.custom": "Comprende il draconico ma non può parlare",
+      "items[mmMultiattack000].system.description.value": "<p>Il [[lookup @name lowercase]]{mostro} effettua un attacco [[/item .mmRam00000000000]], un attacco [[/item .mmBite0000000000]] e un attacco [[/item .mmClaw0000000000]]. Può sostituire l'attacco con Artiglio usando [[/item .mmFireBreath0000]], se disponibile.</p>",
+      "items[mmBite0000000000].system.activities.HN2sfAtHqDMjMLXF.name": "Attacco con Vantaggio",
+      "items[mmBite0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]], oppure [[/damage average activity=HN2sfAtHqDMjMLXF]] danni se il [[lookup @name lowercase]]{mostro} disponeva di vantaggio al tiro per colpire.</p>",
+      "items[mmBite0000000000].system.unidentified.name": "Arma non Identificata",
+      "items[mmRam00000000000].system.description.value": "<p class=\"feature\">[[/attack extended]]. [[/damage average extended]]. Se il bersaglio è una creatura di taglia Media o inferiore, subisce la condizione &amp;Reference[Prone apply=false].</p>"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "classes24": {
+    "phbbrdJackOfAllT": {
+      "system.description.value": "<p>Il personaggio può aggiungere metà del proprio bonus di competenza (arrotondato per difetto) a qualsiasi prova di caratteristica che usi un'abilità in cui non è competente e che non utilizzi altrimenti il suo bonus di competenza.</p><p>Per esempio, se effettua una prova di Forza (Atletica) e non è competente in Atletica, può aggiungere metà del proprio bonus di competenza alla prova.</p><section id=\"secret-su4PzYrZZDdS1qZg\" class=\"secret\"><p><strong>Nota per Foundry</strong></p><p>Questo privilegio include un Effetto Attivo che conferisce automaticamente metà della competenza a tutte le abilità in cui il personaggio non è attualmente competente.</p></section>"
+    },
+    "phbDivineStrike0": {
+      "system.description.value": "<p>Una volta per turno, quando il personaggio colpisce una creatura con un tiro per colpire usando un'arma, può infliggere al bersaglio 1d8 danni necrotici o radianti extra, a sua scelta.</p>"
+    },
+    "phbClcPotentSpel": {
+      "system.description.value": "<p>Il personaggio aggiunge il proprio modificatore di Saggezza ai danni che infligge con qualsiasi trucchetto da chierico.</p>"
+    },
+    "phbclcBlessedStr": {
+      "system.description.value": "<p>Il potere divino pervade il personaggio in battaglia. Ottiene una delle seguenti opzioni a sua scelta. Se ottiene una delle due opzioni da una sottoclasse del chierico in un manuale precedente, usa solo l'opzione scelta per questo privilegio.</p><p>@Embed[Compendium.dnd5e.classes24.Item.phbDivineStrike0 caption=false cite=false nameStyle=inline]{Colpo Divino}</p><p>@Embed[Compendium.dnd5e.classes24.Item.phbClcPotentSpel caption=false cite=false nameStyle=inline]{Incantesimi Potenti}</p>"
+    },
+    "phbDivineOrderPr": {
+      "system.description.value": "<p>Addestrato alla battaglia, il personaggio ottiene competenza nelle armi da guerra e addestramento nelle armature pesanti.</p>"
+    },
+    "phbDivineOrderTh": {
+      "system.description.value": "<p>Il personaggio conosce un trucchetto aggiuntivo dalla @UUID[Compendium.dnd5e.content24.JournalEntry.phbSpells0000000.JournalEntryPage.SkHptN2PTzFGDaEj]{lista degli incantesimi da chierico}. Inoltre, il suo legame mistico con il divino gli conferisce un bonus alle prove di Intelligenza (Arcano o Religione). Il bonus è pari al suo modificatore di Saggezza (minimo +1<span class=\"hide-in-embed\">, attualmente [[lookup @abilities.wis.mod]]</span>).</p>"
+    },
+    "phbclcDivineOrde": {
+      "system.description.value": "<p>Il personaggio si è dedicato a uno dei seguenti ruoli sacri a sua scelta.</p><p>@Embed[Compendium.dnd5e.classes24.Item.phbDivineOrderPr caption=false cite=false nameStyle=inline]{Protettore}</p><p>@Embed[Compendium.dnd5e.classes24.Item.phbDivineOrderTh caption=false cite=false nameStyle=inline]{Taumaturgo}</p>"
+    },
+    "phbclcGreaterDiv": {
+      "system.description.value": "<p>Il personaggio può invocare un intervento divino ancora più potente. Quando usa il privilegio Intervento Divino, può scegliere <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplWish000000]{Desiderio}</em> come incantesimo. Se lo fa, non può usare di nuovo Intervento Divino finché non completa [[/r 2d4]] riposi lunghi.</p><section id=\"secret-LP9WqNdaJevppYeM\" class=\"secret\"><p><strong>Nota per Foundry</strong></p><p>Questo privilegio consuma un utilizzo di Intervento Divino, ma non può ricaricarlo automaticamente dopo il numero di riposi lunghi ottenuto dal tiro.</p></section>"
+    },
+    "phbclcImprovedBl": {
+      "system.description.value": "<p>L'opzione scelta per Colpi Benedetti diventa più potente.</p><p><em><strong>Colpo Divino.</strong></em> I danni extra di Colpo Divino aumentano a 2d8.</p><p><em><strong>Incantesimi Potenti.</strong></em> Quando il personaggio lancia un trucchetto da chierico e infligge danni a una creatura con esso, può infondere vitalità a se stesso o a un'altra creatura entro 18 metri, conferendole un numero di punti ferita temporanei pari al doppio del proprio modificatore di Saggezza.</p>"
+    },
+    "phbclcSearUndead": {
+      "system.description.value": "<p>Ogni volta che usa Scacciare Non Morti, il personaggio può tirare un numero di d8 pari al suo modificatore di Saggezza (minimo 1d8, attualmente [[lookup @abilities.wis.mod]]) e sommare i risultati. Ogni non morto che fallisce il tiro salvezza contro quell'uso di Scacciare Non Morti subisce danni radianti pari al totale. Questi danni non terminano l'effetto di scacciare.</p>"
+    },
+    "phbmnkDeflectEne": {
+      "system.description.value": "<p>Il personaggio può ora usare il privilegio Deviare Attacchi contro attacchi che infliggono qualsiasi tipo di danno, inclusi quelli contundenti, perforanti e taglienti.</p>"
+    },
+    "phbmnkDiscipline": {
+      "system.description.value": "<p>La disciplina fisica e mentale del personaggio gli conferisce competenza in tutti i tiri salvezza.</p><p>Inoltre, ogni volta che fallisce un tiro salvezza, può spendere 1 punto focus per ripeterlo e deve usare il nuovo risultato.</p>"
+    },
+    "phbmnkEmpoweredS": {
+      "system.description.value": "<p>Ogni volta che il personaggio infligge danni con un colpo senz'armi, può scegliere se infliggere danni da forza o del tipo normalmente previsto.</p>"
+    },
+    "phbmnkHeightened": {
+      "system.description.value": "<p>Raffica di Colpi, Difesa Paziente e Passo del Vento ottengono i benefici seguenti.</p><p><em><strong>Raffica di Colpi.</strong></em> Il personaggio può spendere 1 punto focus per usare Raffica di Colpi ed effettuare tre colpi senz'armi anziché due.</p><p>@Embed[Compendium.dnd5e.classes24.Item.phbmnkMonksFocus.Activity.KpoKztsxm5yuJWk6 caption=false cite=false nameStyle=inline]{Difesa Paziente}</p><p>@Embed[Compendium.dnd5e.classes24.Item.phbmnkMonksFocus.Activity.R3sqnBDwAjve0FvW caption=false cite=false nameStyle=inline]{Passo del Vento}</p>"
+    },
+    "phbmnkStunningSt": {
+      "system.description.value": "<p>Una volta per turno, quando colpisce una creatura con un'arma da monaco o un colpo senz'armi, il personaggio può spendere 1 punto focus per tentare un colpo stordente. Il bersaglio deve effettuare un tiro salvezza su Costituzione. Se lo fallisce, subisce la condizione &amp;Reference[Stunned apply=false] fino all'inizio del turno successivo del personaggio. Se lo supera, la sua velocità è dimezzata fino all'inizio di quel turno e il prossimo tiro per colpire effettuato contro di lui prima di allora dispone di vantaggio.</p>"
+    },
+    "phbmnkSuperiorDe": {
+      "system.description.value": "<p>All'inizio del proprio turno, il personaggio può spendere 3 punti focus per proteggersi dai danni per 1 minuto o finché non subisce la condizione &amp;Reference[Incapacitated apply=false]. Per quel periodo dispone di resistenza a tutti i danni tranne quelli da forza.</p>"
+    },
+    "phbmnkUnarmoredM": {
+      "system.description.value": "<p>La velocità del personaggio aumenta di 3 metri mentre non indossa armature e non impugna uno scudo. Questo bonus aumenta quando raggiunge determinati livelli da monaco, come indicato nella tabella dei privilegi del monaco.</p>"
+    },
+    "phbmnkUncannyMet": {
+      "system.description.value": "<p>Quando tira per l'iniziativa, il personaggio può recuperare tutti i punti focus spesi. Quando lo fa, tira il proprio dado di Arti Marziali e recupera un numero di punti ferita pari al suo livello da monaco più il risultato del tiro.</p><p>Una volta usato questo privilegio, non può usarlo di nuovo fino al termine di un riposo lungo.</p>"
+    }
+  }
+}

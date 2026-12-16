@@ -13,6 +13,8 @@ const RUNTIME_DIRECTORIES = Object.freeze([
 ]);
 
 const RUNTIME_SCRIPTS = Object.freeze([
+  "advancement-translation.mjs",
+  "journal-page-translation.mjs",
   "dnd-journal-styles.js",
   "metric-conversion.mjs",
   "section-parser.js",

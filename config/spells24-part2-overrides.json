@@ -1,0 +1,379 @@
+{
+  "spells24": {
+    "phbsplMagicWeapo": {
+      "effects[IMt1nMPrWppyRYMT].name": "Arma Magica +1",
+      "effects[IMt1nMPrWppyRYMT].description": "<p>Fino al termine dell'incantesimo, quell'arma diventa un'arma magica con un bonus di +1 ai tiri per colpire e ai tiri per i danni.</p>",
+      "effects[9zA6SFF8HKk9xNn2].name": "Arma Magica +2",
+      "effects[9zA6SFF8HKk9xNn2].description": "<p>Fino al termine dell'incantesimo, quell'arma diventa un'arma magica con un bonus di +2 ai tiri per colpire e ai tiri per i danni.</p>",
+      "effects[AJQwm1dgXz7D333k].name": "Arma Magica +3",
+      "effects[AJQwm1dgXz7D333k].description": "<p>Fino al termine dell'incantesimo, quell'arma diventa un'arma magica con un bonus di +3 ai tiri per colpire e ai tiri per i danni.</p>"
+    },
+    "phbsplMindSpike0": {
+      "effects[AbNgTsT2gRxwmBpg].name": "Trafitto",
+      "effects[AbNgTsT2gRxwmBpg].description": "<p>Conosci sempre la posizione del bersaglio fino al termine dell'incantesimo, ma solo finché entrambi vi trovate sullo stesso piano di esistenza. Finché possiedi questa conoscenza, il bersaglio non può nascondersi da te e, se ha la condizione &amp;Reference[invisible apply=false], non trae alcun beneficio da tale condizione contro di te.</p>"
+    },
+    "phbsplMirrorImag": {
+      "effects[VUqQIaiZoIzxUdf1].name": "Duplicato A",
+      "effects[XcTQl9DhT9lC3bxI].name": "Duplicato B",
+      "effects[uMsGEsbEZ2hckOKW].name": "Duplicato C"
+    },
+    "phbsplMoonbeam00": {
+      "system.description.value": "<p>Un bagliore argentato di luce pallida forma un cilindro dal raggio di 1,5 metri e dall’altezza di 12 metri, centrato su un punto entro gittata. Fino al termine dell’incantesimo, il cilindro è pervaso da luce fioca e l’incantatore può usare un’azione di Magia nei turni successivi per spostarlo fino a 18 metri.</p><p>Quando il cilindro appare, ogni creatura al suo interno effettua un tiro salvezza su Costituzione. In caso di fallimento, la creatura subisce 2d10 danni radiosi e, se si trova in forma mutata (ad esempio a causa dell’incantesimo <em>Metamorfosi</em>), torna alla sua forma naturale e non può trasformarsi finché non esce dal cilindro. In caso di successo, subisce soltanto metà dei danni. Una creatura effettua questo tiro salvezza anche quando l’area dell’incantesimo si muove nel suo spazio, quando entra nell’area o quando vi termina il turno. Una creatura effettua questo tiro salvezza solo una volta per turno.</p><p><strong>Utilizzo di uno slot incantesimo di livello superiore.</strong> I danni aumentano di 1d10 per ogni slot di livello superiore al 2º.</p>",
+      "system.materials.value": "una foglia di semeluna"
+    },
+    "phbsplPasswithou": {
+      "system.materials.value": "ceneri di vischio bruciato",
+      "effects[MDdoug4Lfu8klZRO].name": "Celato",
+      "effects[MDdoug4Lfu8klZRO].description": "<p>Finché si trovano nell'aura, tu e ogni creatura a tua scelta avete un bonus di +10 alle prove di [[/check ability=dex skill=ste]] e non lasciate tracce.</p>"
+    },
+    "phbPhantasmalFor": {
+      "system.materials.value": "un po' di vello",
+      "system.activities.QCUpctimdMH6E6F8.name": "Danni dell'Allucinazione",
+      "effects[QyPQcXhcl8sTDQ3d].name": "Vedere Illusioni",
+      "effects[QyPQcXhcl8sTDQ3d].description": "<p>Il bersaglio può effettuare un'azione di &amp;Reference[Study]{Studio} per esaminare l'allucinazione con una prova di [[/check ability=int skill=inv]] contro la CD del tuo tiro salvezza dell'incantesimo. Se supera la prova, il bersaglio si rende conto che l'allucinazione è un'illusione e l'incantesimo termina.</p>"
+    },
+    "phbsplPrayerofHe": {
+      "effects[BrBVse9ezicC6IVW].name": "Guarito dalla Preghiera",
+      "effects[BrBVse9ezicC6IVW].description": "<p>Una creatura non può essere nuovamente influenzata dall'incantesimo @UUID[Compendium.dnd5e.spells24.Item.phbsplPrayerofHe] finché non termina un Riposo Lungo.</p>"
+    },
+    "phbsplProtection": {
+      "effects[zTci2V6Iij0r0IIg].name": "Protezione dal Veleno",
+      "effects[zTci2V6Iij0r0IIg].description": "<p><span style=\"font-family:Signika, sans-serif\">Per la durata dell'incantesimo, il bersaglio ha Vantaggio ai tiri salvezza per evitare o terminare la condizione Avvelenato e ha Resistenza ai danni da veleno.</span></p>"
+    },
+    "phbsplRayofEnfee": {
+      "effects[yril8uhQgO1dR507].name": "Breve Affaticamento",
+      "effects[yril8uhQgO1dR507].description": "<p>Il bersaglio ha Svantaggio al prossimo tiro per colpire che effettua fino all'inizio del tuo turno successivo.</p>",
+      "effects[uaHZaHEalgWa6eoC].name": "Spossato",
+      "effects[uaHZaHEalgWa6eoC].description": "<p>Il bersaglio ha Svantaggio alle Prove D20 basate su Forza per la durata dell'incantesimo. Durante tale periodo, sottrae inoltre 1d8 da tutti i suoi tiri per i danni. Il bersaglio ripete il tiro salvezza [[/save ability=con]] alla fine di ogni suo turno, ponendo fine all'incantesimo in caso di successo.</p>"
+    },
+    "phbsplRopeTrick0": {
+      "system.materials.value": "un pezzo di corda"
+    },
+    "phbsplSeeInvisib": {
+      "system.materials.value": "un pizzico di talco"
+    },
+    "phbsplShatter000": {
+      "system.description.value": "<p>Un rumore assordante esplode da un punto a scelta dell’incantatore entro gittata. Ogni creatura all’interno di una sfera di 3 metri di raggio centrata su quel punto effettua un tiro salvezza su Costituzione. In caso di fallimento, subisce 3d8 danni da tuono, oppure la metà in caso di successo. Un costrutto ha svantaggio a questo tiro salvezza.</p><p>Anche un oggetto non magico che non sia indossato o trasportato subisce i danni se si trova nell’area dell’incantesimo.</p><p><strong>Utilizzo di uno slot incantesimo di livello superiore.</strong> I danni aumentano di 1d8 per ogni slot di livello superiore al 2º.</p>",
+      "system.materials.value": "una scheggia di mica"
+    },
+    "phbsplShiningSmi": {
+      "effects[pBjrcT286iCAQrjm].name": "Splendente",
+      "effects[pBjrcT286iCAQrjm].description": "<p>Fino al termine dell'incantesimo, il bersaglio emana &amp;Reference[BrightLight] in un raggio di 1,5 metri, i tiri per colpire contro di esso hanno Vantaggio e non può trarre beneficio dalla condizione &amp;Reference[Invisible].</p>"
+    },
+    "phbsplSpiderClim": {
+      "system.materials.value": "una goccia di bitume e un ragno"
+    },
+    "phbsplSpikeGrowt": {
+      "system.materials.value": "sette spine"
+    },
+    "phbsplSuggestion": {
+      "system.materials.value": "una goccia di miele",
+      "effects[aXT1HK2a1XbyabMK].name": "Sotto Suggestione",
+      "effects[aXT1HK2a1XbyabMK].description": "<p>Il bersaglio Affascinato segue la suggestione al meglio delle sue capacità. L'attività suggerita può continuare per l'intera durata dell'incantesimo, ma se può essere completata in un tempo inferiore, l'incantesimo termina per il bersaglio al suo completamento.</p>"
+    },
+    "phbsplWardingBon": {
+      "system.materials.value": "un paio di anelli di platino del valore di almeno 50 mo ciascuno, che tu e il bersaglio dovete indossare per la durata dell'incantesimo",
+      "effects[HRfwqQtKmhNzaGX8].name": "Vincolato",
+      "effects[HRfwqQtKmhNzaGX8].description": "<p>Mentre il bersaglio si trova entro 18 metri da te, ottiene un bonus di +1 alla CA e ai tiri salvezza e ha Resistenza a tutti i danni. Inoltre, ogni volta che subisce danni, subisci la stessa quantità di danni.</p><p>L'incantesimo termina se scendi a 0 Punti Ferita o se tu e il bersaglio vi trovate a più di 18 metri di distanza. Termina inoltre se l'incantesimo viene lanciato di nuovo su una delle due creature collegate.</p>"
+    },
+    "phbsplWeb0000000": {
+      "system.materials.value": "un po' di ragnatela"
+    },
+    "phbsplZoneofTrut": {
+      "effects[BgkyT4A5qyArRveO].name": "Impossibilitato a Mentire",
+      "effects[BgkyT4A5qyArRveO].description": "<p>In caso di fallimento, una creatura non può pronunciare una menzogna deliberata finché si trova nel raggio. Sai se una creatura supera o fallisce questo tiro salvezza.</p><p>Una creatura influenzata è consapevole dell'incantesimo e può evitare di rispondere alle domande a cui normalmente risponderebbe con una menzogna. Tale creatura può essere evasiva, ma deve dire la verità.</p>"
+    },
+    "phbsplAnimateDea": {
+      "system.materials.value": "una goccia di sangue, un pezzo di carne e un pizzico di polvere d'ossa",
+      "system.activities.dnd5eactivity000.profiles[l3jb6CSvoMCwcgt6].name": "Scheletro (ossa)",
+      "system.activities.dnd5eactivity000.profiles[pZwDbNd78btaIk1A].name": "Zombi (cadavere)"
+    },
+    "phbsplBeaconofHo": {
+      "effects[5fziLN2CaamManlf].description": "<p>Il bersaglio ha Vantaggio ai tiri salvezza su Saggezza e ai tiri salvezza contro morte, e recupera il numero massimo di Punti Ferita possibile da qualsiasi guarigione.</p>"
+    },
+    "phbsplBestowCurs": {
+      "system.description.value": "<p>L'incantatore tocca una creatura, che deve superare un tiro salvezza su Saggezza o essere maledetta per la durata dell'incantesimo. Finché la maledizione persiste, il bersaglio subisce uno dei seguenti effetti a scelta dell'incantatore:</p><ul><li>L'incantatore sceglie una caratteristica. Il bersaglio ha svantaggio alle prove di caratteristica e ai tiri salvezza basati su quella caratteristica (attività <strong>Maledire Caratteristica</strong>).</li><li>Il bersaglio ha svantaggio ai tiri per colpire contro l'incantatore (attività <strong>Maledire Attacchi</strong>).</li><li>In combattimento, il bersaglio deve superare un tiro salvezza su Saggezza all'inizio di ogni suo turno o sarà costretto a effettuare l'azione &amp;Reference[Dodge] in quel turno (attività <strong>Maledire Azioni</strong>).</li><li>Se l'incantatore infligge danni al bersaglio con un tiro per colpire o un incantesimo, il bersaglio subisce 1d8 danni necrotici aggiuntivi (attività <strong>Maledire Resilienza</strong>).</li></ul><p><strong>Utilizzo di uno slot incantesimo di livello superiore.</strong> Se l'incantesimo viene lanciato usando uno slot di 4º livello, l'incantatore può mantenere la concentrazione fino a un massimo di 10 minuti. Con uno slot di 5º livello o superiore, l'incantesimo non richiede concentrazione e la durata diventa di 8 ore (slot di 5º–6º livello) o 24 ore (slot di 7º–8º livello). Con uno slot di 9º livello, l'incantesimo dura finché non viene dissolto.</p>",
+      "system.activities.PYFPZ4aLWjKJ1tLZ.name": "Maledire Caratteristica",
+      "system.activities.azVyTkiGPeIqMzxu.name": "Maledire Attacchi",
+      "system.activities.nWXSXy8ybiVolvEP.name": "Maledire Azioni",
+      "system.activities.fkQUKM8bxHgAUcg5.name": "Maledire Resilienza",
+      "effects[2Xjz5PKhyDferpZ7].description": "<p>Il bersaglio ha Svantaggio alle prove di caratteristica e ai tiri salvezza effettuati con la caratteristica scelta.</p>",
+      "effects[BXWN6AGeNbxrRBUZ].description": "<p>Il bersaglio ha Svantaggio alle prove di caratteristica e ai tiri salvezza effettuati con la caratteristica scelta.</p>",
+      "effects[pG5HdDpW8VELR1O3].description": "<p>Il bersaglio ha Svantaggio alle prove di caratteristica e ai tiri salvezza effettuati con la caratteristica scelta.</p>",
+      "effects[eA7PgIuucNGqZ1AS].description": "<p>Il bersaglio ha Svantaggio alle prove di caratteristica e ai tiri salvezza effettuati con la caratteristica scelta.</p>",
+      "effects[m5aRx9iXnJi2WWPU].description": "<p>Il bersaglio ha Svantaggio alle prove di caratteristica e ai tiri salvezza effettuati con la caratteristica scelta.</p>",
+      "effects[qLBTtRHOpGfv4IAb].description": "<p>Il bersaglio ha Svantaggio alle prove di caratteristica e ai tiri salvezza effettuati con la caratteristica scelta.</p>",
+      "effects[u7Yc7mxHYPDvipS1].description": "<p>Il bersaglio ha Svantaggio ai tiri per colpire contro di te.</p>",
+      "effects[T3x6XvQbSkg6kW6u].description": "<p>In combattimento, il bersaglio deve superare un [[/save ability=wis dc=@attributes.spell.dc format=long]] all'inizio di ogni suo turno o essere costretto a effettuare l'azione &amp;Reference[Dodge] in quel turno.</p>",
+      "effects[DRsQi8p3Zvhte2G0].description": "<p>Se infliggi danni al bersaglio con un tiro per colpire o un incantesimo, il bersaglio subisce [[/damage 1d8 type=necrotic]] danni aggiuntivi.</p>"
+    },
+    "phbsplBlink00000": {
+      "system.description.value": "<p>L'incantatore [[/r 1d6]]{tira 1d6} alla fine di ogni suo turno per la durata dell'incantesimo. Con un risultato di 4–6, l'incantatore svanisce dal piano di esistenza in cui si trova per riapparire sul Piano Etereo (l'incantesimo termina immediatamente se l'incantatore si trova già su quel piano). Mentre si trova sul Piano Etereo, l'incantatore può percepire il piano da cui proviene, che è proiettato in scala di grigi ed è visibile solo fino a una distanza di 18 metri. Può influenzare ed essere influenzato solo dalle creature che si trovano sul Piano Etereo, e le creature che si trovano sull'altro piano non possono percepirlo a meno che non abbiano una capacità speciale che consenta loro di percepire le cose sul Piano Etereo.</p><p>L'incantatore fa ritorno sull'altro piano all'inizio del suo turno successivo e al termine dell'incantesimo se si trova sul Piano Etereo, tornando in uno spazio libero a propria scelta che è in grado di vedere entro 3 metri dallo spazio che ha abbandonato. Se nessuno spazio libero è disponibile entro quella distanza, l'incantatore appare nello spazio libero più vicino.</p>",
+      "effects[La5ofK0TnPSTL3iq].name": "Etereo"
+    },
+    "phbsplClairvoyan": {
+      "system.materials.value": "un focus del valore di almeno 100 mo, costituito da un corno ingioiellato per l'udito o da un occhio di vetro per la vista"
+    },
+    "phbsplConjureAni": {
+      "system.description.value": "<p>L’incantatore evoca degli spiriti della natura che appaiono come un branco di taglia Grande composto da animali spettrali e intangibili in uno spazio libero entro gittata che l’incantatore è in grado di vedere. Il branco permane per la durata dell’incantesimo e l’incantatore può scegliere la forma animale assunta dagli spiriti, per esempio lupi, serpenti o uccelli.</p><p>Mentre si trova entro 1,5 metri dal branco, l’incantatore dispone di vantaggio ai tiri salvezza su Forza e, quando si muove nel proprio turno, può spostare anche il branco fino a 9 metri in uno spazio libero che è in grado di vedere.</p><p>Ogni volta che il branco si muove entro 3 metri da una creatura che l’incantatore è in grado di vedere, e ogni volta che una creatura che l’incantatore è in grado di vedere entra in uno spazio entro 3 metri dal branco o vi termina il suo turno, l’incantatore può costringerla a effettuare un tiro salvezza su Destrezza. In caso di fallimento, la creatura subisce 3d10 danni taglienti. Una creatura effettua questo tiro salvezza solo una volta per turno.</p><p><strong>Utilizzo di uno slot incantesimo di livello superiore.</strong> I danni aumentano di 1d10 per ogni slot di livello superiore al 3º.</p>"
+    },
+    "phbsplFear000000": {
+      "system.materials.value": "una piuma bianca",
+      "effects[ijiWLu6EJZmEJPOZ].description": "<p>Una creatura &amp;Reference[frightened apply=false] effettua l'azione &amp;Reference[dash] e si allontana da te lungo il percorso più sicuro in ognuno dei suoi turni, a meno che non ci sia alcun luogo in cui muoversi. Se la creatura termina il proprio turno in uno spazio da cui non ha linea di visuale su di te, effettua un tiro salvezza [[/save ability=wis]]. In caso di successo, l'incantesimo termina su quella creatura.</p>"
+    },
+    "phbsplFireball00": {
+      "system.description.value": "<p>Una scia di luce brillante parte dall'incantatore e sfreccia fino a un punto a sua scelta entro gittata, provocando un'esplosione infuocata con un profondo boato. [[lookup @labels.description.affects capitalize]] all'interno di una [[lookup @labels.description.template]] centrata su quel punto deve effettuare un tiro salvezza su Destrezza, subendo 8d6 danni da fuoco in caso di fallimento, o la metà dei danni in caso di successo.</p><p>Gli oggetti infiammabili nell'area che non sono indossati o trasportati iniziano a bruciare.</p><p><strong>Utilizzo di uno slot incantesimo di livello superiore.</strong> I danni aumentano di 1d6 per ogni slot di livello superiore al 3º.</p>",
+      "system.materials.value": "una pallina di guano di pipistrello e zolfo"
+    },
+    "phbsplFly0000000": {
+      "system.materials.value": "una piuma",
+      "effects[EHFLuTHqI6cXn1zb].name": "Volo"
+    },
+    "phbsplGaseousFor": {
+      "system.materials.value": "un pezzetto di garza",
+      "effects[QeYsfnjEj2T9A3C8].description": "<p>L'unico metodo di movimento del bersaglio è una Velocità di Volare di 3 metri e può fluttuare. Il bersaglio può entrare nello spazio di un'altra creatura e occuparlo. Il bersaglio ha Resistenza ai danni contundenti, perforanti e taglienti, ha Immunità alla condizione &amp;Reference[prone apply=false] e ha Vantaggio ai tiri salvezza su Forza, Destrezza e Costituzione. Il bersaglio può passare attraverso aperture strette, ma tratta i liquidi come se fossero superfici solide.</p><p>Il bersaglio non può parlare né manipolare oggetti, e gli oggetti che stava trasportando o impugnando non possono essere lasciati cadere, usati o usati per qualsiasi altra interazione. Infine, il bersaglio non può attaccare né lanciare incantesimi.</p>"
+    },
+    "phbsplGlyphofWar": {
+      "system.description.value": "<p>L’incantatore traccia un glifo da cui, in seguito, si sprigionerà un effetto magico. Il glifo può essere tracciato su una superficie (come un tavolo o una sezione di pavimento) oppure, per nasconderlo, all’interno di un oggetto che può essere chiuso (come un libro o un forziere). Il glifo può coprire un’area massima di 3 metri di diametro. Se la superficie o l’oggetto viene spostato per più di 3 metri dal punto in cui l’incantesimo è stato lanciato, il glifo si infrange e l’incantesimo termina senza essere innescato.</p><p>Il glifo è quasi impercettibile e richiede una prova di [[/check ability=wis skill=prc dc=@attributes.spell.dc]] per essere individuato.</p><p>Quando l’incantatore traccia il glifo, ne programma l’innesco e sceglie se si tratta di una runa esplosiva o di un glifo magico, come descritto di seguito.</p><p><strong>Programmare l’innesco.</strong> L’incantatore decide cosa innesca il glifo al momento del lancio. Per i glifi tracciati su una superficie, gli inneschi più comuni includono toccare o calpestare il glifo, rimuovere un oggetto che lo copre o avvicinarsi entro una certa distanza. Per i glifi tracciati all’interno di un oggetto, gli inneschi più comuni includono aprire l’oggetto o vedere il glifo. Una volta innescato, l’incantesimo termina.</p><p>L’incantatore può perfezionare l’innesco affinché venga attivato solo da creature di un certo tipo (ad esempio, aberrazioni) oppure può impostare condizioni che impediscono l’attivazione, come pronunciare una parola d’ordine.</p><p><strong>Runa esplosiva.</strong> Quando attivato, il glifo esplode in una sfera di energia magica con raggio di 6 metri centrata su di esso. Ogni creatura nell’area effettua un [[/save ability=dex dc=@attributes.spell.dc]] tiro salvezza su Destrezza. In caso di fallimento, la creatura subisce 5d8 danni da [[/damage (@item.level + 2)d8 type=acid]]{acido}, [[/damage (@item.level + 2)d8 type=acid]]{freddo}, [[/damage (@item.level + 2)d8 type=acid]]{fuoco}, [[/damage (@item.level + 2)d8 type=acid]]{fulmine} o [[/damage (@item.level + 2)d8 type=acid]]{tuono} (a scelta dell’incantatore al momento della creazione del glifo); in caso di successo, subisce la metà dei danni.</p><p><strong>Glifo magico.</strong> L’incantatore può custodire un incantesimo preparato di 3º livello o inferiore all’interno del glifo lanciandolo come parte della sua creazione. L’incantesimo deve avere come bersaglio una singola creatura o un’area. L’incantesimo custodito non ha effetto immediato.</p><p>Quando il glifo viene innescato, l’incantesimo custodito si attiva. Se l’incantesimo ha un bersaglio, questo è la creatura che ha attivato il glifo; se influenza un’area, l’area è centrata su quella creatura. Se l’incantesimo evoca creature ostili o crea oggetti o trappole dannose, essi appaiono nel punto più vicino possibile all’intruso e lo attaccano. Se l’incantesimo richiede concentrazione, dura per l’intera sua durata.</p><p><strong>Utilizzo di uno slot incantesimo di livello superiore.</strong> I danni di una runa esplosiva aumentano di 1d8 per ogni slot di livello superiore al 3º. Se viene creato un glifo magico, l’incantatore può custodirvi un incantesimo di livello pari o inferiore a quello dello slot usato per <em>Glifo di Interdizione</em>.</p><section class=\"secret\" id=\"secret-S9SAlMniIN14fjKi\"><p><strong>Nota Foundry</strong></p><p>L'attività <strong>Runa Esplosiva</strong> consente di scegliere il tipo di danno nella finestra di dialogo del tiro.</p></section>",
+      "system.materials.value": "polvere di diamante del valore di almeno 200 mo, che l'incantesimo consuma",
+      "system.activities.dnd5eactivity000.name": "Glifo Magico",
+      "system.activities.dnd5eactivity100.name": "Runa Esplosiva"
+    },
+    "phbsplHaste00000": {
+      "system.materials.value": "un ricciolo di radice di liquirizia",
+      "system.activities.rBQrZnq7cHkSUAK9.name": "Applica Letargia",
+      "effects[NEFWcyysYgsE6de3].name": "Velocizzato",
+      "effects[NEFWcyysYgsE6de3].description": "<p>Fino al termine dell'incantesimo, la Velocità del bersaglio è raddoppiata, ottiene un bonus di +2 alla Classe Armatura, ha Vantaggio ai tiri salvezza su Destrezza e ottiene un'azione aggiuntiva in ciascuno dei suoi turni. Questa azione può essere usata solo per effettuare l'azione di Attacco (un solo attacco), Scatto, Disimpegno, Nascondersi o Utilizzare.</p><p>Quando l'incantesimo termina, il bersaglio è Incapacitato e ha una Velocità di 0 fino alla fine del suo turno successivo, mentre un'@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplHaste00000.ActiveEffect.S5XcFawnnNHO8bUr]{ondata di letargia} lo travolge.</p>",
+      "effects[S5XcFawnnNHO8bUr].name": "Letargia",
+      "effects[S5XcFawnnNHO8bUr].description": "<p>Quando l'incantesimo termina, il bersaglio è &amp;Reference[incapacitated apply=false] e ha una Velocità di 0 fino alla fine del suo turno successivo, mentre un'ondata di letargia lo travolge.</p>"
+    },
+    "phbsplHypnoticPa": {
+      "system.materials.value": "un pizzico di coriandoli",
+      "effects[mjAs8ssQlgp0AQOp].name": "Ipnotizzato",
+      "effects[mjAs8ssQlgp0AQOp].description": "<p>Mentre è &amp;Reference[charmed apply=false], la creatura ha la condizione &amp;Reference[incapacitated apply=false] e una Velocità di 0.</p><p>L'incantesimo termina per una creatura influenzata se subisce danni o se qualcun altro usa un'azione per scuoterla dal suo stupore.</p>"
+    },
+    "phbsplLightningB": {
+      "system.description.value": "<p>Un fulmine parte dall’incantatore in una direzione a sua scelta, formando una linea lunga 30 metri e larga 1,5 metri. Ogni creatura sulla linea effettua un tiro salvezza su Destrezza; se fallisce, subisce 8d6 danni da fulmine, mentre se supera il tiro subisce soltanto la metà dei danni.</p><p><strong>Utilizzo di uno slot incantesimo di livello superiore.</strong> I danni aumentano di 1d6 per ogni slot di livello superiore al 3º.</p>",
+      "system.materials.value": "un po' di pelliccia e una verga di cristallo"
+    },
+    "phbsplMagicCircl": {
+      "system.materials.value": "sale e polvere d'argento del valore di almeno 100 mo, che l'incantesimo consuma"
+    },
+    "phbsplMajorImage": {
+      "system.materials.value": "un po' di vello"
+    },
+    "phbsplNondetecti": {
+      "system.materials.value": "un pizzico di polvere di diamante del valore di almeno 25 mo, che l'incantesimo consuma",
+      "effects[usz9yzOPHV4Nb93D].name": "Nascosto alla Divinazione"
+    },
+    "phbsplPhantomSte": {
+      "system.description.value": "<p>Una creatura di taglia Grande, quasi reale e simile a un @UUID[Compendium.dnd5e.actors24.Actor.phbsumPhantomSte]{cavallo}, compare sul terreno in uno spazio libero entro gittata a scelta dell’incantatore. L’incantatore sceglie l’aspetto della creatura, che è dotata di sella, morso e briglie. Qualsiasi equipaggiamento creato dall’incantesimo svanisce in uno sbuffo di fumo se trasportato a più di 3 metri dal destriero.</p><p>Per la durata dell’incantesimo, l’incantatore o una creatura a sua scelta può cavalcare il destriero, che usa la scheda delle statistiche del <strong>@UUID[Compendium.dnd5e.actors24.Actor.mmRidingHorse000]{Cavallo da galoppo}</strong> (vedi appendice B), ma ha una velocità di 30 metri e può percorrere 19,5 chilometri in un’ora. Al termine dell’incantesimo, la cavalcatura svanisce gradualmente, dando al suo cavaliere 1 minuto per smontare. L’incantesimo termina in anticipo se la cavalcatura subisce danni.</p>"
+    },
+    "phbsplPlantGrowt": {
+      "system.activities.dnd5eactivity000.name": "Groviglio",
+      "system.activities.IrJvud8Qz62PeeIQ.name": "Fertilità"
+    },
+    "phbProtectionFro": {
+      "effects[RrJ5b1A9TghFe5QK].name": "Protezione dall'Acido",
+      "effects[xDm8bqlMGiPq7nlt].name": "Protezione dal Freddo",
+      "effects[DsflUNYKqETaLgxG].name": "Protezione dal Fuoco",
+      "effects[0ODEqmz3M45lwd8q].name": "Protezione dal Fulmine",
+      "effects[M13rFIPjAIMwKzQp].name": "Protezione dal Tuono"
+    },
+    "phbsplRevivify00": {
+      "system.materials.value": "un diamante del valore di almeno 300 mo, che l'incantesimo consuma"
+    },
+    "phbsplSending000": {
+      "system.materials.value": "un filo di rame"
+    },
+    "phbsplSleetStorm": {
+      "system.materials.value": "un ombrello in miniatura"
+    },
+    "phbsplSlow000000": {
+      "system.description.value": "<p>L'incantatore altera il tempo intorno a un massimo di sei creature a sua scelta all'interno di un cubo con spigolo di 12 metri entro gittata. Ogni bersaglio deve superare un tiro salvezza su Saggezza, altrimenti è influenzato da questo incantesimo per tutta la sua durata.</p><p>Un bersaglio influenzato subisce una penalità di −2 alla CA e ai tiri salvezza su Destrezza, non può effettuare reazioni e la sua velocità è dimezzata. Quando è il suo turno, può effettuare un'azione o un'azione bonus, non entrambe. Inoltre, se sceglie di eseguire l'azione di Attacco, può sferrare un solo attacco. Se lancia un incantesimo con una componente somatica, ha una probabilità del [[/r 1d100cs&gt;25#Spell cast successfully on 1]]{25 percento} di fallire, poiché effettua troppo lentamente i movimenti necessari al lancio.</p><p>Inoltre, ripeterà il tiro salvezza alla fine di ogni suo turno. Se lo supera, l'incantesimo svanisce.</p><section class=\"secret\" id=\"secret-2RobIVhv3tn7gmU7\"><p><strong>Nota Foundry</strong></p><p>Il tiro inline qui sopra restituirà 1 se ha successo o 0 se fallisce.</p></section>",
+      "system.materials.value": "una goccia di melassa",
+      "effects[z1lkguBohjqXRSHm].description": "<p>La Velocità di un bersaglio influenzato è dimezzata, subisce una penalità di −2 alla CA e ai tiri salvezza su Destrezza e non può effettuare Reazioni. Nei suoi turni può effettuare un'azione o un'Azione Bonus, non entrambe, e può compiere un solo attacco se effettua l'azione di Attacco. Se lancia un incantesimo con una componente Somatica, c'è una probabilità del [[/r 1d100cs&gt;25#Spell cast successfully on 1]]{25 percento} che l'incantesimo fallisca perché il bersaglio compie i gesti dell'incantesimo troppo lentamente.</p><p>Un bersaglio influenzato ripete il tiro salvezza [[/save ability=wis]] alla fine di ogni suo turno, ponendo fine all'incantesimo su sé stesso in caso di successo.</p>"
+    },
+    "phbsplSpeakwithD": {
+      "system.materials.value": "incenso acceso"
+    },
+    "phbsplSpeakwithP": {
+      "effects[cByepuCx1dcWTEa7].name": "Parlare con i Vegetali"
+    },
+    "phbsplSpiritGuar": {
+      "system.description.value": "<p>Degli spiriti protettori fluttuano attorno all’incantatore in un’emanazione di 4,5 metri per la durata dell’incantesimo. Se l’incantatore è buono o neutrale, la loro forma spettrale appare angelica o fatata (a sua scelta); se è malvagio, appare immonda.</p><p>Quando l’incantatore lancia questo incantesimo, può indicare le creature che non ne saranno influenzate. La velocità di ogni altra creatura all’interno dell’emanazione è dimezzata e, ogni volta che l’emanazione entra nello spazio di una creatura, o una creatura entra nell’emanazione o vi termina il proprio turno, essa deve effettuare un tiro salvezza su Saggezza. Se fallisce, subisce 3d8 danni radiosi (se l’incantatore è buono o neutrale) o 3d8 danni necrotici (se è malvagio); se supera il tiro, subisce la metà dei danni. Una creatura effettua questo tiro salvezza solo una volta per turno.</p><p><strong>Utilizzo di uno slot incantesimo di livello superiore.</strong> I danni aumentano di 1d8 per ogni slot di livello superiore al 3º.</p>",
+      "system.materials.value": "una pergamena di preghiera",
+      "system.activities.dnd5eactivity000.name": "Lancia e Tiro Salvezza",
+      "effects[Q3CLqX7crfusAxkj].name": "Velocità Dimezzata",
+      "effects[Q3CLqX7crfusAxkj].description": "<p>La velocità della creatura è dimezzata mentre si trova all'interno dell'Emanazione.</p>"
+    },
+    "phbsplStinkingCl": {
+      "system.materials.value": "un uovo marcio",
+      "system.activities.dnd5eactivity000.name": "Tiro Salvezza di Inizio Turno",
+      "system.activities.b4WUwQ8fDL83FwYC.name": "Crea Nube",
+      "effects[gFid0DG5HydORpr3].name": "Veleno Maleodorante",
+      "effects[gFid0DG5HydORpr3].description": "<p>Mentre è &amp;Reference[poisoned apply=false] in questo modo, la creatura non può effettuare un'azione o un'Azione Bonus.</p>"
+    },
+    "phbsplLeomundsTi": {
+      "system.materials.value": "una perla di cristallo"
+    },
+    "phbsplTongues000": {
+      "system.materials.value": "una ziggurat in miniatura",
+      "effects[bmESvtHHL0Su7gn4].name": "Comunicazione Universale"
+    },
+    "phbsplWaterBreat": {
+      "system.materials.value": "una corta canna"
+    },
+    "phbsplWaterWalk0": {
+      "system.materials.value": "un pezzo di sughero",
+      "effects[WAJx0fqTCcBPRDUJ].description": "<p>Un bersaglio influenzato deve effettuare un'Azione Bonus per passare dalla superficie del liquido al suo interno e viceversa, ma se cade nel liquido attraversa la superficie e finisce nel liquido sottostante.</p>"
+    },
+    "phbsplWindWall00": {
+      "system.materials.value": "un ventaglio e una piuma",
+      "system.activities.dnd5eactivity000.name": "Crea Muro Singolo",
+      "system.activities.H2KvnEEAgoE3YeK5.name": "Crea Muro Segmentato"
+    },
+    "phbsplArcaneEye0": {
+      "system.materials.value": "un po' di pelo di pipistrello"
+    },
+    "phbsplAuraofLife": {
+      "system.activities.dnd5eactivity000.name": "Crea Aura"
+    },
+    "phbsplBanishment": {
+      "system.materials.value": "un pentacolo",
+      "effects[nwne4bDtD4pSWWPM].description": "<p>Mentre si trova lì, il bersaglio ha la condizione &amp;Reference[Incapacitated apply=false]. Quando l'incantesimo termina, il bersaglio riappare nello spazio che ha lasciato o nello spazio libero più vicino se quello spazio è occupato.</p><p>Se il bersaglio è un'Aberrazione, un Celestiale, un Elementale, un Folletto o un Immondo, non ritorna se l'incantesimo dura per 1 minuto. Il bersaglio viene invece trasportato in un luogo casuale su un piano (a scelta del DM) associato al suo tipo di creatura.</p>"
+    },
+    "phbsplEvardsBlac": {
+      "system.materials.value": "un tentacolo",
+      "effects[NDytclFrNmC418CS].description": "<p>Una creatura &amp;Reference[Restrained apply=false] può effettuare un'azione per compiere una prova di [[/check ability=str skill=ath dc=@attributes.spell.dc]] contro la CD del tuo tiro salvezza dell'incantesimo, ponendo fine alla condizione su sé stessa in caso di successo.</p>"
+    },
+    "phbsplBlight0000": {
+      "system.description.value": "<p>Una creatura entro gittata che l’incantatore è in grado di vedere effettua un tiro salvezza su Costituzione, subendo 8d8 danni necrotici in caso di fallimento o la metà in caso di successo. Una creatura Vegetale fallisce automaticamente il tiro salvezza.</p><p>In alternativa, l’incantatore può bersagliare un vegetale non magico che non sia una creatura, come un albero o un arbusto. Il vegetale non effettua alcun tiro salvezza: semplicemente appassisce e muore.</p><p><strong>Utilizzo di uno slot incantesimo di livello superiore.</strong> I danni aumentano di 1d8 per ogni slot di livello superiore al 4º.</p>"
+    },
+    "phbsplCharmMonst": {
+      "effects[CB1jIPB4yINOpjQX].description": "<p>Il bersaglio ha la condizione &amp;Reference[Charmed apply=false] fino al termine dell'incantesimo o finché tu o i tuoi alleati non gli infliggete danni. La creatura Affascinata è Amichevole nei tuoi confronti. Quando l'incantesimo termina, il bersaglio sa di essere stato Affascinato da te.</p>"
+    },
+    "phbsplCompulsion": {
+      "effects[VMGUJweP1J6ZQUsG].description": "<p>Puoi effettuare un'Azione Bonus per indicare una direzione orizzontale rispetto a te. Ogni bersaglio &amp;Reference[Charmed apply=false] deve usare quanto più movimento possibile per muoversi in quella direzione nel suo turno successivo, seguendo il percorso più sicuro. Dopo essersi mosso in questo modo, un bersaglio ripete il tiro salvezza [[/save ability=wis]], ponendo fine all'incantesimo su sé stesso in caso di successo.</p>"
+    },
+    "phbsplConfusion0": {
+      "system.materials.value": "tre gusci di noce",
+      "effects[VxmsgUz9OIUet6WC].description": "<p>Il bersaglio non può effettuare Azioni Bonus né Reazioni e deve tirare 1d10 all'inizio di ogni suo turno per determinare il proprio comportamento per quel turno, consultando la tabella sottostante.</p><p>@Embed[Compendium.dnd5e.tables24.RollTable.phbsplConfusionB rollable cite=false classes=\"caption-top\"]{Comportamento per il Turno}</p><p>Alla fine di ogni suo turno, un bersaglio influenzato ripete il tiro salvezza [[/save ability=wis]], ponendo fine all'incantesimo su sé stesso in caso di successo.</p>"
+    },
+    "phbsplConjureMin": {
+      "system.activities.dnd5eactivity000.name": "Danni Bonus agli Attacchi"
+    },
+    "phbsplConjureWoo": {
+      "system.description.value": "<p>L’incantatore evoca degli spiriti della natura che gli fluttuano attorno in un’emanazione di 3 metri per la durata dell’incantesimo. Ogni volta che l’emanazione entra nello spazio di una creatura che l’incantatore è in grado di vedere, e ogni volta che una creatura che l’incantatore è in grado di vedere entra nell’emanazione o vi termina il suo turno, l’incantatore può costringerla a effettuare un tiro salvezza su Saggezza. In caso di fallimento, la creatura subisce 5d8 danni da forza, o la metà dei danni in caso di successo. Una creatura effettua questo tiro salvezza solo una volta per turno.</p><p>Inoltre, per la durata dell’incantesimo, l’incantatore può effettuare l’azione &amp;Reference[Disengage] come azione bonus.</p><p><strong>Utilizzo di uno slot incantesimo di livello superiore.</strong> I danni aumentano di 1d8 per ogni slot di livello superiore al 4º.</p>",
+      "system.activities.UkXLSgFbCBI9CHMf.name": "Tiro Salvezza dell'Emanazione"
+    },
+    "phbsplControlWat": {
+      "system.description.value": "<p>Fino al termine dell’incantesimo, l’incantatore controlla una massa d’acqua all’interno di un’area a sua scelta, con un volume massimo pari a un cubo con spigolo di 30 metri, usando uno dei seguenti effetti. Come azione di Magia durante i suoi turni successivi, può ripetere il medesimo effetto o sceglierne uno differente.</p><p><strong>Inondazione. </strong>L’incantatore fa in modo che il livello di tutta l’acqua ferma dell’area si alzi di un massimo di 6 metri. Se l’incantatore sceglie un’area all’interno di un grande specchio d’acqua, genera invece un’onda alta 6 metri che da una parte dell’area si infrange sull’altra. Qualsiasi veicolo di taglia Enorme o inferiore sul percorso dell’onda viene trascinato dall’altra parte dell’area. Qualsiasi veicolo di taglia Enorme o inferiore colpito dall’onda ha una probabilità del [[/r 1d100cs&lt;26#Vehicle is capsized]]{25 percento} di capovolgersi.</p><p>Il livello dell’acqua rimane elevato fino al termine dell’incantesimo o finché l’incantatore non sceglie un effetto diverso. Se questo effetto produce un’onda, questa si ripete all’inizio del turno successivo dell’incantatore finché l’effetto di inondazione permane.</p><p><strong>Separare le acque. </strong>L’incantatore fa in modo che l’acqua presente nell’area si separi, creando un canale che si estende per tutta l’area dell’incantesimo; le acque divise formano un muro su entrambi i lati. Il canale permane fino al termine dell’incantesimo o finché l’incantatore non sceglie un effetto diverso. L’acqua poi riempie lentamente il canale nel corso del round successivo, finché il livello normale dell’acqua non viene ripristinato.</p><p><strong>Deviare la corrente. </strong>L’incantatore fa in modo che l’acqua corrente nell’area si muova in una direzione scelta da lui, anche se l’acqua deve risalire ostacoli e pareti o scorrere in altre direzioni inverosimili. L’acqua nell’area si muove secondo le indicazioni dell’incantatore, ma una volta superata l’area dell’incantesimo riprende il suo corso in base al terreno. L’acqua continua a scorrere nella direzione scelta fino al termine dell’incantesimo o finché l’incantatore non sceglie un effetto diverso.</p><p><strong>Gorgo. </strong>L’incantatore crea un gorgo al centro dell’area, che deve essere di almeno 15 metri per lato e 7,5 metri di profondità. Il gorgo permane finché l’incantatore non sceglie un effetto diverso o fino al termine dell’incantesimo. Il gorgo è alto 7,5 metri e ampio 1,5 metri alla base e fino a 15 metri alla sommità. Qualsiasi creatura nell’acqua ed entro 7,5 metri dal gorgo viene trascinata per 3 metri verso di esso. Quando una creatura entra nel gorgo per la prima volta in un turno o vi termina il suo turno, effettua un tiro salvezza su Forza. In caso di fallimento, la creatura subisce 2d8 danni contundenti, mentre se lo supera subisce soltanto la metà di quei danni. Una creatura può nuotare via dal gorgo solo se prima effettua un’azione per allontanarsi e supera una prova di [[/check ability=str skill=ath dc=@attributes.spell.dc]] contro la CD del tiro salvezza dell’incantesimo dell’incantatore.</p>",
+      "system.materials.value": "una miscela di acqua e polvere",
+      "system.activities.dnd5eactivity000.name": "Crea Gorgo",
+      "system.activities.uvlPi5Em9KSfKICT.name": "Inondazione, Separare o Deviare",
+      "system.activities.uvlPi5Em9KSfKICT.roll.name": "Probabilità di Capovolgimento (25%)"
+    },
+    "phbsplDeathWard0": {
+      "effects[mLUL8mRFsCzleR5d].name": "Protezione dalla Morte",
+      "effects[mLUL8mRFsCzleR5d].description": "<p>La prima volta che il bersaglio scenderebbe a 0 Punti Ferita prima del termine dell'incantesimo, scende invece a 1 Punto Ferita e l'incantesimo termina.</p><p>Se l'incantesimo è ancora attivo quando il bersaglio viene sottoposto a un effetto che lo ucciderebbe istantaneamente senza infliggere danni, tale effetto viene annullato sul bersaglio e l'incantesimo termina.</p>"
+    },
+    "phbsplDivination": {
+      "system.materials.value": "incenso del valore di almeno 25 mo, che l'incantesimo consuma"
+    },
+    "phbsplDominateBe": {
+      "effects[PuOL8FylatY9CFzr].name": "Dominato",
+      "effects[PuOL8FylatY9CFzr].description": "<p>Ogni volta che il bersaglio &amp;Reference[Charmed apply=false] subisce danni, ripete il tiro salvezza [[/save ability=wis]], ponendo fine all'incantesimo su sé stesso in caso di successo.</p>"
+    },
+    "phbFaithfulHound": {
+      "system.activities.vIOe9RHtAUBrnsR6.name": "Muovi Segugio",
+      "system.materials.value": "un fischietto d'argento"
+    },
+    "phbsplFireShield": {
+      "system.materials.value": "un po' di fosforo o una lucciola",
+      "effects[YbUr13GTnMrootmf].description": "<p>Ogni volta che una creatura entro 1,5 metri da te ti colpisce con un tiro per colpire in mischia, l'attaccante subisce [[/damage 2d8 type=fire]] danni.</p>",
+      "effects[CMEUOmIT16kjGT5J].description": "<p>Ogni volta che una creatura entro 1,5 metri da te ti colpisce con un tiro per colpire in mischia, l'attaccante subisce [[/damage 2d8 type=cold]] danni.</p>"
+    },
+    "phbsplFreedomofM": {
+      "system.materials.value": "una cinghia di cuoio",
+      "effects[bcTPZ6dJ4kHwaBRD].name": "Movimento Libero"
+    },
+    "phbsplGiantInsec": {
+      "system.description.value": "<p>L’incantatore evoca un millepiedi gigante, un ragno gigante o una vespa gigante (a sua scelta al momento del lancio). La creatura si manifesta in uno spazio libero entro gittata che l’incantatore è in grado di vedere e utilizza la scheda delle statistiche di <strong>@UUID[Compendium.dnd5e.actors24.Actor.phbmobGiantInsec]{Insetto Gigante}</strong>. La forma scelta determina alcuni dettagli della sua scheda. La creatura scompare quando scende a 0 punti ferita o quando l’incantesimo termina.</p><p>La creatura è un alleato dell’incantatore e dei suoi alleati. In combattimento, condivide il punteggio di iniziativa dell’incantatore, ma agisce immediatamente dopo di lui. Obbedisce ai comandi verbali dell’incantatore (nessuna azione richiesta). Se non riceve comandi, compie l’azione &amp;Reference[Dodge] e usa il movimento per evitare il pericolo.</p><p><strong>Utilizzo di uno slot incantesimo di livello superiore.</strong> Usa il livello dello slot incantesimo come livello dell’incantesimo nella scheda delle statistiche.</p><p>@Embed[Compendium.dnd5e.actors24.Actor.phbmobGiantInsec statblock caption=false]</p>"
+    },
+    "phbsplGuardianof": {
+      "system.description.value": "<p>Per la durata dell’incantesimo, un guardiano spettrale di taglia Grande compare e fluttua in uno spazio libero entro gittata che l’incantatore è in grado di vedere. Il guardiano occupa quello spazio, è invulnerabile e assume una forma appropriata alla divinità o al pantheon dell’incantatore.</p><p>Qualsiasi nemico che si muova in uno spazio entro 3 metri dal guardiano per la prima volta in un turno, o che inizi il proprio turno lì, effettua un tiro salvezza su Destrezza. Se fallisce, subisce 20 danni radiosi; se supera il tiro, subisce la metà dei danni. Il guardiano svanisce quando ha inflitto un totale di 60 danni.</p>"
+    },
+    "phbsplHallucinat": {
+      "system.materials.value": "un fungo"
+    },
+    "phbsplIceStorm00": {
+      "system.materials.value": "una muffola"
+    },
+    "phbsplLocateCrea": {
+      "system.materials.value": "pelo di un segugio"
+    },
+    "phbsplPhantasmal": {
+      "system.description.value": "<p>L’incantatore attinge agli incubi di una creatura entro gittata che è in grado di vedere e crea un’illusione delle sue paure più profonde, visibile solo a lei. Il bersaglio effettua un tiro salvezza su Saggezza. In caso di fallimento, subisce 4d10 danni psichici e ha svantaggio alle prove di caratteristica e ai tiri per colpire per la durata dell’incantesimo. In caso di successo, subisce soltanto la metà dei danni e l’incantesimo termina.</p><p>Per la durata dell’incantesimo, il bersaglio effettua un tiro salvezza [[/save ability=wis dc=@attributes.spell.dc]] alla fine di ogni suo turno. In caso di fallimento, subisce nuovamente i danni psichici. In caso di successo, l’incantesimo termina.</p><p><strong>Utilizzo di uno slot incantesimo di livello superiore.</strong> I danni aumentano di 1d10 per ogni slot di livello superiore al 4º.</p>",
+      "effects[4k92Sjfpcm5bnguO].name": "Paure Manifestate",
+      "effects[4k92Sjfpcm5bnguO].description": "<p>Il bersaglio ha Svantaggio alle prove di caratteristica e ai tiri per colpire per la durata dell'incantesimo.</p><p>Per la durata dell'incantesimo, il bersaglio effettua un tiro salvezza [[/save ability=wis]] alla fine di ogni suo turno. In caso di fallimento, subisce nuovamente i danni psichici. In caso di successo, l'incantesimo termina.</p>"
+    },
+    "phbsplPolymorph0": {
+      "system.materials.value": "un bozzolo di bruco"
+    },
+    "phbPrivateSanctu": {
+      "system.materials.value": "una sottile lamina di piombo"
+    },
+    "phbsplOtilukesRe": {
+      "system.description.value": "<p>Una sfera di forza scintillante racchiude una creatura o un oggetto di taglia Grande o inferiore entro gittata. Una creatura non consenziente deve superare un tiro salvezza su Destrezza, altrimenti rimane intrappolata per la durata dell'incantesimo.</p><p>Niente—né oggetti fisici, né energia, né altri effetti magici—può attraversare la barriera, né in entrata né in uscita, sebbene una creatura all'interno possa respirare normalmente. La sfera è immune a tutti i danni e una creatura o un oggetto al suo interno non può essere danneggiato da attacchi o effetti provenienti dall'esterno, né può danneggiare ciò che si trova fuori dalla sfera.</p><p>La sfera è priva di peso ed è grande quanto basta per contenere la creatura o l'oggetto al suo interno. Una creatura intrappolata può usare un'azione per spingere contro le pareti della sfera e farla rotolare fino a una velocità pari alla metà della propria. Allo stesso modo, altre creature possono sollevare o spostare la sfera.</p><p>Un incantesimo <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplDisintegra]{Disintegrazione}</em> che bersaglia la sfera la distrugge senza danneggiare ciò che contiene.</p>",
+      "system.materials.value": "una sfera di vetro",
+      "effects[U5UciD171a5jcc7s].name": "Racchiuso nella Sfera",
+      "effects[U5UciD171a5jcc7s].description": "<p>Una creatura racchiusa può effettuare un'azione per spingere contro le pareti della sfera e farla così rotolare fino a metà della propria Velocità.</p>"
+    },
+    "phbsplLeomundsSe": {
+      "system.materials.value": "uno scrigno di 0,9 metri per 0,6 metri per 0,6 metri, costruito con materiali rari del valore di almeno 5.000 mo, e una replica di taglia Minuscola dello scrigno realizzata con gli stessi materiali del valore di almeno 50 mo",
+      "system.activities.dnd5eactivity000.name": "Richiama Scrigno",
+      "system.activities.qP3NfURHFwtvZLKC.name": "Nascondi Scrigno"
+    },
+    "phbsplStoneShape": {
+      "system.materials.value": "argilla morbida"
+    },
+    "phbsplStoneskin0": {
+      "system.materials.value": "polvere di diamante del valore di almeno 100 mo, che l'incantesimo consuma"
+    },
+    "phbsplVitriolicS": {
+      "system.materials.value": "una goccia di bile",
+      "system.activities.dnd5eactivity200.name": "Danni di Fine Turno",
+      "effects[WHhf4PFHQBDkCAyb].name": "Acido Persistente",
+      "effects[WHhf4PFHQBDkCAyb].description": "<p>La creatura subisce [[/damage <span style=\"font-family:Signika, sans-serif\">5d4 type=acid]] danni alla fine del suo turno successivo</span></p>"
+    },
+    "phbsplWallofFire": {
+      "system.materials.value": "un pezzo di carbone",
+      "system.activities.dnd5eactivity000.name": "Crea Muro",
+      "system.activities.aLgpPe1PPRQ0zIrL.name": "Crea Anello"
+    },
+    "phbsplAnimateObj": {
+      "system.activities.dnd5eactivity000.profiles[wlo67rwZWeVG9YzC].name": "Oggetto Enorme (costa 3)",
+      "system.activities.dnd5eactivity000.profiles[9gKBKcYbDDeyXoPY].name": "Oggetto Grande (costa 2)",
+      "system.activities.dnd5eactivity000.profiles[j8huhBMmSxwSoBCq].name": "Oggetto Medio",
+      "system.activities.dnd5eactivity000.profiles[TZYGQ4aQjvvAIRPe].name": "Oggetto Piccolo",
+      "system.activities.dnd5eactivity000.profiles[RUknezIXLCycNPIH].name": "Oggetto Minuscolo"
+    },
+    "phbsplBigbysHand": {
+      "system.description.value": "<p>L'incantatore crea una mano Grande di energia magica luccicante in uno spazio libero entro gittata che è in grado di vedere. La mano permane per la durata dell'incantesimo e si muove al comando dell'incantatore, imitando i movimenti della sua mano.</p><p>La mano è un oggetto che possiede CA 20 e una quantità di punti ferita pari ai punti ferita massimi dell'incantatore; se scende a 0 punti ferita, l'incantesimo termina. La mano non occupa spazio.</p><p>Quando l'incantatore lancia l'incantesimo e come azione bonus nei suoi turni successivi, può muovere la mano per un massimo di 18 metri e causare uno dei seguenti effetti:</p><p><strong>Pugno Serrato </strong>@Embed[Compendium.dnd5e.actors24.Actor.phbsplBigbysHand.Item.phbaoiClenchedFi inline]</p><p><strong>Mano Possente</strong> @Embed[Compendium.dnd5e.actors24.Actor.phbsplBigbysHand.Item.phbaoiForcefulHa inline]</p><p><strong>Mano Stritolatrice</strong> @Embed[Compendium.dnd5e.actors24.Actor.phbsplBigbysHand.Item.phbaoiGraspingHa inline classes=\"no-secrets\"]</p><p><strong>Mano Interposta </strong>@Embed[Compendium.dnd5e.actors24.Actor.phbsplBigbysHand.Item.phbaoiInterposin inline]</p><p><strong>Utilizzo di uno slot incantesimo di livello superiore.</strong> I danni del pugno serrato aumentano di 2d8 e quelli della mano stritolatrice di 2d6 per ogni slot di livello superiore al 5º.</p>",
+      "system.materials.value": "un guscio d'uovo e un guanto"
+    },
+    "phbsplAwaken0000": {
+      "system.materials.value": "un'agata del valore di almeno 1.000 mo, che l'incantesimo consuma"
+    },
+    "phbsplCloudkill0": {
+      "system.description.value": "<p>L'incantatore genera una sfera di nebbia giallo-verdastra del raggio di 6 metri centrata su un punto entro gittata. La nebbia permane per la durata dell'incantesimo o finché un vento forte (come quello creato da <em>Folata di Vento</em>) non la disperde, ponendo fine all'incantesimo. L'area della sfera è pesantemente oscurata.</p><p>Ogni creatura nella sfera effettua un tiro salvezza su Costituzione, subendo 5d8 danni da veleno in caso di fallimento, o la metà dei danni in caso di successo. Una creatura deve effettuare questo tiro salvezza anche quando la sfera si muove nel suo spazio e quando la creatura entra nella sfera o vi termina il suo turno. Una creatura effettua questo tiro salvezza solo una volta per turno.</p><p>La sfera si allontana di 3 metri dall'incantatore all'inizio di ogni suo turno.</p><p><strong>Utilizzo di uno slot incantesimo di livello superiore.</strong> I danni aumentano di 1d8 per ogni slot incantesimo di livello superiore al 5º.</p>"
+    },
+    "phbsplCommune000": {
+      "system.materials.value": "incenso"
+    },
+    "phbsplConeofCold": {
+      "system.materials.value": "un piccolo cono di cristallo o di vetro"
+    }
+  }
+}

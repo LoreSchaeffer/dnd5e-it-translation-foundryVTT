@@ -1,0 +1,32 @@
+{
+  "actors24": {
+    "mmWorg0000000000": {
+      "system.details.biography.value": "<h1>Worg</h1><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.9wPwyBWpNGzAL7yb caption=false cite=false classes=\"no-embed mm\"]</p><h2>Worg</h2><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.KQj16GboSsgX6Jhe caption=false cite=false classes=\"no-embed mm free-rules-embed\"]</p>",
+      "items[mmBite0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]] e il prossimo tiro per colpire effettuato contro il bersaglio prima dell'inizio del turno successivo del [[lookup @name lowercase]]{mostro} dispone di vantaggio.</p>",
+      "items[mmBite0000000000].system.unidentified.name": "Arma non Identificata"
+    },
+    "mmMinotaurOfBaph": {
+      "name": "Minotauro di Baphomet",
+      "prototypeToken.name": "Minotauro di Baphomet",
+      "system.details.biography.value": "<h1>Minotauro di Baphomet</h1><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.jqKn0BtJJlHPShTp caption=false cite=false classes=\"no-embed mm free-rules-embed\"]</p>",
+      "items[mmGore0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage extended average]]. Se il bersaglio è una creatura [[lookup @target.affects.special activity=iBenqFiBu40bUxkH]] e il [[lookup @name lowercase]]{mostro} [[lookup @activation.condition activity=iBenqFiBu40bUxkH]] direttamente verso di lui immediatamente prima del colpo, il bersaglio subisce [[/damage 3d6 type=piercing average]] danni extra e la condizione &amp;Reference[Prone apply=false].</p>"
+    },
+    "mmOwlbear0000000": {
+      "name": "Orsogufo",
+      "prototypeToken.name": "Orsogufo",
+      "system.details.biography.value": "<h1>Orsigufi</h1><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.3OaVYG2opAydAD8R caption=false cite=false classes=\"no-embed mm\"]</p><h2>Orsogufo</h2><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.vYZwsyU9V1RdbFAm caption=false cite=false classes=\"no-embed mm free-rules-embed\"]</p>",
+      "items[mmMultiattack000].system.description.value": "<p>Il [[lookup @name lowercase]]{mostro} effettua due attacchi [[/item .mmRend0000000000]].</p>"
+    },
+    "mmMinotaurSkelet": {
+      "name": "Scheletro di Minotauro",
+      "prototypeToken.name": "Scheletro di Minotauro",
+      "system.details.biography.value": "<h1>Scheletri</h1><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.w1RMyPzpjolhQMVX caption=false cite=false classes=\"no-embed mm free-rules-embed\"]</p>",
+      "system.traits.languages.custom": "Comprende l’abissale ma non può parlare",
+      "items[mmGore0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage extended average]]. Se il bersaglio è una creatura [[lookup @target.affects.special activity=iBenqFiBu40bUxkH]] e il [[lookup @name lowercase]]{mostro} si è mosso di almeno 6 metri direttamente verso di lui immediatamente prima del colpo, il bersaglio subisce [[/damage 2d8 piercing average]] danni extra e la condizione &amp;Reference[Prone apply=false].</p>"
+    },
+    "mmPegasus0000000": {
+      "name": "Pegaso",
+      "prototypeToken.name": "Pegaso"
+    }
+  }
+}

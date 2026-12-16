@@ -1,0 +1,24 @@
+{
+  "actors24": {
+    "mmRoper000000000": {
+      "items[mmMultiattack000].system.activities.Ms63W7e3Mv2Margn.name": "Usa",
+      "items[mmMultiattack000].system.description.value": "<p>Il [[lookup @name lowercase]]{mostro} effettua due attacchi [[/item Tentacle]], usa [[/item Reel]] ed effettua due attacchi [[/item Bite]].</p>",
+      "items[mmBite0000000000].system.unidentified.name": "Arma non Identificata",
+      "items[mmTentacle000000].system.description.value": "<p>[[/attack extended]]. <em>Colpito:</em> Il bersaglio subisce la condizione &amp;Reference[Grappled apply=false] (CD [[lookup @skills.ath.passive]] per liberarsi) da uno dei sei tentacoli e subisce la condizione &amp;Reference[Poisoned apply=false] finché la presa non termina.</p><p>Il tentacolo può subire danni e, se viene distrutto, libera la creatura che ha afferrato (CA 20, PF 10, immunità ai danni da veleno e psichici). Infliggere danni al tentacolo non infligge danni al [[lookup @name lowercase]]{mostro} e un tentacolo distrutto ricresce all'inizio del turno successivo del [[lookup @name lowercase]]{mostro}.</p>",
+      "items[mmTentacle000000].effects[KxcWsIHohpNmagLJ].description": "<p><strong>Prove per liberarsi (la CD è indicata nell'oggetto d'origine)</strong></p><p>[[/check skill=ath ability=str]]</p><p>[[/check skill=acr ability=dex]]</p>",
+      "items[mmReel0000000000].system.description.value": "<p>Il [[lookup @name lowercase]]{mostro} trascina ogni creatura da lui afferrata fino a 9 metri direttamente verso di sé.</p>"
+    },
+    "mmOtyugh00000000": {
+      "items[mmMultiattack000].system.activities.Ms63W7e3Mv2Margn.name": "Usa",
+      "items[mmMultiattack000].system.description.value": "<p>Il [[lookup @name lowercase]]{mostro} effettua un attacco [[/item Bite]] e due attacchi [[/item Tentacle]].</p>",
+      "items[mmBite0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]] e il bersaglio subisce la condizione &amp;Reference[Poisoned apply=false]. Ogni volta che completa un riposo lungo mentre è avvelenato, il bersaglio è soggetto al seguente effetto.</p><p><em>Tiro Salvezza su Costituzione:</em> CD [[lookup @save.dc.formula activity=tKShuY4vDM7tn9aC]].</p><p><em>Fallimento:</em> Il massimo dei punti ferita del bersaglio diminuisce di [[/damage 1d10 average]] e non torna al valore normale finché la condizione Avvelenato non termina su di lui.</p><p><em>Successo:</em> La condizione Avvelenato termina.</p>",
+      "items[mmBite0000000000].system.unidentified.name": "Arma non Identificata",
+      "items[mmBite0000000000].effects[vOQTGDF9pZt5AY5W].description": "<p>Il bersaglio subisce la condizione &amp;Reference[Poisoned apply=false]. Ogni volta che completa un riposo lungo mentre è avvelenato, deve effettuare un tiro salvezza su Costituzione o il suo massimo dei punti ferita diminuisce di [[/damage 1d10 average]] finché la condizione Avvelenato non termina.</p>",
+      "items[mmTentacle000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]]. Se il bersaglio è una creatura di taglia Media o inferiore, subisce la condizione &amp;Reference[Grappled apply=false] (CD [[lookup @skills.ath.passive]] per liberarsi) da uno dei due tentacoli.</p>",
+      "items[mmTentacle000000].effects[KxcWsIHohpNmagLJ].description": "<p><strong>Prove per liberarsi (la CD è indicata nell'oggetto d'origine)</strong></p><p>[[/check skill=ath ability=str]]</p><p>[[/check skill=acr ability=dex]]</p>",
+      "items[mmTentacleSlam00].system.activities.VC2iSwNPNaZ7M2bT.name": "Tiro Salvezza",
+      "items[mmTentacleSlam00].system.description.value": "<p><em>Tiro Salvezza su Costituzione:</em> CD [[lookup @save.dc.value activity=VC2iSwNPNaZ7M2bT]], [[lookup @target.affects.special activity=VC2iSwNPNaZ7M2bT]] dal [[lookup @name lowercase]]{mostro}.</p><p><em>Fallimento:</em> [[/damage average]] danni e il bersaglio subisce la condizione &amp;Reference[Stunned apply=false] fino all'inizio del turno successivo del [[lookup @name lowercase]]{mostro}.</p><p><em>Successo:</em> Solo metà dei danni.</p>",
+      "items[mmTentacleSlam00].effects[CdqwzfboHBLC0vIk].description": "<p>Il bersaglio subisce la condizione &amp;Reference[Stunned apply=false] fino all'inizio del turno successivo della creatura attaccante.</p>"
+    }
+  }
+}

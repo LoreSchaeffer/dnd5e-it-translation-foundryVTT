@@ -49,6 +49,13 @@ test("detectResiduals flags unchanged English prose and imperial measurements", 
   assert.ok(issues.some(issue => issue.code === "imperial-unit"));
 });
 
+test("recognizes inch abbreviations without confusing Italian numeric phrases", () => {
+  const context = { pack: "classes24", id: "test", fieldPath: "description" };
+  const issues = text => detectResiduals({ source: "source", translation: text, context, allowlist: [] });
+  assert.ok(issues("lunghezza 2 in.").some(item => item.code === "imperial-unit"));
+  assert.ok(!issues("incantesimi di livello 1 o 2 in qualsiasi combinazione").some(item => item.code === "imperial-unit"));
+});
+
 test("detectResiduals does not treat the Italian preposition in as inches", () => {
   const issues = detectResiduals({
     source: "You live in a temple.",
@@ -58,6 +65,18 @@ test("detectResiduals does not treat the Italian preposition in as inches", () =
   });
 
   assert.equal(issues.some(item => item.code === "imperial-unit"), false);
+});
+
+test("detectResiduals detects imperial measurements written in Italian", () => {
+  const context = { pack: "spells24", id: "metric", fieldPath: "description" };
+  for (const translation of ["entro 30 piedi", "pesa 2 libbre", "lungo un miglio", "un pollice di spessore", "1d3 piedi", "[[/r 1d10]] piedi"]) {
+    const issues = detectResiduals({ source: "", translation, context, allowlist: [] });
+    assert.ok(issues.some(issue => issue.code === "imperial-unit"), translation);
+  }
+  const issues = detectResiduals({ source: "", translation: "La creatura è in piedi a 9 metri.", context, allowlist: [] });
+  assert.equal(issues.some(issue => issue.code === "imperial-unit"), false);
+  const tool = detectResiduals({ source: "", translation: "Usa un piede di porco.", context, allowlist: [] });
+  assert.equal(tool.some(issue => issue.code === "imperial-unit"), false);
 });
 
 test("detectResiduals does not treat an Italian sentence beginning with In as inches", () => {
@@ -79,6 +98,22 @@ test("detectResiduals does not treat the Italian noun creature as English", () =
     allowlist: []
   });
   assert.equal(issues.some(issue => issue.code === "english-residual"), false);
+});
+
+test("detectResiduals ignores preserved generic placeholders but detects surrounding English", () => {
+  const context = { pack: "monsterfeatures24", id: "generic", fieldPath: "description" };
+  const italian = detectResiduals({ source: "", translation: "La creatura ha taglia {creature size and type}.", context, allowlist: [] });
+  assert.equal(italian.some(issue => issue.code === "english-residual"), false);
+  const english = detectResiduals({ source: "", translation: "The creature has {creature size and type}.", context, allowlist: [] });
+  assert.equal(english.some(issue => issue.code === "english-residual"), true);
+});
+
+test("journal page text resolves Babele scalar text by page name or ID", () => {
+  const record = { data: { pages: [{ _id: "page1", name: "Lightly Obscured" }] } };
+  const field = { fieldPath: "pages[page1].text.content" };
+  assert.equal(translationForField(record, field, { pages: { "Lightly Obscured": { text: "<p>Italiano</p>" } } }), "<p>Italiano</p>");
+  assert.equal(translationForField(record, field, { pages: { page1: { text: "<p>Per ID</p>" } } }), "<p>Per ID</p>");
+  assert.equal(translationForField(record, field, { pages: { page1: { text: { content: "<p>Annidato</p>" } } } }), "<p>Annidato</p>");
 });
 
 test("translationForField resolves stable IDs in structured advancement arrays", () => {

@@ -1,0 +1,40 @@
+{
+  "actors24": {
+    "mmAirElemental00": {
+      "name": "Elementale dell'Aria",
+      "items[mmAirForm0000000].system.description.value": "<p>Il [[lookup @name lowercase]] può entrare nello spazio di una creatura e fermarvisi. Può attraversare uno spazio largo appena 2,5 cm senza spendere movimento aggiuntivo.</p>",
+      "items[mmThunderousSlam].system.description.value": "<p class=\"feature\">[[/attack extended]]. [[/damage average extended]].</p>",
+      "items[mmMultiattack000].system.description.value": "<p>Il [[lookup @name lowercase]] effettua due attacchi [[/item .mmThunderousSlam]].</p>",
+      "items[mmWhirlwind00000].system.description.value": "<p class=\"feature\"><em>Tiro Salvezza su Forza:</em> CD [[lookup @save.dc.value activity=GQzr4EMMm6kkZVdC]], ogni [[lookup @target.affects.type activity=GQzr4EMMm6kkZVdC]] di taglia Media o inferiore nello spazio del [[lookup @name lowercase]].</p><p><em>Fallimento:</em> [[/damage average]] danni, il bersaglio viene spinto fino a 6 metri in linea retta lontano dal [[lookup @name lowercase]] e subisce la condizione &amp;Reference[Prone apply=false].</p><p><em>Successo:</em> Solo metà dei danni.</p>"
+    },
+    "mmAzerSentinel00": {
+      "name": "Sentinella Azer",
+      "prototypeToken.name": "Sentinella Azer",
+      "items[mmFireAura000000].system.description.value": "<p>Alla fine di ogni turno del [[lookup @name lowercase]], ogni [[lookup @target.affects.type activity=15VgJKVXwYBOFSqJ]] a scelta del [[lookup @name lowercase]] in un'Emanazione di [[lookup @target.template.size activity=15VgJKVXwYBOFSqJ]] metri che ha origine dal [[lookup @name lowercase]] subisce [[/damage average]] danni, a meno che il [[lookup @name lowercase]] non subisca la condizione Incapacitato.</p>",
+      "items[mmIllumination00].system.description.value": "<p>Il [[lookup @name lowercase]] emana Luce Intensa in un raggio di 3 metri e Luce Fioca per ulteriori 3 metri.</p>",
+      "items[mmBurningHammer0].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]].</p>"
+    },
+    "mmEarthElemental": {
+      "name": "Elementale della Terra",
+      "items[mmMultiattack000].system.description.value": "<p>Il [[lookup @name lowercase]] effettua due attacchi, usando [[/item .mmSlam0000000000]] o [[/item .mmRockLaunch0000]] in qualsiasi combinazione.</p>",
+      "items[mmSlam0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]].</p>"
+    },
+    "mmFireElemental0": {
+      "name": "Elementale del Fuoco",
+      "items[mmFireAura000000].system.description.value": "<p>Alla fine di ogni turno del [[lookup @name lowercase]], ogni [[lookup @target.affects.type activity=15VgJKVXwYBOFSqJ]] a scelta del [[lookup @name lowercase]] in un'Emanazione di [[lookup @target.template.size activity=15VgJKVXwYBOFSqJ]] metri che ha origine dal [[lookup @name lowercase]] subisce [[/damage average]] danni. <span style=\"font-family:'Roboto Condensed', sans-serif\">Le creature e gli oggetti infiammabili nell'Emanazione iniziano a bruciare.</span></p>",
+      "items[mmIllumination00].system.description.value": "<p>Il [[lookup @name lowercase]] emana Luce Intensa in un raggio di 9 metri e Luce Fioca per ulteriori 9 metri.</p>",
+      "items[mmMultiattack000].system.description.value": "<p>Il [[lookup @name lowercase]] effettua due attacchi [[/item .mmBurn0000000000]].</p>",
+      "items[mmBurn0000000000].effects[ePppPvhLU1DnHySS].description": "<p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixCRule.JournalEntryPage.mPBGM1vguT5IPzxT caption=false]</p>"
+    },
+    "mmWaterElemental": {
+      "name": "Elementale dell'Acqua",
+      "items[mmMultiattack000].system.description.value": "<p>Il [[lookup @name lowercase]] effettua due attacchi [[/item .mmSlam0000000000]].</p>",
+      "items[mmSlam0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]]. Se il bersaglio è una creatura di taglia Media o inferiore, subisce la condizione &amp;Reference[Prone].</p>"
+    },
+    "mmGargoyle000000": {
+      "prototypeToken.name": "Gargoyle",
+      "items[mmMultiattack000].system.description.value": "<p>Il [[lookup @name lowercase]] effettua due attacchi [[/item .mmClaw0000000000]].</p>",
+      "items[mmClaw0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]].</p>"
+    }
+  }
+}

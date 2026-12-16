@@ -1,0 +1,20 @@
+{
+  "monsterfeatures24": {
+    "mmAberrantGround": {"name": "Terreno Aberrante", "system.description.value": "<p>Il terreno in un'Emanazione di [[lookup @target.template.size activity=zVznqPXgYjETqpQz]] metri che ha origine dal [[lookup @name]] è &amp;Reference[Difficult Terrain].</p>"},
+    "mmAbyssalGlaive0": {"name": "Falcione Abissale"},
+    "mmAcidAbsorption": {"name": "Assorbimento dell'Acido", "system.description.value": "<p>Ogni volta che il [[lookup @name lowercase]] subisce danni da &amp;Reference[Acid], non subisce alcun danno e recupera invece un numero di Punti Ferita pari ai danni da acido inflitti.</p>"},
+    "mmAcidBreath0000": {"name": "Soffio Acido", "system.description.value": "<p><em>Tiro Salvezza su Destrezza: </em>CD [[lookup @save.dc.value activity=qNI6W02jCUQbPpYE]], ogni [[lookup @target.affects.type activity=qNI6W02jCUQbPpYE]] in una Linea lunga [[lookup @target.template.size activity=qNI6W02jCUQbPpYE]] metri e larga [[lookup @target.template.width activity=qNI6W02jCUQbPpYE]] metri.</p><p><em>Fallimento: </em>[[/damage average]] danni.</p><p><em>Successo:</em> Metà dei danni.</p>"},
+    "mmAdhesive000000": {"name": "Adesivo (Solo in Forma di Oggetto)", "system.description.value": "<p class=\"feature\">Il [[lookup @name lowercase]] aderisce a qualsiasi cosa lo tocchi. Una creatura di taglia Enorme o inferiore che aderisce al [[lookup @name lowercase]] subisce la condizione &amp;Reference[Grappled apply=false] (CD [[lookup @skills.ath.passive]] per sfuggire). Le prove di caratteristica effettuate per sfuggire a questa presa subiscono Svantaggio.</p>"},
+    "mmAgile000000000": {"name": "Agile", "system.description.value": "<p>Il [[lookup @name lowercase]] non provoca un &amp;Reference[opportunityattacks]{Attacco di Opportunità} quando esce dalla portata di un nemico.</p>"},
+    "mmAirForm0000000": {"name": "Forma d'Aria", "system.description.value": "<p>Il [[lookup @name lowercase]] può entrare nello spazio di un nemico e fermarvisi. Può attraversare uno spazio largo appena 2,5 cm senza spendere movimento aggiuntivo.</p>"},
+    "mmAmorphous00000": {"name": "Amorfo", "system.description.value": "<p>Il [[lookup @name lowercase]] può attraversare uno spazio largo appena 2,5 cm senza spendere movimento aggiuntivo.</p>"},
+    "mmAquaticCharge0": {"name": "Carica Acquatica", "system.description.value": "<p>Il [[lookup @name lowercase]] nuota fino alla sua Velocità di Nuotare in linea retta verso un nemico che può vedere.</p>"},
+    "mmArcaneBurst000": {"name": "Esplosione Arcana"},
+    "mmArcaneProwl000": {"name": "Agguato Arcano", "system.description.value": "<p>Il [[lookup @name lowercase]] può teletrasportarsi fino a [[lookup @range.value activity=a3RqyzU0UqzLJif0]] metri in uno spazio libero che può vedere ed effettua un attacco [[/item Claw]].</p>"},
+    "mmAversionToFire": {"name": "Avversione al Fuoco", "system.description.value": "<p>Se il [[lookup @name lowercase]] subisce danni da Fuoco, subisce Svantaggio ai tiri per colpire e alle prove di caratteristica fino alla fine del suo turno successivo.</p>"},
+    "mmBarbedHide0000": {"name": "Pelle Uncinata", "system.description.value": "<p>All'inizio di ogni suo turno, il [[lookup @name lowercase]] infligge [[/damage average]] danni a qualsiasi creatura [[lookup @target.affects.special activity=1O5eyc72vPW0UxYZ]].</p>"},
+    "mmBeak0000000000": {"name": "Becco"},
+    "mmBeastOfBurden0": {"name": "Bestia da Soma", "system.description.value": "<p>Il [[lookup @name lowercase]] conta come se fosse di una taglia superiore al fine di determinare la sua capacità di carico.</p>"},
+    "mmBladedArm00000": {"name": "Braccio a Lama"}
+  }
+}

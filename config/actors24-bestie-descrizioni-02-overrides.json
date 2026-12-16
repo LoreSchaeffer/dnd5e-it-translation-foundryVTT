@@ -1,0 +1,38 @@
+{
+  "actors24": {
+    "mmGiantCrocodile": {
+      "items[mmMultiattack000].system.description.value": "<p>Il [[lookup @name lowercase]] effettua un attacco [[/item .mmBite0000000000]] e un attacco [[/item .mmTail0000000000]]</p>",
+      "items[mmBite0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]]. Se il bersaglio è una creatura [[lookup @target.affects.special activity=xWlMeXFjELfSUWX9]], subisce la condizione &amp;Reference[Grappled apply=false] (CD [[lookup @skills.ath.passive]] per sfuggire). Finché è Afferrato, il bersaglio subisce la condizione &amp;Reference[Restrained apply=false] e non può essere bersaglio della Coda del [[lookup @name lowercase]].</p>",
+      "items[mmBite0000000000].effects[sBCqplORWr2DwgKU].description": "<p>Se il bersaglio è una creatura di taglia Grande o inferiore, subisce la condizione &amp;Reference[Grappled apply=false] (CD per sfuggire [[/check ability=str skill=ath format=long]], vedi CD nell'elemento di origine). Finché è Afferrato, il bersaglio subisce la condizione &amp;Reference[Restrained apply=false].</p>",
+      "items[mmTail0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]]. Se il bersaglio è una creatura di taglia Grande o inferiore, subisce la condizione &amp;Reference[Prone apply=false]. </p>"
+    },
+    "mmGiantCrab00000": {
+      "items[mmClaw0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]]. Se il bersaglio è una creatura [[lookup @target.affects.special activity=W1T7dZnG8GMMwyEP]], subisce la condizione &amp;Reference[Grappled apply=false] da uno dei due artigli (CD [[lookup @skills.ath.passive]] per sfuggire).</p>",
+      "items[mmClaw0000000000].effects[LUQxsTZO5TCSCD5L].description": "<p>Se il bersaglio è una creatura di taglia Media o inferiore, subisce la condizione &amp;Reference[Grappled apply=false] (CD [[lookup @skills.ath.passive]] per sfuggire).</p>"
+    },
+    "mmGiantLizard000": {"items[mmBite0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]].</p>"},
+    "mmGiantShark0000": {
+      "items[mmMultiattack000].system.description.value": "<p>Il [[lookup @name lowercase]] effettua due attacchi [[/item .mmBite0000000000]].</p>",
+      "items[mmBite0000000000].system.description.value": "<p><em>Tiro per Colpire in Mischia:</em> [[/attack]] ([[lookup @activation.condition activity=xWlMeXFjELfSUWX9]]), portata [[lookup @item.range.reach item=xWlMeXFjELfSUWX9]] metri. [[/damage average extended]]</p>"
+    },
+    "mmGiantBat000000": {"items[mmBite0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]].</p>"},
+    "mmHyena000000000": {"items[mmBite0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]].</p>"},
+    "mmPolarBear00000": {
+      "name": "Orso Polare",
+      "items[mmMultiattack000].system.description.value": "<p>Il [[lookup @name lowercase]] effettua due attacchi [[/item .mmRend0000000000]].</p>",
+      "items[mmRend0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]].</p>"
+    },
+    "mmWolf0000000000": {
+      "name": "Lupo",
+      "items[mmBite0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]]. Se il bersaglio è una creatura di taglia Media o inferiore, subisce la condizione &amp;Reference[Prone apply=false].</p>"
+    },
+    "mmWarhorse000000": {
+      "name": "Cavallo da Guerra",
+      "items[mmHooves00000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]]. Se il bersaglio è una creatura di taglia Grande o inferiore e il cavallo si è mosso di almeno 6 metri in linea retta verso di esso immediatamente prima di colpirlo, il bersaglio subisce 5 (2d4) danni Contundenti aggiuntivi e la condizione &amp;Reference[Prone apply=false].</p>"
+    },
+    "mmBrownBear00000": {
+      "items[mmMultiattack000].system.description.value": "<p>Il [[lookup @name lowercase]] effettua un attacco [[/item .mmBite0000000000]] e un attacco [[/item .mmClaw0000000000]].</p>",
+      "items[mmBite0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]].</p>"
+    }
+  }
+}

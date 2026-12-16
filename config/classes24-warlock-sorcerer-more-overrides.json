@@ -1,0 +1,34 @@
+{
+  "classes24": {
+    "phbmmoSeekingSpe": {
+      "system.description.value": "<div class=\"item-entry-details\"><p class=\"item-entry-tag\">Costo: 1 Punto Stregoneria</p></div><p>Se il personaggio effettua un tiro per colpire con un incantesimo e manca il bersaglio, può spendere 1 punto stregoneria per ripetere il d20 e deve usare il nuovo risultato.</p><p>Può usare Incantesimo Cercatore anche se ha già usato un'altra opzione di Metamagia durante il lancio dell'incantesimo.</p>"
+    },
+    "phbmmoSubtleSpel": {
+      "system.description.value": "<div class=\"item-entry-details\"><p class=\"item-entry-tag\">Costo: 1 Punto Stregoneria</p></div><p>Quando lancia un incantesimo, il personaggio può spendere 1 punto stregoneria per lanciarlo senza componenti verbali, somatiche o materiali, eccetto le componenti materiali consumate dall'incantesimo o con un costo specificato nell'incantesimo.</p>"
+    },
+    "phbmmoTransmuted": {
+      "system.description.value": "<div class=\"item-entry-details\"><p class=\"item-entry-tag\">Costo: 1 Punto Stregoneria</p></div><p>Quando lancia un incantesimo che infligge un tipo di danno dell'elenco seguente, il personaggio può spendere 1 punto stregoneria per cambiare quel tipo di danno in uno degli altri tipi elencati: acido, freddo, fuoco, fulmine, veleno, tuono.</p>"
+    },
+    "phbscrDragonComp": {
+      "system.description.value": "<p>Il personaggio può lanciare <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplSummonDrag]{Evoca Drago}</em> senza componente materiale. Può anche lanciarlo una volta senza uno slot incantesimo e recupera la capacità di lanciarlo in questo modo al termine di un riposo lungo.</p><p>Ogni volta che inizia a lanciare l'incantesimo, può modificarlo affinché non richieda concentrazione. In tal caso, la durata dell'incantesimo diventa 1 minuto per quel lancio.</p>"
+    },
+    "phbwlkContactPat": {
+      "system.description.value": "<p>In passato, il personaggio contattava di solito il proprio patrono tramite intermediari. Ora può comunicare direttamente: ha sempre preparato l'incantesimo @UUID[Compendium.dnd5e.spells24.Item.phbsplContactOth]{Contattare Altri Piani}. Con questo privilegio può lanciare l'incantesimo senza spendere uno slot incantesimo per contattare il patrono e supera automaticamente il tiro salvezza dell'incantesimo.</p><p>Una volta lanciato l'incantesimo con questo privilegio, non può lanciarlo di nuovo in questo modo fino al termine di un riposo lungo.</p><section class=\"secret\" id=\"secret-ZobRIiK6iB3SlCis\"><p><strong>Nota per Foundry</strong></p><p>L'incantesimo viene conferito automaticamente a questo livello con un utilizzo gratuito.</p></section>"
+    },
+    "phbwlkEldritchMa": {
+      "system.description.value": "<p>Quando usa il privilegio Astuzia Magica, il personaggio recupera tutti gli slot incantesimo spesi di Magia del Patto.</p><section id=\"secret-Ei3yWRJ5hdPjWIH0\" class=\"secret\"><p><strong>Nota per Foundry</strong></p><p>Usa questo privilegio per recuperare tutti gli slot incantesimo spesi di Magia del Patto. Consumerà l'utilizzo gratuito del privilegio Astuzia Magica.</p></section>"
+    },
+    "phbwlkMagicalCun": {
+      "system.description.value": "<p>Il personaggio può compiere un rito esoterico per 1 minuto. Al termine recupera slot incantesimo spesi di Magia del Patto, fino a un numero massimo pari alla metà del proprio massimo, arrotondato per eccesso. Una volta usato questo privilegio, non può farlo di nuovo fino al termine di un riposo lungo.</p><section id=\"secret-uXJIaDc9mWHsrILV\" class=\"secret\"><p><strong>Nota per Foundry</strong></p><p>Questo privilegio include un utilizzo gratuito e ripristina il numero corretto di slot incantesimo di Magia del Patto.</p></section>"
+    },
+    "phbwlkMysticArca": {
+      "system.description.value": "<p>Il patrono conferisce al personaggio un segreto magico chiamato arcano. Il personaggio sceglie un incantesimo da warlock di livello 6 come arcano.</p><p>Può lanciare l'incantesimo dell'arcano una volta senza spendere uno slot incantesimo e deve completare un riposo lungo prima di poterlo lanciare di nuovo in questo modo.</p><p>Ottiene un altro incantesimo da warlock a sua scelta che può essere lanciato in questo modo quando raggiunge il livello 13 da warlock (incantesimo di livello 7), il livello 15 (incantesimo di livello 8) e il livello 17 (incantesimo di livello 9). Recupera tutti gli utilizzi di Arcano Mistico al termine di un riposo lungo.</p><p>Ogni volta che acquisisce un livello da warlock, può sostituire uno degli incantesimi dei suoi arcani con un altro incantesimo da warlock dello stesso livello.</p>"
+    },
+    "phbinvAgonizingB": {
+      "system.description.value": "<blockquote><p>Prerequisito: warlock di livello 2 o superiore, un trucchetto da warlock che infligge danni</p></blockquote><p>Il personaggio sceglie uno dei trucchetti da warlock che conosce e che infligge danni. Può aggiungere il proprio modificatore di Carisma ai tiri per i danni di quell'incantesimo.</p><p><strong>Ripetibile. </strong>Il personaggio può ottenere questa supplica più di una volta. Ogni volta che lo fa, sceglie un trucchetto idoneo diverso.</p><section class=\"secret\" id=\"secret-e2JfbLoZ7SLiWlcU\"><p><strong>Nota per Foundry</strong></p><p>La modifica al trucchetto deve essere effettuata manualmente aggiungendo \"@abilities.cha.mod\" al campo \"Bonus\" dei danni dell'incantesimo.</p></section>"
+    },
+    "phbinvArmorofSha": {
+      "system.description.value": "<p>Il personaggio può lanciare @UUID[Compendium.dnd5e.spells24.Item.phbsplMageArmor0]{Armatura Magica} su se stesso senza spendere uno slot incantesimo.</p><section id=\"secret-G6Bmiw5YEqEfBh2e\" class=\"secret\"><p><strong>Nota per Foundry</strong></p><p>L'attività <strong>Armatura Magica</strong> è configurata con l'effetto e la durata dell'incantesimo, incluso un Effetto Attivo che imposta la formula della CA fornita dall'incantesimo.</p></section>"
+    }
+  }
+}

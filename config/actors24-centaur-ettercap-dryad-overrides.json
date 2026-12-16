@@ -1,0 +1,32 @@
+{
+  "actors24": {
+    "mmCentaurTrooper": {
+      "name": "Soldato Centauro",
+      "prototypeToken.name": "Soldato Centauro",
+      "items[XMKFiS5XUEC4fLCr].name": "Picca",
+      "items[4C5jy0VkmoTdrbTC].name": "Arco Lungo",
+      "items[ScvKIKAAfCx7iPGQ].name": "Corazza a Piastre",
+      "items[mmMultiattack000].system.activities.Ms63W7e3Mv2Margn.name": "Espandi Utilizzo",
+      "items[mmMultiattack000].system.description.value": "<p>Il [[lookup @name lowercase]]{mostro} effettua due attacchi, usando [[/item .XMKFiS5XUEC4fLCr]] o [[/item .4C5jy0VkmoTdrbTC]] in qualsiasi combinazione.</p>",
+      "items[mmTramplingCharg].system.description.value": "<p class=\"feature\">Il [[lookup @name lowercase]]{mostro} si muove fino alla propria velocità senza provocare &amp;Reference[OpportunityAttacks] e può attraversare gli spazi di [[lookup @target.affects.special activity=FG9rAj3Q8UTxbGLF]]. Ogni [[lookup @target.affects.type activity=FG9rAj3Q8UTxbGLF]] nel cui spazio entra il [[lookup @name lowercase]]{mostro} è bersaglio una volta dell'effetto seguente.</p><p class=\"feature\"><em>Tiro Salvezza su Forza:</em> CD [[lookup @save.dc.value activity=FG9rAj3Q8UTxbGLF]].</p><p class=\"feature\"><em>Fallimento:</em> [[/damage average]] danni e il bersaglio subisce la condizione &amp;Reference[Prone apply=false].</p>"
+    },
+    "mmEttercap000000": {
+      "items[mmBite0000000000].system.description.value": "<p>[[/attack extended]]. [[/damage average extended]] e il bersaglio subisce la condizione &amp;Reference[Poisoned apply=false] fino all'inizio del turno successivo del [[lookup @name lowercase]]{mostro}.</p>",
+      "items[mmBite0000000000].system.unidentified.name": "Arma non Identificata",
+      "items[mmBite0000000000].effects[Mbzt84HngDw6JyWm].description": "<p>Il bersaglio subisce la condizione &amp;Reference[Poisoned apply=false] fino all'inizio del turno successivo del [[lookup @name lowercase]]{mostro}.</p>",
+      "items[mmMultiattack000].system.description.value": "<p><span style=\"font-family:'Roboto Condensed', sans-serif\">Il </span>[[lookup @name lowercase]]{mostro}<span style=\"font-family:'Roboto Condensed', sans-serif\"> effettua un attacco </span>[[/item .mmBite0000000000]]<span style=\"font-family:'Roboto Condensed', sans-serif\"> e un attacco </span>[[/item .mmClaw0000000000]]<span style=\"font-family:'Roboto Condensed', sans-serif\">.</span></p>"
+    },
+    "mmDryad000000000": {
+      "name": "Driade",
+      "prototypeToken.name": "Driade",
+      "items[mmMultiattack000].system.activities.Ms63W7e3Mv2Margn.name": "Espandi Utilizzo",
+      "items[mmMultiattack000].system.description.value": "<p>Il [[lookup @name lowercase]]{mostro} effettua un attacco [[/item .mmVineLash000000]] o [[/item .mmThornBurst0000]] e può usare Incantesimi per lanciare [[/item .mmSpellcasting00.Activity.bAmZSyK4cn33HwwI]].</p>",
+      "items[mmSpellcasting00].system.description.value": "<p class=\"feature\">Il [[lookup @name lowercase]]{mostro} lancia uno degli incantesimi seguenti, senza bisogno di componenti materiali e usando Carisma come caratteristica da incantatore (CD [[lookup @attributes.spell.dc]] dei tiri salvezza degli incantesimi):</p><p class=\"feature-trait\"><strong>A volontà:</strong> <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplAnimalFrie]{Amicizia con gli Animali}</em>, <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplCharmMonst]{Charme su Mostri}</em> (dura 24 ore; termina anticipatamente se la driade lancia di nuovo l'incantesimo), <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplDruidcraft]{Druidismo}</em></p><p class=\"feature-trait\"><strong>1 volta al giorno ciascuno:</strong> <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplEntangle00]{Intralciare}</em>, <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplPasswithou]{Passare Senza Tracce}</em></p>",
+      "items[VZjGEY8Eyr5uFRqw].effects[dnd5espellchange].name": "Modifiche Incantesimo",
+      "items[VLb2DFHh9haywGHI].effects[dnd5espellchange].name": "Modifiche Incantesimo",
+      "items[LNlYma6ZtNnMsXpp].effects[dnd5espellchange].name": "Modifiche Incantesimo",
+      "items[GXTORnFldJH2VQX4].effects[dnd5espellchange].name": "Modifiche Incantesimo",
+      "items[V847HTMc8gLNi8OR].effects[dnd5espellchange].name": "Modifiche Incantesimo"
+    }
+  }
+}
